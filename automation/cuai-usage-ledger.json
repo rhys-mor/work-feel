@@ -6658,6 +6658,33 @@
       },
       "summary": "Verified that PR #453 recovered the missing authenticated checkout and exact state readback, then bounded a new permission blocker: automatic approval denied the first canonical preparation write before execution. Production and the social queue remain healthy and unchanged, but the November 27 edition still has zero canonical checkpoints, article PRs or live URLs. No retry or authority transfer was safe.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-publisher-2026-11-29-slot1-validation",
+      "timestamp": "2026-11-29T17:51:29.549Z",
+      "actor": "daily-publisher",
+      "runType": "scheduled",
+      "trigger": "November 29 website edition and same-owner, owner-authorized continuation of its existing slot-one checkpoint.",
+      "status": "degraded",
+      "incidentKey": "cuai-publishing:daily-cycle:2026-11-29",
+      "workUnits": {
+        "candidateEvaluations": 10,
+        "qualifiedByScorer": 3,
+        "vettedBackups": 0,
+        "publishedArticles": 1,
+        "deploymentsChecked": 1,
+        "socialSchedulingAttempts": 0,
+        "alertsPublished": 0,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CUAI public production"
+      ],
+      "operationalLearning": "Exact-head hosted visual fallback succeeded after local browser launch was unavailable. State/attempt checks preserved the superseded receipts; release-specific 390/1440 visual inspection and public byte comparisons were completed.",
+      "summary": "Slot 1 live verified 2026-11-29T17:49:29.208Z: https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html. PR #455; exact run 46251109065 attempt 2; artifact 15307243872, 50 rendered checks and zero failures. Production be464345228cbd3f9ffcbcd4025f01885b92fd46; canonical live receipt ffe3b9de3cd0511864184f513ebaa2f2e7831599. Edition remains 1 of 10; two other scorer-qualified candidates are not yet editorially cleared. No Alert or LinkedIn action.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
