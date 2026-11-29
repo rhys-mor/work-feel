@@ -3,6 +3,38 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "fed-bank-consumer-loans-nonbank-transfer-november-2026",
+      "title": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
+      "url": "/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",
+      "publishedAt": "2026-11-29",
+      "publicationTimeBasis": "Original publication date at Eastern day precision; exact verification is retained in canonical state after release.",
+      "section": "news",
+      "beat": "financial-reporting",
+      "functions": [
+        "finance-treasury"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "primaryAudience": "Treasury, ALCO, lending and credit risk leaders",
+      "maturity": "practical-now",
+      "promotionPriority": "Standard",
+      "socialDecision": "held-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/fed-beige-book-credit-demand-november-2026.html",
+        "/news/credit-union-colorado-ai-auto-loan-pricing.html"
+      ],
+      "sourceTier": 1,
+      "score": 74.4,
+      "eventKey": "fed-h8-nov27-2026-consumer-loan-transfer",
+      "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
+      "sourcePublishedAt": "2026-11-27T16:15:00-05:00",
+      "sourceLimit": "Commercial-bank disclosure of a reporting break; no inference about credit-union volumes, named parties or demand."
+    },
+    {
       "id": "hpml-appraisal-exemption-threshold-2027",
       "title": "Higher-Priced Mortgage Appraisal Exemption Rises to $35,500",
       "url": "/news/hpml-appraisal-exemption-threshold-2027.html",

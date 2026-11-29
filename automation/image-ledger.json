@@ -2,6 +2,24 @@
   "version": 1,
   "description": "Append one record for every production hero image. Keep at least the most recent 50 records.",
   "images": [
+    {
+      "id": "fed-bank-consumer-loans-nonbank-transfer-november-2026",
+      "medium": "vector-editorial",
+      "subject": "portfolio-transfer",
+      "composition": "paired-balance-sheets",
+      "perspective": "flat-orthographic",
+      "palette": "slate-mint-amber",
+      "lighting": "graphic-flat-light",
+      "texture": "geometric-vector",
+      "scene": "paired loan groups move from one balance sheet to another",
+      "articleUrl": "/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",
+      "imagePath": "/assets/fed-bank-consumer-loans-nonbank-transfer-november-2026.svg",
+      "publishedAt": "2026-11-29",
+      "width": 1200,
+      "height": 630,
+      "selectionReason": "Shows one identified reporting transfer without implying real account data, observed growth or a forecast. Selected over a chart, which could imply a measured trend.",
+      "rights": "Original CUAI vector; no third-party logo, borrower record or real interface."
+    },
     {"id":"dupage-member-data-foundation","medium":"vector-editorial","subject":"data-foundation","composition":"four-to-one-convergence","perspective":"flat-orthographic","palette":"navy-teal-cream-gold","lighting":"graphic-flat-light","texture":"clean-vector","scene":"data-tiles-joining-governed-foundation","topicFit":95,"editorialClarity":94,"score":68.4,"metrics":{"novelty":34,"topicFit":95,"editorialClarity":94},"rejected":false,"reasons":[],"articleUrl":"/news/dupage-arkatechture-member-data-foundation.html","imagePath":"/assets/dupage-member-data-foundation.svg","publishedAt":"2026-11-25","width":1200,"height":630,"conceptScore":68.4,"conceptAlternatives":[{"id":"governed-foundation","medium":"vector-editorial","subject":"data-foundation","composition":"four-to-one-convergence","perspective":"flat-orthographic","palette":"navy-teal-cream-gold","lighting":"graphic-flat-light","texture":"clean-vector","scene":"data-tiles-joining-governed-foundation","topicFit":95,"editorialClarity":94},{"id":"reconciliation-workbench","medium":"paper-cut","subject":"operations-environment","composition":"modular-grid","perspective":"overhead","palette":"emerald-cream","lighting":"soft-daylight","texture":"paper-fiber","scene":"separate-records-and-review-tray","topicFit":91,"editorialClarity":91},{"id":"lineage-bridge","medium":"ink-linocut","subject":"data-governance","composition":"layered-depth","perspective":"isometric","palette":"charcoal-amber","lighting":"graphic-flat-light","texture":"newsprint-grain","scene":"source-records-crossing-a-lineage-bridge","topicFit":89,"editorialClarity":90}],"selectionReason":"Highest passing concept score 68.4; original vector shows fragmented sources and one governed foundation without depicting an actual system or result.","generationPrompt":"Original editorial vector: four separate financial data tiles converge on a governed analytics foundation; navy, teal, cream and gold; no words, numbers, logos, people, actual dashboards or fabricated charts; landscape 1200x630.","rights":"Original CUAI-owned vector illustration; no third-party logo, actual interface, member data or identifiable person."},
     {
       "id": "mesh-mcp-payment-integration-controls",
