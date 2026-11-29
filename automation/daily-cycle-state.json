@@ -401,13 +401,13 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
         "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
         "nextReviewAt": "2026-11-29T19:54:59.140Z",
-        "nextAction": "Review exact hosted full-history, regression and rendered evidence.",
+        "nextAction": "Merge only exact approved head and verify matching live deployment.",
         "evidence": {
           "articleSelection": {
             "candidateId": "adobe-black-friday-payments",
@@ -497,11 +497,40 @@
                 "observedAt": "2026-11-29T19:17:43.540Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
+            "run": 46301971330,
+            "job": 141468691543,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-11-29T20:08:10.393Z"
+          },
+          "terminalAcceptance": {
+            "prNumber": 456,
+            "head": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
+            "run": 46301971330,
+            "job": 141468691543,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-11-29T20:09:06.290Z",
+            "artifactId": 15326718483,
+            "artifactRevision": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
+            "artifactSha256": "sha256:d79e2333414a9c510db1807a227efae66cdfdfcfa425e348d039cc51834a5ddc",
+            "viewports": [
+              390,
+              1440
+            ],
+            "observations": [
+              "Inspected the exact verified archive at 390px and 1440px: article title, date, lede, original hero, body, related stories and publication cards on home and News are readable and unobstructed.",
+              "No viewport clipping, broken images, accessibility defects or browser errors in the affected routes; approved house components and the earlier Fed article remain intact."
+            ]
+          }
         }
       }
     ],
-    "updatedAt": "2026-11-29T19:37:59.140Z",
+    "updatedAt": "2026-11-29T20:09:06.290Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
