@@ -3,8 +3,8 @@
   "timezone": "America/New_York",
   "current": {
     "date": "2026-11-29",
-    "status": "in-progress",
-    "outcomeSlot": 3,
+    "status": "completed-with-editorial-holds",
+    "outcomeSlot": 4,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -602,13 +602,77 @@
         },
         "productionCommit": "14e0705760f7ba107781aacc1a04660c580b412f",
         "verifiedAt": "2026-11-29T20:42:07.211Z"
+      },
+      {
+        "slot": 4,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "outcomeScope": "cycle",
+        "holdReason": "BIS open finance did not meet the evidence requirement for a durable fallback.",
+        "nextReviewAt": "2026-11-29T20:43:05.450Z",
+        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+      },
+      {
+        "slot": 5,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "outcomeScope": "cycle",
+        "holdReason": "Family Savings/Liberty did not meet source-date freshness.",
+        "nextReviewAt": "2026-11-29T20:43:05.450Z",
+        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+      },
+      {
+        "slot": 6,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "outcomeScope": "cycle",
+        "holdReason": "FHFA conforming loan limits did not meet source-date freshness.",
+        "nextReviewAt": "2026-11-29T20:43:05.450Z",
+        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+      },
+      {
+        "slot": 7,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "outcomeScope": "cycle",
+        "holdReason": "HRCU/Synergent did not meet source-date freshness.",
+        "nextReviewAt": "2026-11-29T20:43:05.450Z",
+        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+      },
+      {
+        "slot": 8,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "outcomeScope": "cycle",
+        "holdReason": "Eltropy/CU*Answers did not meet source-date freshness.",
+        "nextReviewAt": "2026-11-29T20:43:05.450Z",
+        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+      },
+      {
+        "slot": 9,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "outcomeScope": "cycle",
+        "holdReason": "The appraisal-threshold item did not meet freshness and score gates and was a near duplicate.",
+        "nextReviewAt": "2026-11-29T20:43:05.450Z",
+        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+      },
+      {
+        "slot": 10,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "outcomeScope": "cycle",
+        "holdReason": "Statistics Canada Q3 balance of payments scored below the minimum.",
+        "nextReviewAt": "2026-11-29T20:43:05.450Z",
+        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
       }
     ],
-    "updatedAt": "2026-11-29T20:39:43.058Z",
+    "updatedAt": "2026-11-29T20:43:05.450Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
-    }
+    },
+    "blockedReason": "The fixed pool of ten screened candidates yielded three qualified articles and no vetted backups. The remaining seven fail the existing source, freshness, distinctness or editorial score requirements. Same-edition admission cannot replace the locked pool."
   },
   "history": [
     {
