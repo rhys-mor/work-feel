@@ -284,13 +284,13 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "prepared",
+        "status": "pending-validation",
         "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",
         "candidateTitle": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T10:27:21.534Z",
-        "nextAction": "Open exactly one state-preserving article PR and bind the real CI identity.",
+        "nextReviewAt": "2026-11-29T10:29:17.921Z",
+        "nextAction": "Verify the exact hosted CI result and actual desktop/mobile artifact; hold merge until accepted.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fed-h8-nonbank-consumer-loans",
@@ -303,11 +303,20 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Treasury, ALCO, lending and credit risk leaders",
             "sourceReview": "Federal Reserve’s November 27 H.8 release and reporting notes establish reductions of $1.8 billion in auto loans and $5.4 billion in other consumer loans tied to the transfer to nonbanks. Commercial-bank coverage only; no identified institutions, credit union results or demand/credit quality inference."
+          },
+          "pending": {
+            "prNumber": 455,
+            "head": "fc60e2a73a8be7fbb1057f39e2376d5945c9cbf6",
+            "run": 46250836618,
+            "job": 141308476423,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-29T10:29:17.921Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-29T10:07:21.534Z",
+    "updatedAt": "2026-11-29T10:09:20.633Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
