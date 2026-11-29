@@ -3,6 +3,38 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "credit-union-essential-payments-shared-outage",
+      "title": "Which Payments Must Work During a Shared Outage?",
+      "url": "/insight-credit-union-essential-payments-shared-outage.html",
+      "publishedAt": "2026-11-29",
+      "publicationTimeBasis": "Eastern date; actual public verification is retained separately in the publisher checkpoint.",
+      "section": "insights",
+      "beat": "international-comparisons",
+      "functions": [
+        "operations"
+      ],
+      "technologies": [
+        "core-api-cloud"
+      ],
+      "format": "analysis",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union operations, business continuity, payments and third-party risk leaders",
+      "maturity": "practical-now",
+      "promotionPriority": "Library",
+      "homepageTreatment": "latest-news-first-card",
+      "socialDecision": "held-no-reservation",
+      "internalLinkTargets": [
+        "/news/boe-insurance-crisis-rehearsal.html",
+        "/news/fed-survey-weekend-liquidity-staffing.html"
+      ],
+      "sourceTier": 1,
+      "score": 70.1,
+      "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
+      "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "sourcePublishedAt": "2026-11-26",
+      "sourceLimit": "UK system-wide recovery work is ongoing. It is not U.S. regulation, nor evidence that any institution’s fallback can process and reconcile a member payment."
+    },
+    {
       "id": "adobe-black-friday-online-spend-card-operations-2026",
       "title": "Black Friday Online Spending Rose 11.1%, Adobe Says",
       "url": "/news/adobe-black-friday-online-spend-card-operations-2026.html",
