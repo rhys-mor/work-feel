@@ -2,16 +2,15 @@
   "version": 1,
   "timezone": "America/New_York",
   "current": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "status": "in-progress",
     "outcomeSlot": 1,
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "evaluatedCandidateCount": 9,
+    "evaluatedCandidateCount": 10,
     "beatsSearched": [
       "regulation-policy",
-      "security-fraud",
       "credit-union-industry",
       "financial-reporting",
       "payments-core-fintech",
@@ -20,12 +19,11 @@
       "international-comparisons"
     ],
     "discoveryCoverage": {
-      "date": "2026-11-28",
-      "candidateCount": 9,
-      "candidateShortfallReason": "Nine distinct source/event screens in the shared pool after widening; holiday-week agency and issuer output was thin, and search yielded older, covered, weakly relevant and duplicate listings that were not inflated into new candidates.",
+      "date": "2026-11-29",
+      "candidateCount": 10,
+      "candidateShortfallReason": "Ten distinct dated events screened after opening primary documents and widening; older releases, reposts or general-interest sightings did not supply additional credible distinct candidates.",
       "beatsSearched": [
         "regulation-policy",
-        "security-fraud",
         "credit-union-industry",
         "financial-reporting",
         "payments-core-fintech",
@@ -37,20 +35,22 @@
         {
           "id": "regional-cu-leagues-regulators",
           "status": "searched",
-          "observedAt": "2026-11-28T10:07:46Z",
-          "queryOrRead": "NCUA current release index and sector release listings; read dated credit-union transaction and hosted-core originals",
+          "observedAt": "2026-11-29T10:04:46Z",
+          "queryOrRead": "Read NCUA and credit-union release indexes, issuer supplier renewal and acquisition originals.",
           "sourceUrls": [
             "https://ncua.gov/news/press-releases",
-            "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/",
-            "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/"
+            "https://www.cuinsight.com/press-releases/",
+            "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/",
+            "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/"
           ]
         },
         {
           "id": "function-problem",
           "status": "searched",
-          "observedAt": "2026-11-28T10:07:46Z",
-          "queryOrRead": "U.S. lending and member-service operating changes; compare vendor beta scope and agency threshold original",
+          "observedAt": "2026-11-29T10:04:46Z",
+          "queryOrRead": "Looked for usable lending, servicing and card operations inputs; read Adobe actuals and vendor/regulator originals.",
           "sourceUrls": [
+            "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
             "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
             "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
             "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
@@ -59,19 +59,19 @@
         {
           "id": "independent-data-research",
           "status": "searched",
-          "observedAt": "2026-11-28T10:07:46Z",
-          "queryOrRead": "Household and finance evidence across Federal Reserve H.8, BLS and NCUA quarterly data",
+          "observedAt": "2026-11-29T10:04:46Z",
+          "queryOrRead": "Read exact Friday H.8 release and its reporting-break notes; reviewed household spending evidence.",
           "sourceUrls": [
+            "https://www.federalreserve.gov/releases/H8/h8notes.htm",
             "https://www.federalreserve.gov/releases/h8/current/default.htm",
-            "https://www.bls.gov/news.release/empsit.toc.htm",
-            "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data-summary-reports"
+            "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0"
           ]
         },
         {
           "id": "international-comparisons",
           "status": "searched",
-          "observedAt": "2026-11-28T10:07:46Z",
-          "queryOrRead": "Canadian public statistical release, global open-finance study and UK financial-stability cloud and payments comparison",
+          "observedAt": "2026-11-29T10:04:46Z",
+          "queryOrRead": "Read international finance and operating evidence from Statistics Canada, BIS and the Bank of England.",
           "sourceUrls": [
             "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
             "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
@@ -81,8 +81,8 @@
         {
           "id": "practical-synthesis",
           "status": "searched",
-          "observedAt": "2026-11-28T10:07:46Z",
-          "queryOrRead": "Compare UK payments continuity and cloud exercise findings with domestic NCUA third-party oversight evidence",
+          "observedAt": "2026-11-29T10:04:46Z",
+          "queryOrRead": "Cross-read the UK payment recovery work and its cloud exercise with existing NCUA third-party guidance.",
           "sourceUrls": [
             "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
@@ -91,7 +91,7 @@
         }
       ],
       "practicalSynthesis": {
-        "question": "Which minimum member payment services should a credit union and its providers be able to restore or sustain together?",
+        "question": "What must a credit union and its vendors keep available when multiple payment functions lose a shared provider?",
         "candidateId": "boe-payment-continuity-synthesis"
       },
       "verifiedStructure": true,
@@ -101,7 +101,7 @@
         {
           "candidateId": "fed-h8-nonbank-consumer-loans",
           "eventKey": "fed-h8-nov27-2026-consumer-loan-transfer",
-          "sourceUrl": "https://www.federalreserve.gov/releases/h8/current/default.htm",
+          "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
           "sourcePublishedAt": "2026-11-27T16:15:00-05:00"
         },
         {
@@ -109,6 +109,12 @@
           "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
           "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
           "sourcePublishedAt": "2026-11-26"
+        },
+        {
+          "candidateId": "adobe-black-friday-payments",
+          "eventKey": "adobe-black-friday-online-spending-2026",
+          "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
+          "sourcePublishedAt": "2026-11-28"
         },
         {
           "candidateId": "bis-open-finance-participation",
@@ -158,31 +164,50 @@
     },
     "candidateEvaluations": [
       {
-        "candidateId": "bis-open-finance-participation",
-        "title": "BIS Study Offers Three Questions for Credit Unions Assessing Open Finance",
-        "score": 74.5,
-        "disposition": "selected",
+        "candidateId": "fed-h8-nonbank-consumer-loans",
+        "title": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
+        "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
+        "sourcePublishedAt": "2026-11-27T16:15:00-05:00",
+        "score": 74.4,
+        "status": "selected",
         "reasons": []
       },
       {
-        "candidateId": "fed-h8-nonbank-consumer-loans",
-        "title": "Fed Data Shows a $7.2 Billion Shift of Consumer Loans From Banks to Nonbanks",
+        "candidateId": "bis-open-finance-participation",
+        "title": "BIS Study Offers Three Questions for Credit Unions Assessing Open Finance",
+        "sourceUrl": "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
+        "sourcePublishedAt": "2026-11-26",
         "score": 73.3,
-        "disposition": "qualified",
+        "status": "rejected",
+        "reasons": [
+          "durable-fallback-requires-evidence"
+        ]
+      },
+      {
+        "candidateId": "adobe-black-friday-payments",
+        "title": "Black Friday Online Spending Rose 11.1%, Adobe Says",
+        "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
+        "sourcePublishedAt": "2026-11-28",
+        "score": 71,
+        "status": "qualified-pending-editorial-review",
         "reasons": []
       },
       {
         "candidateId": "boe-payment-continuity-synthesis",
-        "title": "What Credit Unions Can Learn From the UK’s Minimum-Payments Recovery Test",
-        "score": 71.4,
-        "disposition": "qualified",
+        "title": "What Credit Unions Can Learn From the UK’s Minimum-Payments Recovery Work",
+        "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+        "sourcePublishedAt": "2026-11-26",
+        "score": 70.1,
+        "status": "qualified-pending-editorial-review",
         "reasons": []
       },
       {
         "candidateId": "family-savings-liberty",
         "title": "Family Savings Signs Agreement to Assume Liberty Bank Assets and Liabilities",
-        "score": 70.2,
-        "disposition": "rejected",
+        "sourceUrl": "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/",
+        "sourcePublishedAt": "2026-11-24",
+        "score": 68.9,
+        "status": "rejected",
         "reasons": [
           "invalid-or-stale-source-date"
         ]
@@ -190,8 +215,10 @@
       {
         "candidateId": "fhfa-2027-cll",
         "title": "FHFA Raises 2027 Baseline Conforming Loan Limit",
-        "score": 69.6,
-        "disposition": "rejected",
+        "sourceUrl": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+        "sourcePublishedAt": "2026-11-24",
+        "score": 68.3,
+        "status": "rejected",
         "reasons": [
           "invalid-or-stale-source-date"
         ]
@@ -199,8 +226,10 @@
       {
         "candidateId": "hrcu-synergent-renewal",
         "title": "Holy Rosary Credit Union Renews Hosted Symitar and Payments Services for Seven Years",
-        "score": 69,
-        "disposition": "rejected",
+        "sourceUrl": "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/",
+        "sourcePublishedAt": "2026-11-24",
+        "score": 67.8,
+        "status": "rejected",
         "reasons": [
           "invalid-or-stale-source-date"
         ]
@@ -208,8 +237,10 @@
       {
         "candidateId": "eltropy-cuanswers-cbx",
         "title": "Eltropy Extends Loan Texting to CU*Answers CBX and Opens Voice Beta",
-        "score": 67,
-        "disposition": "rejected",
+        "sourceUrl": "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
+        "sourcePublishedAt": "2026-11-24",
+        "score": 65.7,
+        "status": "rejected",
         "reasons": [
           "invalid-or-stale-source-date"
         ]
@@ -217,8 +248,10 @@
       {
         "candidateId": "hpml-threshold",
         "title": "Higher-Priced Mortgage Appraisal Exemption Rises to $35,500",
-        "score": 58.4,
-        "disposition": "rejected",
+        "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+        "sourcePublishedAt": "2026-11-25",
+        "score": 57.1,
+        "status": "rejected",
         "reasons": [
           "invalid-or-stale-source-date",
           "duplicate-or-near-duplicate",
@@ -229,48 +262,56 @@
       {
         "candidateId": "statcan-q3-bop",
         "title": "Statistics Canada Publishes Q3 Balance of Payments",
-        "score": 47.4,
-        "disposition": "rejected",
+        "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+        "sourcePublishedAt": "2026-11-27",
+        "score": 46.1,
+        "status": "rejected",
         "reasons": [
           "score-below-minimum"
         ]
       }
     ],
     "browserReadiness": {
-      "observedAt": "2026-11-28T10:05:31.432Z",
+      "observedAt": "2026-11-29T10:03:16.703Z",
       "status": "local-blocked-ci-fallback-available",
-      "revision": "6a99310cdc0f41acfe1684588d19f932e37f9e97",
-      "reason": "Missing Chromium headless shell revision 1234; cache absent and unchanged. Exact-head PR design-check artifact and actual visual review required."
-    },
-    "alertCycle": {
-      "status": "not-run",
-      "reason": "Separate Operating System ownership."
+      "revision": "2e3916ec46e80549b805349cacf9092b18f72685",
+      "reason": "Missing Chromium headless shell revision 1234; browser cache absent and unchanged."
     },
     "socialDecision": {
       "status": "held-no-reservation",
-      "reason": "No live article or verified fresh complete inventory; retained provider holds unchanged."
+      "reason": "No eligible live article or fresh complete Buffer clearance; existing holds unchanged."
     },
     "regularPublicationSlots": [
       {
         "slot": 1,
         "status": "prepared",
+        "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",
+        "candidateTitle": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
         "accountableOwner": "daily-publisher",
-        "candidateTitle": "BIS Study Offers Three Questions for Credit Unions Assessing Open Finance",
-        "url": "https://creditunionainews.com/insight-bis-open-finance-credit-union-partner-questions.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-28T10:38:38.831Z",
-        "nextAction": "Create one atomic exact-head Insights PR leaving canonical state unchanged; retain full visual and production gates.",
+        "nextReviewAt": "2026-11-29T10:27:21.534Z",
+        "nextAction": "Open exactly one state-preserving article PR and bind the real CI identity.",
         "evidence": {
           "articleSelection": {
-            "candidateId": "bis-open-finance-participation",
-            "eventKey": "bis-fsi-79-open-finance-2026-11-26",
-            "sourceUrl": "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
-            "sourcePublishedAt": "2026-11-26"
+            "candidateId": "fed-h8-nonbank-consumer-loans",
+            "eventKey": "fed-h8-nov27-2026-consumer-loan-transfer",
+            "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
+            "sourcePublishedAt": "2026-11-27T16:15:00-05:00"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-29T10:07:21.534Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Treasury, ALCO, lending and credit risk leaders",
+            "sourceReview": "Federal Reserve’s November 27 H.8 release and reporting notes establish reductions of $1.8 billion in auto loans and $5.4 billion in other consumer loans tied to the transfer to nonbanks. Commercial-bank coverage only; no identified institutions, credit union results or demand/credit quality inference."
           }
         }
       }
     ],
-    "updatedAt": "2026-11-28T10:08:38.831Z"
+    "updatedAt": "2026-11-29T10:07:21.534Z",
+    "alertCycle": {
+      "status": "not-run",
+      "reason": "Separate CUAI Operating System ownership."
+    }
   },
   "history": [
     {
@@ -20259,6 +20300,277 @@
         "reason": "Alerts remain owned by the separate CUAI Operating System."
       },
       "blockedReason": "2/10 core articles are live after a complete 25-candidate scan with eight remaining independently qualified core candidates and four qualified backups. The serialized exact-head release path consumed this run's safe execution window while repairing one state-schema regression and one article-asset path regression; the remaining packages could not complete P/H/C/V/M/F without weakening validation or inventing checkpoints. No filler, parallel release, retrospective carryover, or relaxed evidence gate."
+    },
+    {
+      "date": "2026-11-28",
+      "status": "in-progress",
+      "outcomeSlot": 1,
+      "fullArticleCount": 0,
+      "alertCount": 0,
+      "publications": [],
+      "evaluatedCandidateCount": 9,
+      "beatsSearched": [
+        "regulation-policy",
+        "security-fraud",
+        "credit-union-industry",
+        "financial-reporting",
+        "payments-core-fintech",
+        "regional-cu-primary",
+        "workforce-household-data",
+        "international-comparisons"
+      ],
+      "discoveryCoverage": {
+        "date": "2026-11-28",
+        "candidateCount": 9,
+        "candidateShortfallReason": "Nine distinct source/event screens in the shared pool after widening; holiday-week agency and issuer output was thin, and search yielded older, covered, weakly relevant and duplicate listings that were not inflated into new candidates.",
+        "beatsSearched": [
+          "regulation-policy",
+          "security-fraud",
+          "credit-union-industry",
+          "financial-reporting",
+          "payments-core-fintech",
+          "regional-cu-primary",
+          "workforce-household-data",
+          "international-comparisons"
+        ],
+        "directions": [
+          {
+            "id": "regional-cu-leagues-regulators",
+            "status": "searched",
+            "observedAt": "2026-11-28T10:07:46Z",
+            "queryOrRead": "NCUA current release index and sector release listings; read dated credit-union transaction and hosted-core originals",
+            "sourceUrls": [
+              "https://ncua.gov/news/press-releases",
+              "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/",
+              "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/"
+            ]
+          },
+          {
+            "id": "function-problem",
+            "status": "searched",
+            "observedAt": "2026-11-28T10:07:46Z",
+            "queryOrRead": "U.S. lending and member-service operating changes; compare vendor beta scope and agency threshold original",
+            "sourceUrls": [
+              "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
+              "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+              "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
+            ]
+          },
+          {
+            "id": "independent-data-research",
+            "status": "searched",
+            "observedAt": "2026-11-28T10:07:46Z",
+            "queryOrRead": "Household and finance evidence across Federal Reserve H.8, BLS and NCUA quarterly data",
+            "sourceUrls": [
+              "https://www.federalreserve.gov/releases/h8/current/default.htm",
+              "https://www.bls.gov/news.release/empsit.toc.htm",
+              "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data-summary-reports"
+            ]
+          },
+          {
+            "id": "international-comparisons",
+            "status": "searched",
+            "observedAt": "2026-11-28T10:07:46Z",
+            "queryOrRead": "Canadian public statistical release, global open-finance study and UK financial-stability cloud and payments comparison",
+            "sourceUrls": [
+              "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+              "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
+              "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+            ]
+          },
+          {
+            "id": "practical-synthesis",
+            "status": "searched",
+            "observedAt": "2026-11-28T10:07:46Z",
+            "queryOrRead": "Compare UK payments continuity and cloud exercise findings with domestic NCUA third-party oversight evidence",
+            "sourceUrls": [
+              "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+              "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
+              "https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/evaluating-third-party-relationships"
+            ]
+          }
+        ],
+        "practicalSynthesis": {
+          "question": "Which minimum member payment services should a credit union and its providers be able to restore or sustain together?",
+          "candidateId": "boe-payment-continuity-synthesis"
+        },
+        "verifiedStructure": true,
+        "completeCoverage": true,
+        "accessBlocked": [],
+        "candidateInventory": [
+          {
+            "candidateId": "fed-h8-nonbank-consumer-loans",
+            "eventKey": "fed-h8-nov27-2026-consumer-loan-transfer",
+            "sourceUrl": "https://www.federalreserve.gov/releases/h8/current/default.htm",
+            "sourcePublishedAt": "2026-11-27T16:15:00-05:00"
+          },
+          {
+            "candidateId": "boe-payment-continuity-synthesis",
+            "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
+            "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "sourcePublishedAt": "2026-11-26"
+          },
+          {
+            "candidateId": "bis-open-finance-participation",
+            "eventKey": "bis-fsi-79-open-finance-2026-11-26",
+            "sourceUrl": "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
+            "sourcePublishedAt": "2026-11-26"
+          },
+          {
+            "candidateId": "hrcu-synergent-renewal",
+            "eventKey": "holy-rosary-cu-synergent-renewal-nov2026",
+            "sourceUrl": "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/",
+            "sourcePublishedAt": "2026-11-24"
+          },
+          {
+            "candidateId": "eltropy-cuanswers-cbx",
+            "eventKey": "eltropy-cuanswers-cbx-nov2026",
+            "sourceUrl": "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
+            "sourcePublishedAt": "2026-11-24"
+          },
+          {
+            "candidateId": "family-savings-liberty",
+            "eventKey": "family-savings-liberty-bank-transaction-2026-11-24",
+            "sourceUrl": "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/",
+            "sourcePublishedAt": "2026-11-24"
+          },
+          {
+            "candidateId": "fhfa-2027-cll",
+            "eventKey": "fhfa-2027-conforming-loan-limits-2026-11-24",
+            "sourceUrl": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+            "sourcePublishedAt": "2026-11-24"
+          },
+          {
+            "candidateId": "statcan-q3-bop",
+            "eventKey": "statcan-2026-q3-balance-of-payments",
+            "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+            "sourcePublishedAt": "2026-11-27"
+          },
+          {
+            "candidateId": "hpml-threshold",
+            "eventKey": "fed-cfpb-occ-2027-hpml-appraisal-threshold",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+            "sourcePublishedAt": "2026-11-25"
+          }
+        ],
+        "candidateTarget": 24,
+        "releaseReady": false
+      },
+      "candidateEvaluations": [
+        {
+          "candidateId": "bis-open-finance-participation",
+          "title": "BIS Study Offers Three Questions for Credit Unions Assessing Open Finance",
+          "score": 74.5,
+          "disposition": "selected",
+          "reasons": []
+        },
+        {
+          "candidateId": "fed-h8-nonbank-consumer-loans",
+          "title": "Fed Data Shows a $7.2 Billion Shift of Consumer Loans From Banks to Nonbanks",
+          "score": 73.3,
+          "disposition": "qualified",
+          "reasons": []
+        },
+        {
+          "candidateId": "boe-payment-continuity-synthesis",
+          "title": "What Credit Unions Can Learn From the UK’s Minimum-Payments Recovery Test",
+          "score": 71.4,
+          "disposition": "qualified",
+          "reasons": []
+        },
+        {
+          "candidateId": "family-savings-liberty",
+          "title": "Family Savings Signs Agreement to Assume Liberty Bank Assets and Liabilities",
+          "score": 70.2,
+          "disposition": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date"
+          ]
+        },
+        {
+          "candidateId": "fhfa-2027-cll",
+          "title": "FHFA Raises 2027 Baseline Conforming Loan Limit",
+          "score": 69.6,
+          "disposition": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date"
+          ]
+        },
+        {
+          "candidateId": "hrcu-synergent-renewal",
+          "title": "Holy Rosary Credit Union Renews Hosted Symitar and Payments Services for Seven Years",
+          "score": 69,
+          "disposition": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date"
+          ]
+        },
+        {
+          "candidateId": "eltropy-cuanswers-cbx",
+          "title": "Eltropy Extends Loan Texting to CU*Answers CBX and Opens Voice Beta",
+          "score": 67,
+          "disposition": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date"
+          ]
+        },
+        {
+          "candidateId": "hpml-threshold",
+          "title": "Higher-Priced Mortgage Appraisal Exemption Rises to $35,500",
+          "score": 58.4,
+          "disposition": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date",
+            "duplicate-or-near-duplicate",
+            "duplicate-or-near-duplicate",
+            "score-below-minimum"
+          ]
+        },
+        {
+          "candidateId": "statcan-q3-bop",
+          "title": "Statistics Canada Publishes Q3 Balance of Payments",
+          "score": 47.4,
+          "disposition": "rejected",
+          "reasons": [
+            "score-below-minimum"
+          ]
+        }
+      ],
+      "browserReadiness": {
+        "observedAt": "2026-11-28T10:05:31.432Z",
+        "status": "local-blocked-ci-fallback-available",
+        "revision": "6a99310cdc0f41acfe1684588d19f932e37f9e97",
+        "reason": "Missing Chromium headless shell revision 1234; cache absent and unchanged. Exact-head PR design-check artifact and actual visual review required."
+      },
+      "alertCycle": {
+        "status": "not-run",
+        "reason": "Separate Operating System ownership."
+      },
+      "socialDecision": {
+        "status": "held-no-reservation",
+        "reason": "No live article or verified fresh complete inventory; retained provider holds unchanged."
+      },
+      "regularPublicationSlots": [
+        {
+          "slot": 1,
+          "status": "prepared",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "BIS Study Offers Three Questions for Credit Unions Assessing Open Finance",
+          "url": "https://creditunionainews.com/insight-bis-open-finance-credit-union-partner-questions.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-11-28T10:38:38.831Z",
+          "nextAction": "Create one atomic exact-head Insights PR leaving canonical state unchanged; retain full visual and production gates.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "bis-open-finance-participation",
+              "eventKey": "bis-fsi-79-open-finance-2026-11-26",
+              "sourceUrl": "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
+              "sourcePublishedAt": "2026-11-26"
+            }
+          }
+        }
+      ],
+      "updatedAt": "2026-11-28T10:08:38.831Z"
     }
   ]
 }
