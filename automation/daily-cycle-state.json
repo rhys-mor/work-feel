@@ -537,13 +537,13 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Which Payments Must Work During a Shared Outage?",
         "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
         "nextReviewAt": "2026-11-29T20:29:19.551Z",
-        "nextAction": "Inspect exact hosted results and verify mobile and desktop evidence before release.",
+        "nextAction": "Merge only exact approved head and verify matching live deployment.",
         "evidence": {
           "articleSelection": {
             "candidateId": "boe-payment-continuity-synthesis",
@@ -565,11 +565,40 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-11-29T20:29:19.551Z"
+          },
+          "terminalValidation": {
+            "head": "d0b0ae5b936167a48e2217c55198acba1e515070",
+            "run": 46305154008,
+            "job": 141478691200,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-11-29T20:38:00.279Z"
+          },
+          "terminalAcceptance": {
+            "prNumber": 457,
+            "head": "d0b0ae5b936167a48e2217c55198acba1e515070",
+            "run": 46305154008,
+            "job": 141478691200,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-11-29T20:39:43.058Z",
+            "artifactId": 15328796121,
+            "artifactRevision": "d0b0ae5b936167a48e2217c55198acba1e515070",
+            "artifactSha256": "sha256:873c60836c86eec7e71f4e0493283c190c60e3fc0d760a72a02b08dd790961df",
+            "viewports": [
+              390,
+              1440
+            ],
+            "observations": [
+              "390 px article examined top through footer: headline and date fit; complete diagram, readable body sections and inline source links, separated single follow card and related items; no clipping or overlap.",
+              "1440 px article examined top through footer: intact navigation, date, hero, typography, links, follow card and related coverage. At both widths homepage and Insights show the new linked analysis card with correct artwork, title and section; no visual layout defect."
+            ]
           }
         }
       }
     ],
-    "updatedAt": "2026-11-29T20:12:40.009Z",
+    "updatedAt": "2026-11-29T20:39:43.058Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
