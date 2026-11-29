@@ -3,6 +3,38 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "adobe-black-friday-online-spend-card-operations-2026",
+      "title": "Black Friday Online Spending Rose 11.1%, Adobe Says",
+      "url": "/news/adobe-black-friday-online-spend-card-operations-2026.html",
+      "publishedAt": "2026-11-29",
+      "publicationTimeBasis": "Original publication date, Eastern day precision; actual production verification is retained in canonical daily-cycle state.",
+      "section": "news",
+      "beat": "payments-core-fintech",
+      "functions": [
+        "payments-deposits"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "primaryAudience": "Card operations, payments and fraud leaders",
+      "maturity": "practical-now",
+      "promotionPriority": "Standard",
+      "socialDecision": "held-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/fed-survey-weekend-liquidity-staffing.html",
+        "/news/mesh-mcp-payment-integration-controls.html"
+      ],
+      "sourceTier": 1,
+      "score": 71,
+      "eventKey": "adobe-black-friday-online-spending-2026",
+      "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
+      "sourcePublishedAt": "2026-11-28",
+      "sourceLimit": "Adobe online retail spending is not credit-union volume, approval rates, fraud loss or a prediction; the Cyber Monday figure is a forecast."
+    },
+    {
       "id": "fed-bank-consumer-loans-nonbank-transfer-november-2026",
       "title": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
       "url": "/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",

@@ -3,6 +3,24 @@
   "description": "Append one record for every production hero image. Keep at least the most recent 50 records.",
   "images": [
     {
+      "id": "adobe-black-friday-online-spend-card-operations-2026",
+      "medium": "vector-editorial",
+      "subject": "online-checkout-and-issuer-decisions",
+      "composition": "checkout-to-response-icons",
+      "perspective": "flat-orthographic",
+      "palette": "petrol-mint-copper",
+      "lighting": "graphic-flat-light",
+      "texture": "geometric-vector",
+      "scene": "a shopping cart in a checkout window followed by three distinct issuer-response symbols",
+      "articleUrl": "/news/adobe-black-friday-online-spend-card-operations-2026.html",
+      "imagePath": "/assets/adobe-black-friday-online-spend-card-operations-2026.svg",
+      "publishedAt": "2026-11-29",
+      "width": 1200,
+      "height": 630,
+      "selectionReason": "An illustrative flow distinguishes the retailer event and issuer decisions, without fabricating a real dashboard, a rate or a sales trend.",
+      "rights": "Original CUAI vector; no real data, logo or provider interface."
+    },
+    {
       "id": "fed-bank-consumer-loans-nonbank-transfer-november-2026",
       "medium": "vector-editorial",
       "subject": "portfolio-transfer",
