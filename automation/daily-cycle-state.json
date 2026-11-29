@@ -537,13 +537,13 @@
       },
       {
         "slot": 3,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Which Payments Must Work During a Shared Outage?",
         "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T20:27:44.854Z",
-        "nextAction": "Create the atomic owned Insights package and bind exact hosted job.",
+        "nextReviewAt": "2026-11-29T20:29:19.551Z",
+        "nextAction": "Inspect exact hosted results and verify mobile and desktop evidence before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "boe-payment-continuity-synthesis",
@@ -556,11 +556,20 @@
             "classification": "Library",
             "primaryFunctionalAudience": "Credit-union operations, business continuity, payments and third-party risk leaders",
             "sourceReview": "The Bank of England November 26 report, October SIMEX26 briefing and active U.S. NCUA third-party guidance provide a distinct Library synthesis about verified member-payment outcomes under correlated provider failure. The UK exercise was simulated and the Bank’s work is not U.S. regulation."
+          },
+          "pending": {
+            "prNumber": 457,
+            "head": "d0b0ae5b936167a48e2217c55198acba1e515070",
+            "run": 46305154008,
+            "job": 141478691200,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-29T20:29:19.551Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-29T20:10:44.854Z",
+    "updatedAt": "2026-11-29T20:12:40.009Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
