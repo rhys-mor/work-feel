@@ -289,8 +289,8 @@
         "candidateTitle": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T10:29:17.921Z",
-        "nextAction": "Verify the exact hosted CI result and actual desktop/mobile artifact; hold merge until accepted.",
+        "nextReviewAt": "2026-11-29T10:54:17.079Z",
+        "nextAction": "Inspect replacement CI and exact rendered artifact; never accept the superseded revision.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fed-h8-nonbank-consumer-loans",
@@ -306,17 +306,43 @@
           },
           "pending": {
             "prNumber": 455,
-            "head": "fc60e2a73a8be7fbb1057f39e2376d5945c9cbf6",
-            "run": 46250836618,
-            "job": 141308476423,
+            "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
+            "run": 46251109065,
+            "job": 141313741376,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-29T10:29:17.921Z"
-          }
+            "nextReviewAt": "2026-11-29T10:54:17.079Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 455,
+              "head": "fc60e2a73a8be7fbb1057f39e2376d5945c9cbf6",
+              "run": 46250836618,
+              "job": 141308476423,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-29T10:29:17.921Z",
+              "observedAt": "2026-11-29T10:29:18.397Z",
+              "status": "superseded",
+              "reason": "Removed duplicate briefing invitation; result cannot clear new head.",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "terminalValidation": {
+                "head": "fc60e2a73a8be7fbb1057f39e2376d5945c9cbf6",
+                "run": 46250836618,
+                "job": 141308476423,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-11-29T10:29:18.397Z"
+              }
+            }
+          ]
         }
       }
     ],
-    "updatedAt": "2026-11-29T10:09:20.633Z",
+    "updatedAt": "2026-11-29T10:29:18.397Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
