@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import guards from '../lib/daily-cycle-guards.cjs';
+import gitBlob from '../lib/read-git-blob.cjs';
+const { readGitBlob } = gitBlob;
 
 const statePath = process.argv[2] || 'automation/daily-cycle-state.json';
 const requestedBaseRef = process.argv[3] || process.env.CUAI_BASE_REF || 'main';
@@ -34,21 +36,21 @@ if (!candidateRef && !fs.existsSync(statePath)) {
 }
 
 let candidateBytes;
-try { candidateBytes = candidateRef ? execFileSync('git', ['show', `${candidateRef}:${statePath}`]) : fs.readFileSync(statePath); }
+try { candidateBytes = candidateRef ? readGitBlob(`${candidateRef}:${statePath}`) : fs.readFileSync(statePath); }
 catch { fail('candidate state unavailable at exact revision'); }
 const candidate = readJson('candidate state', candidateBytes);
 
 let baseBytes;
 let baseRef = requestedBaseRef;
 try {
-  baseBytes = execFileSync('git', ['show', `${baseRef}:${statePath}`]);
+  baseBytes = readGitBlob(`${baseRef}:${statePath}`);
 } catch {
   if (requestedBaseRef !== 'main') {
     fail(`could not read ${statePath} from base ref ${requestedBaseRef}`);
   }
   baseRef = 'HEAD^';
   try {
-    baseBytes = execFileSync('git', ['show', `${baseRef}:${statePath}`]);
+    baseBytes = readGitBlob(`${baseRef}:${statePath}`);
   } catch {
     fail(`could not read a base copy of ${statePath}; pass an explicit base ref`);
   }

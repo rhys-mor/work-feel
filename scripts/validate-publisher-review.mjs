@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import planner from '../lib/publisher-write-plan.cjs';
+import gitBlob from '../lib/read-git-blob.cjs';
+const { readGitBlob } = gitBlob;
 const statePath = 'automation/daily-cycle-state.json';
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 const eventBase = process.argv[2], head = process.argv[3] || git('rev-parse', 'HEAD');
@@ -27,7 +29,7 @@ const files = git('diff', '--name-status', '--no-renames', mergeBase, head).spli
 });
 const isArticle = file => file.status === 'added' && (/^news\/[^/]+\.html$/.test(file.path) || /^insight-[^/]+\.html$/.test(file.path));
 if (files.some(isArticle)) {
-    const state = JSON.parse(git('show', `${base}:${statePath}`));
+    const state = JSON.parse(readGitBlob(`${base}:${statePath}`).toString('utf8').trim());
     const stateBlob = ref => git('rev-parse', `${ref}:${statePath}`);
     const result = planner.validateArticleReview({
       mergeBase: { sha: mergeBase, stateBlob: stateBlob(mergeBase) },

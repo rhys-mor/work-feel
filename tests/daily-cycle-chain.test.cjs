@@ -15,7 +15,7 @@ function fixture(t) {
   const write = s => fs.writeFileSync(path.join(dir, 'automation/daily-cycle-state.json'), JSON.stringify(s));
   const commit = title => { git('add', '.'); git('commit', '-qm', title); return git('rev-parse', 'HEAD'); };
   write(state); const baseline = commit('accepted test baseline');
-  for (const file of ['scripts/validate-daily-cycle-preservation.mjs', 'lib/daily-cycle-guards.cjs', 'automation/publishing-rules.json']) fs.copyFileSync(path.join(__dirname, '..', file), path.join(dir, file));
+  for (const file of ['scripts/validate-daily-cycle-preservation.mjs', 'lib/daily-cycle-guards.cjs', 'lib/read-git-blob.cjs', 'automation/publishing-rules.json']) fs.copyFileSync(path.join(__dirname, '..', file), path.join(dir, file));
   const source = fs.readFileSync(path.join(__dirname, '../scripts/validate-daily-cycle-chain.mjs'), 'utf8');
   assert.equal((source.match(/aa43cf2782628289bd927c480799ba15b45af4be/g) || []).length, 1);
   // Only the isolated test copy substitutes the synthetic accepted commit.
