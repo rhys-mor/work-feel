@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-29",
     "status": "in-progress",
-    "outcomeSlot": 2,
+    "outcomeSlot": 3,
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -534,9 +534,33 @@
         },
         "productionCommit": "28a5ffef44b4062d8168a238f001146c93f501f8",
         "verifiedAt": "2026-11-29T20:10:03.340Z"
+      },
+      {
+        "slot": 3,
+        "status": "prepared",
+        "candidateTitle": "Which Payments Must Work During a Shared Outage?",
+        "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html",
+        "accountableOwner": "daily-publisher",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-11-29T20:27:44.854Z",
+        "nextAction": "Create the atomic owned Insights package and bind exact hosted job.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "boe-payment-continuity-synthesis",
+            "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
+            "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "sourcePublishedAt": "2026-11-26"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-29T20:10:44.854Z",
+            "classification": "Library",
+            "primaryFunctionalAudience": "Credit-union operations, business continuity, payments and third-party risk leaders",
+            "sourceReview": "The Bank of England November 26 report, October SIMEX26 briefing and active U.S. NCUA third-party guidance provide a distinct Library synthesis about verified member-payment outcomes under correlated provider failure. The UK exercise was simulated and the Bank’s work is not U.S. regulation."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-11-29T20:09:06.290Z",
+    "updatedAt": "2026-11-29T20:10:44.854Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
