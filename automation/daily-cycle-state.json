@@ -401,13 +401,13 @@
       },
       {
         "slot": 2,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
         "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T18:49:23.921Z",
-        "nextAction": "Hold PR #456 and later slots. Investigate publisher-write-ordering regressions reporting candidate state unavailable at exact revision; require passing exact run with rendered evidence before release.",
+        "nextReviewAt": "2026-11-29T19:07:40.191Z",
+        "nextAction": "Verify exact corrected hosted full-history and visual evidence before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "adobe-black-friday-payments",
@@ -423,27 +423,41 @@
           },
           "pending": {
             "prNumber": 456,
-            "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
-            "run": 46294250925,
-            "job": 141444504900,
+            "head": "d78c6640ab426d597c4581aee5db82beded4654f",
+            "run": 46297665786,
+            "job": 141455203754,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-29T18:31:22.996Z"
+            "nextReviewAt": "2026-11-29T19:07:40.191Z"
           },
-          "terminalValidation": {
-            "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
-            "run": 46294250925,
-            "job": 141444504900,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
-            "observedAt": "2026-11-29T18:18:35.998Z"
-          }
+          "validationHistory": [
+            {
+              "prNumber": 456,
+              "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
+              "run": 46294250925,
+              "job": 141444504900,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-29T18:31:22.996Z",
+              "status": "superseded",
+              "observedAt": "2026-11-29T18:52:40.191Z",
+              "reason": "Approved exact-blob reader repair; old head failed before visual checks",
+              "terminalValidation": {
+                "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
+                "run": 46294250925,
+                "job": 141444504900,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-11-29T18:18:35.998Z"
+              }
+            }
+          ]
         }
       }
     ],
-    "updatedAt": "2026-11-29T18:19:23.921Z",
+    "updatedAt": "2026-11-29T18:52:40.191Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
