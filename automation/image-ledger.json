@@ -3,6 +3,24 @@
   "description": "Append one record for every production hero image. Keep at least the most recent 50 records.",
   "images": [
     {
+      "id": "credit-union-essential-payments-shared-outage",
+      "medium": "vector-editorial",
+      "subject": "shared-payment-dependency",
+      "composition": "converging-paths-and-alternate-route",
+      "perspective": "flat-orthographic",
+      "palette": "charcoal-lilac-green-coral",
+      "lighting": "graphic-flat-light",
+      "texture": "geometric-vector",
+      "scene": "Three routes share a junction while an independent route reaches a separate endpoint",
+      "selectionReason": "Shows the distinction between multiple providers and an independently usable fallback. No real systems, brands or payment volumes depicted.",
+      "articleUrl": "/insight-credit-union-essential-payments-shared-outage.html",
+      "imagePath": "/assets/credit-union-essential-payments-shared-outage.svg",
+      "publishedAt": "2026-11-29",
+      "width": 1200,
+      "height": 630,
+      "rights": "Original CUAI vector; no real data, logo or provider interface."
+    },
+    {
       "id": "adobe-black-friday-online-spend-card-operations-2026",
       "medium": "vector-editorial",
       "subject": "online-checkout-and-issuer-decisions",

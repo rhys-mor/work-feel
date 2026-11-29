@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Payments Must Work During a Shared Outage? | CreditUnionAI News</title><meta name="description" content="Bank of England resilience work asks which member payments can go through and reconcile when several providers share a dependency."><link rel="canonical" href="https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="CreditUnionAI News"><meta property="og:title" content="Which Payments Must Work During a Shared Outage?"><meta property="og:description" content="A practical way to test what still works when several payments providers depend on the same service."><meta property="og:url" content="https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html"><meta property="og:image" content="https://creditunionainews.com/assets/credit-union-essential-payments-shared-outage.svg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-11-29"><meta property="article:modified_time" content="2026-11-29"><meta property="article:section" content="Insights">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Which Payments Must Work During a Shared Outage?"><meta name="twitter:description" content="A practical way to test what still works when several payments providers depend on the same service."><meta name="twitter:image" content="https://creditunionainews.com/assets/credit-union-essential-payments-shared-outage.svg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RF6EFK06G5"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-RF6EFK06G5');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Which Payments Must Work During a Shared Outage?","description":"Bank of England resilience work asks which member payments can go through and reconcile when several providers share a dependency.","datePublished":"2026-11-29","dateModified":"2026-11-29","mainEntityOfPage":{"@type":"WebPage","@id":"https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html"},"image":{"@type":"ImageObject","url":"https://creditunionainews.com/assets/credit-union-essential-payments-shared-outage.svg","width":1200,"height":630},"author":{"@type":"Organization","name":"CreditUnionAI News Staff","url":"https://creditunionainews.com/about.html"},"publisher":{"@type":"Organization","name":"CreditUnionAI News","url":"https://creditunionainews.com/","logo":{"@type":"ImageObject","url":"https://creditunionainews.com/assets/download.png"}},"articleSection":"Insights","keywords":["payment continuity","shared dependencies","credit unions","third-party risk","reconciliation"]}</script><link rel="stylesheet" href="/assets/styles.css"></head>
+<body data-section="insights" data-editorial-function="operations" data-technology="core-api-cloud" data-content-format="analysis" data-audience="functional-leader" data-maturity="practical-now"><a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+    <div class="container navbar">
+      <a href="/" class="brand" aria-label="CreditUnionAI News home">
+        <img src="/assets/download.png" alt="CreditUnionAI News" class="brand-logo">
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-navigation" class="nav-links" aria-label="Primary navigation">
+        <a href="/alerts/">Alerts</a>
+        <a href="/news.html">News</a>
+        <a href="/topics.html">Topics</a>
+        <a href="/insights.html">Insights</a>
+        <a href="/intelligence/">Intelligence</a>
+        <a href="/tools/roi.html">Tools</a>
+        <a href="/episodes.html">Episodes</a>
+        <a class="nav-subscribe" href="/newsletter.html">Briefings</a>
+        <a class="social-link nav-linkedin" data-linkedin-placement="navigation" href="https://www.linkedin.com/company/creditunionai-news/" target="_blank" rel="noopener" aria-label="Follow CreditUnionAI News on LinkedIn"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452H17.21v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.985V9h3.111v1.561h.043c.434-.82 1.494-1.685 3.073-1.685 3.287 0 3.894 2.164 3.894 4.977v6.599zM5.337 7.433a1.804 1.804 0 1 1 0-3.608 1.804 1.804 0 0 1 0 3.608zM6.956 20.452H3.719V9h3.237v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.727v20.545C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.273V1.727C24 .774 23.2 0 22.222 0h.003z"/></svg><span>Follow on LinkedIn</span></a>
+      </nav>
+    </div>
+  </header>
+<main id="main-content" tabindex="-1"><section class="section"><div class="container"><article class="article-shell"><header class="article-header"><div class="article-kicker-row"><a class="link" href="/insights.html">← Back to Insights</a><span class="label-tag label-analysis">Analysis</span></div><h1 class="page-title">Which Payments Must Work During a Shared Outage?</h1><time class="article-date" datetime="2026-11-29">November 29, 2026</time><p class="article-byline">By CreditUnionAI News Staff</p><div class="article-tags"><span class="tag">Operations</span></div><p class="article-summary">A practical way to test what still works when several payments providers depend on the same service.</p></header>
+<img class="article-hero" src="/assets/credit-union-essential-payments-shared-outage.svg" width="1200" height="630" alt="Diagram of three payment routes sharing one failed junction and a separate route reaching a verified endpoint; not a real network map.">
+<div class="article-body">
+<p>A card processor and an online banking provider can have separate recovery plans and still depend on the same service to authorize payments or show account balances. That is the problem behind a question the <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026" target="_blank" rel="noopener noreferrer" data-track="source_click">Bank of England posed in its November financial stability report</a>: Which activities must keep running, or be restored quickly, if a severe disruption affects several firms at once?</p>
+<p>The Bank is working with industry to identify those minimum activities and to find out whether existing recovery arrangements can support them together. It started with retail and wholesale payments and parts of the sterling rates markets. This is UK work in progress, not a new U.S. credit-union requirement or a finished list. The useful question for a U.S. credit union is more local: Which member payment can actually reach the recipient while a shared dependency is down?</p>
+<h2 class="section-title">Name the payment outcome, not the system</h2>
+<p>Pick one member obligation that cannot simply wait until every system is back. Suppose the credit union chooses a member using a debit card to buy groceries. Is the minimum service an authorization for an eligible purchase, confirmation that the merchant has accepted it, or also a timely balance and a receipt the member can trust? A processor might be able to authorize some purchases while the core is unavailable. The credit union still needs to know what members will see, what limits apply and how those approvals will be recorded when the connection returns.</p>
+<p>For a different service, such as receiving a payroll deposit, the minimum is different. A file arriving at a processor is not the same as money available to a member. If amounts cannot be posted safely, operations needs to know who can verify receipt and what the contact center should say without promising funds are available.</p>
+<h2 class="section-title">Ask both vendors about the same failure</h2>
+<p>The Bank of England and UK Finance’s Cross-Market Operational Resilience Group <a href="https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise" target="_blank" rel="noopener noreferrer" data-track="source_click">rehearsed a global cloud disruption in October</a> with banks, market infrastructure operators and authorities. That was a simulation, not proof that specific services stayed available. Its relevance to a credit union is the shared scenario: vendors should answer the same failure question at the same time.</p>
+<p>Give the core, processor and digital banking teams the same starting assumption. If the usual status dashboard is unavailable, how does each team establish what happened? Can the staff who authorize the workaround still sign in or reach each other? Does the proposed fallback rely on the same identity service or network connection as the primary? If providers will not disclose details, ask them to demonstrate the narrower capability and say what their test does not cover. A recovery-time promise alone cannot answer those questions.</p>
+<p>The <a href="https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/evaluating-third-party-relationships" target="_blank" rel="noopener noreferrer" data-track="source_click">NCUA’s existing third-party guidance</a> points federally insured credit unions toward planning, due diligence and controls suited to the importance of the service and the risk of the relationship. It does not turn the UK exercise into a domestic standard. Vendor management can use the credit union’s chosen payment outcome to ask for more useful evidence than a general statement about uptime.</p>
+<h2 class="section-title">Recovery is not finished until payments agree</h2>
+<p>Include a test payment for which the earlier outcome is uncertain. When systems return, compare what the processor authorized with what actually posted, cleared or was reversed. Do not treat a timed-out response as proof the payment failed, or automatically repeat it. Ask who owns the exceptions, what provides enough evidence to release them, and how the member is told when the records disagree.</p>
+<p>Use a synthetic transaction in a test environment and keep a short record of each handoff: the time the instruction arrived, the reference carried across systems and the record that established the final outcome. If a stand-in can approve purchases but cannot return consistent references for later reconciliation, test that limitation explicitly. Decide in advance which transactions should pause rather than be accepted on incomplete data.</p>
+<p>The exercise is useful if it gives operations a decision: which payment service stayed available, which workaround relied on the same failure point, and what could not yet be reconciled. Mark any step vendors could only describe as unverified, then plan the next test around that gap. That tells the credit union more than a report that each vendor brought its system back.</p>
+</div>
+<section class="related-coverage" aria-labelledby="related-heading"><h2 id="related-heading" class="section-title">Related coverage</h2><div class="grid cards-2"><article class="card"><h3 class="card-title"><a href="/news/boe-insurance-crisis-rehearsal.html">A UK Crisis Exercise Shows What Recovery Rehearsals Need to Prove</a></h3><p>Lessons on what evidence a crisis rehearsal should produce.</p></article><article class="card"><h3 class="card-title"><a href="/news/fed-survey-weekend-liquidity-staffing.html">Fed Survey Finds Weekend Payment Plans Outpace Added Liquidity Staffing</a></h3><p>A separate look at who is available when payment activity moves outside normal hours.</p></article></div></section></article></div></section></main>
+<footer class="footer">
+    <div class="container footer-shell">
+      <div class="footer-brand">© CreditUnionAI News</div>
+      <div class="footer-links">
+        <a href="/alerts/">Alerts</a>
+        <a href="/news.html">News</a>
+        <a href="/insights.html">Insights</a>
+        <a href="/topics.html">Topics</a>
+        <a href="/intelligence/">Intelligence</a>
+        <a href="/tools/roi.html">Tools</a>
+        <a href="/episodes.html">Episodes</a>
+        <a href="/newsletter.html">Briefings</a>
+        <a href="/sponsorships/">Sponsorships</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/corrections.html">Editorial Standards</a>
+        <a href="/privacy.html">Privacy</a>
+        <a class="social-link" href="https://www.linkedin.com/company/creditunionai-news/" target="_blank" rel="noopener" aria-label="Follow CreditUnionAI News on LinkedIn"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452H17.21v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.985V9h3.111v1.561h.043c.434-.82 1.494-1.685 3.073-1.685 3.287 0 3.894 2.164 3.894 4.977v6.599zM5.337 7.433a1.804 1.804 0 1 1 0-3.608 1.804 1.804 0 0 1 0 3.608zM6.956 20.452H3.719V9h3.237v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.727v20.545C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.273V1.727C24 .774 23.2 0 22.222 0h.003z"/></svg><span class="sr-only">LinkedIn</span></a>
+      </div>
+    </div>
+  </footer><script src="/assets/app.js"></script></body></html>

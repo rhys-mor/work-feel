@@ -3,11 +3,11 @@
   "lastStandardRun": "2026-11-23T22:18:27.494Z",
   "lastBreakingRun": "2026-10-29T07:10:00-04:00",
   "lastPublishedArticle": {
-    "title": "Black Friday Online Spending Rose 11.1%, Adobe Says",
-    "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
+    "title": "Which Payments Must Work During a Shared Outage?",
+    "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html",
     "publishedAt": "2026-11-29",
-    "publicationTimeBasis": "Eastern publication date; actual production verification is recorded separately in the owned slot.",
-    "route": "news"
+    "publicationTimeBasis": "Eastern publication date; actual public verification is recorded separately in canonical state.",
+    "route": "insights"
   },
   "failedCandidates": [
     {
