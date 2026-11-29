@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-29",
     "status": "in-progress",
-    "outcomeSlot": 1,
+    "outcomeSlot": 2,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -398,9 +398,33 @@
         },
         "productionCommit": "be464345228cbd3f9ffcbcd4025f01885b92fd46",
         "verifiedAt": "2026-11-29T17:49:29.208Z"
+      },
+      {
+        "slot": 2,
+        "status": "prepared",
+        "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
+        "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
+        "accountableOwner": "daily-publisher",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-11-29T18:43:22.007Z",
+        "nextAction": "Open one atomic exact-head article PR and retain its exact hosted validation checkpoint; local Chromium is unavailable.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "adobe-black-friday-payments",
+            "eventKey": "adobe-black-friday-online-spending-2026",
+            "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
+            "sourcePublishedAt": "2026-11-28"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-29T18:13:22.007Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Card operations, payments and fraud leaders",
+            "sourceReview": "Adobe Analytics reported $13.1 billion in U.S. online Black Friday spending, up 11.1% year over year, and identified $15.1 billion for Cyber Monday as a forecast. Reuters corroborated the preliminary result and date of release. Retail spending value is neither card authorization volume nor credit union portfolio, fraud, or channel performance; the article gives issuer operations teams a distinct baseline and diagnostic ahead of Monday."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-11-29T17:47:25.799Z",
+    "updatedAt": "2026-11-29T18:13:22.007Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
