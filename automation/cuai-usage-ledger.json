@@ -6685,6 +6685,30 @@
       "operationalLearning": "Exact-head hosted visual fallback succeeded after local browser launch was unavailable. State/attempt checks preserved the superseded receipts; release-specific 390/1440 visual inspection and public byte comparisons were completed.",
       "summary": "Slot 1 live verified 2026-11-29T17:49:29.208Z: https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html. PR #455; exact run 46251109065 attempt 2; artifact 15307243872, 50 rendered checks and zero failures. Production be464345228cbd3f9ffcbcd4025f01885b92fd46; canonical live receipt ffe3b9de3cd0511864184f513ebaa2f2e7831599. Edition remains 1 of 10; two other scorer-qualified candidates are not yet editorially cleared. No Alert or LinkedIn action.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-publisher-2026-11-29-slot2-slot3-recovery",
+      "timestamp": "2026-11-29T20:43:37.058Z",
+      "actor": "daily-publisher",
+      "runType": "recovery",
+      "trigger": "Owner-authorized continuation of the Nov. 29 website edition after the exact Git blob limit and fixture setup failures.",
+      "status": "recovered",
+      "incidentKey": "cuai-publishing:daily-cycle:2026-11-29",
+      "workUnits": {
+        "publishedArticles": 2,
+        "deploymentsChecked": 2,
+        "socialSchedulingAttempts": 0,
+        "alertsPublished": 0,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CUAI public production"
+      ],
+      "operationalLearning": "Track verified release evidence by exact head, run, job and attempt; retain earlier failures and use the same owner until public readback.",
+      "summary": "Closed the same Nov. 29 edition at three live articles. Two recovered slots passed exact hosted regressions, rendered and visual checks, and matching READY production readbacks. Ten unique candidates were screened, three qualified and no vetted backups remained. All 96 histories and the frozen inventory were preserved. No Alert or LinkedIn action.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
