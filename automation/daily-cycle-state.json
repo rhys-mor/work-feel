@@ -5,9 +5,14 @@
     "date": "2026-11-29",
     "status": "in-progress",
     "outcomeSlot": 1,
-    "fullArticleCount": 0,
+    "fullArticleCount": 1,
     "alertCount": 0,
-    "publications": [],
+    "publications": [
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html"
+      }
+    ],
     "evaluatedCandidateCount": 10,
     "beatsSearched": [
       "regulation-policy",
@@ -284,7 +289,7 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",
         "candidateTitle": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
         "accountableOwner": "daily-publisher",
@@ -390,7 +395,9 @@
               "Exact completion: 50 rendered checks, zero failures; home, News and article routes at both widths HTTP 200, no accessibility or browser errors, and no broken artwork."
             ]
           }
-        }
+        },
+        "productionCommit": "be464345228cbd3f9ffcbcd4025f01885b92fd46",
+        "verifiedAt": "2026-11-29T17:49:29.208Z"
       }
     ],
     "updatedAt": "2026-11-29T17:47:25.799Z",
