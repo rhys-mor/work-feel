@@ -406,8 +406,8 @@
         "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T19:07:40.191Z",
-        "nextAction": "Verify exact corrected hosted full-history and visual evidence before release.",
+        "nextReviewAt": "2026-11-29T19:10:33.023Z",
+        "nextAction": "Inspect only exact attempt 2 through full hosted and visual acceptance.",
         "evidence": {
           "articleSelection": {
             "candidateId": "adobe-black-friday-payments",
@@ -425,10 +425,10 @@
             "prNumber": 456,
             "head": "d78c6640ab426d597c4581aee5db82beded4654f",
             "run": 46297665786,
-            "job": 141455203754,
-            "runAttempt": 1,
+            "job": 141456069503,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-29T19:07:40.191Z"
+            "nextReviewAt": "2026-11-29T19:10:33.023Z"
           },
           "validationHistory": [
             {
@@ -452,12 +452,34 @@
                 "jobConclusion": "failure",
                 "observedAt": "2026-11-29T18:18:35.998Z"
               }
+            },
+            {
+              "prNumber": 456,
+              "head": "d78c6640ab426d597c4581aee5db82beded4654f",
+              "run": 46297665786,
+              "job": 141455203754,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-29T19:07:40.191Z",
+              "status": "superseded",
+              "observedAt": "2026-11-29T18:55:33.023Z",
+              "reason": "Hosted checkout predated the replacement checkpoint; fresh main now passes exact-head admission.",
+              "terminalValidation": {
+                "head": "d78c6640ab426d597c4581aee5db82beded4654f",
+                "run": 46297665786,
+                "job": 141455203754,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-11-29T18:55:03.534Z"
+              }
             }
           ]
         }
       }
     ],
-    "updatedAt": "2026-11-29T18:52:40.191Z",
+    "updatedAt": "2026-11-29T18:55:33.023Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
