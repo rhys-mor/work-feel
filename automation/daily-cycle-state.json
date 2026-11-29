@@ -5,7 +5,7 @@
     "date": "2026-11-29",
     "status": "in-progress",
     "outcomeSlot": 3,
-    "fullArticleCount": 2,
+    "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
       {
@@ -15,6 +15,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html"
       }
     ],
     "evaluatedCandidateCount": 10,
@@ -537,7 +541,7 @@
       },
       {
         "slot": 3,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "Which Payments Must Work During a Shared Outage?",
         "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html",
         "accountableOwner": "daily-publisher",
@@ -595,7 +599,9 @@
               "1440 px article examined top through footer: intact navigation, date, hero, typography, links, follow card and related coverage. At both widths homepage and Insights show the new linked analysis card with correct artwork, title and section; no visual layout defect."
             ]
           }
-        }
+        },
+        "productionCommit": "14e0705760f7ba107781aacc1a04660c580b412f",
+        "verifiedAt": "2026-11-29T20:42:07.211Z"
       }
     ],
     "updatedAt": "2026-11-29T20:39:43.058Z",
