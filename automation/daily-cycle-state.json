@@ -284,13 +284,13 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",
         "candidateTitle": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
         "nextReviewAt": "2026-11-29T10:57:55.631Z",
-        "nextAction": "Verify exact attempt 2, inspect the release-specific desktop and mobile render evidence, then proceed only through the normal gates.",
+        "nextAction": "Merge only #455 through the exact-head state-preserving review plan, then verify the real READY deployment and public article, artwork, News and homepage.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fed-h8-nonbank-consumer-loans",
@@ -360,11 +360,40 @@
                 "observedAt": "2026-11-29T10:31:27.767Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
+            "run": 46251109065,
+            "job": 141314432196,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-11-29T17:46:21.411Z"
+          },
+          "terminalAcceptance": {
+            "prNumber": 455,
+            "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
+            "run": 46251109065,
+            "job": 141314432196,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-11-29T17:47:25.799Z",
+            "artifactId": 15307243872,
+            "artifactSha256": "sha256:c71209d2ba8a53773fc568757bd8138e9b4ecd8cc22056050ccf3011955b5c19",
+            "artifactRevision": "f02cd3524530dcb9b3222416724e418abb2ca565",
+            "viewports": [
+              390,
+              1440
+            ],
+            "observations": [
+              "Inspected exact article PNGs at 390 and 1440 px across the complete page; readable headline, publication date, body and footer, asset rendered, one article CTA, no visible overflow or clipping.",
+              "Exact completion: 50 rendered checks, zero failures; home, News and article routes at both widths HTTP 200, no accessibility or browser errors, and no broken artwork."
+            ]
+          }
         }
       }
     ],
-    "updatedAt": "2026-11-29T10:31:57.337Z",
+    "updatedAt": "2026-11-29T17:47:25.799Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
