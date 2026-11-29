@@ -401,13 +401,13 @@
       },
       {
         "slot": 2,
-        "status": "prepared",
+        "status": "pending-validation",
         "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
         "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T18:43:22.007Z",
-        "nextAction": "Open one atomic exact-head article PR and retain its exact hosted validation checkpoint; local Chromium is unavailable.",
+        "nextReviewAt": "2026-11-29T18:31:22.996Z",
+        "nextAction": "Inspect the exact owned hosted attempt and actual desktop/mobile artifact before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "adobe-black-friday-payments",
@@ -420,11 +420,20 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Card operations, payments and fraud leaders",
             "sourceReview": "Adobe Analytics reported $13.1 billion in U.S. online Black Friday spending, up 11.1% year over year, and identified $15.1 billion for Cyber Monday as a forecast. Reuters corroborated the preliminary result and date of release. Retail spending value is neither card authorization volume nor credit union portfolio, fraud, or channel performance; the article gives issuer operations teams a distinct baseline and diagnostic ahead of Monday."
+          },
+          "pending": {
+            "prNumber": 456,
+            "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
+            "run": 46294250925,
+            "job": 141444504900,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-29T18:31:22.996Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-29T18:13:22.007Z",
+    "updatedAt": "2026-11-29T18:16:24.540Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
