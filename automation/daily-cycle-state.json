@@ -401,13 +401,13 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
         "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T18:31:22.996Z",
-        "nextAction": "Inspect the exact owned hosted attempt and actual desktop/mobile artifact before release.",
+        "nextReviewAt": "2026-11-29T18:49:23.921Z",
+        "nextAction": "Hold PR #456 and later slots. Investigate publisher-write-ordering regressions reporting candidate state unavailable at exact revision; require passing exact run with rendered evidence before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "adobe-black-friday-payments",
@@ -429,11 +429,21 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-11-29T18:31:22.996Z"
+          },
+          "terminalValidation": {
+            "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
+            "run": 46294250925,
+            "job": 141444504900,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-11-29T18:18:35.998Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-29T18:16:24.540Z",
+    "updatedAt": "2026-11-29T18:19:23.921Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
