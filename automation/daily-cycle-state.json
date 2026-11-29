@@ -401,13 +401,13 @@
       },
       {
         "slot": 2,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
         "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
         "accountableOwner": "daily-publisher",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T19:48:00.505Z",
-        "nextAction": "Hosted attempt 2 failed in Check canonical shell and existing regressions: isolated chain fixtures omit lib/read-git-blob.cjs (ERR_MODULE_NOT_FOUND). Preserve exact failure and require repaired tests plus full exact-head/render review; do not rerun unchanged.",
+        "nextReviewAt": "2026-11-29T19:54:59.140Z",
+        "nextAction": "Review exact hosted full-history, regression and rendered evidence.",
         "evidence": {
           "articleSelection": {
             "candidateId": "adobe-black-friday-payments",
@@ -423,12 +423,12 @@
           },
           "pending": {
             "prNumber": 456,
-            "head": "d78c6640ab426d597c4581aee5db82beded4654f",
-            "run": 46297665786,
-            "job": 141456069503,
-            "runAttempt": 2,
+            "head": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
+            "run": 46301971330,
+            "job": 141468691543,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-29T19:10:33.023Z"
+            "nextReviewAt": "2026-11-29T19:54:59.140Z"
           },
           "validationHistory": [
             {
@@ -474,22 +474,34 @@
                 "jobConclusion": "failure",
                 "observedAt": "2026-11-29T18:55:03.534Z"
               }
+            },
+            {
+              "prNumber": 456,
+              "head": "d78c6640ab426d597c4581aee5db82beded4654f",
+              "run": 46297665786,
+              "job": 141456069503,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-29T19:10:33.023Z",
+              "status": "superseded",
+              "observedAt": "2026-11-29T19:37:59.140Z",
+              "reason": "Replacement adds the two missing fixture dependency copies; prior run never rendered.",
+              "terminalValidation": {
+                "head": "d78c6640ab426d597c4581aee5db82beded4654f",
+                "run": 46297665786,
+                "job": 141456069503,
+                "runAttempt": 2,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-11-29T19:17:43.540Z"
+              }
             }
-          ],
-          "terminalValidation": {
-            "head": "d78c6640ab426d597c4581aee5db82beded4654f",
-            "run": 46297665786,
-            "job": 141456069503,
-            "runAttempt": 2,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
-            "observedAt": "2026-11-29T19:17:43.540Z"
-          }
+          ]
         }
       }
     ],
-    "updatedAt": "2026-11-29T19:18:00.505Z",
+    "updatedAt": "2026-11-29T19:37:59.140Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
