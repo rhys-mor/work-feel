@@ -7,6 +7,7 @@ const { execFileSync, spawnSync } = require('node:child_process');
 const planner = require('../lib/publisher-write-plan.cjs');
 const guards = require('../lib/daily-cycle-guards.cjs');
 const helper = require('../lib/publisher-validation.cjs');
+const { readGitBlob } = require('../lib/read-git-blob.cjs');
 const root = path.resolve(__dirname, '..'), STATE = 'automation/daily-cycle-state.json';
 const rules = require('../automation/publishing-rules.json');
 const cli = path.join(root, 'scripts/validate-daily-cycle-preservation.mjs');
@@ -30,7 +31,7 @@ function fixture(t, { checkoutTransport = false } = {}) {
   git('checkout', '-B', 'main');
   const trace = { test: t.name, events: [] }; traces.push(trace);
   const head = ref => git('rev-parse', ref || 'main');
-  const state = ref => JSON.parse(git('show', `${ref || 'main'}:${STATE}`));
+  const state = ref => JSON.parse(readGitBlob(`${ref || 'main'}:${STATE}`, { cwd: dir }).toString('utf8'));
   const blob = (ref, file = STATE) => git('rev-parse', `${ref}:${file}`);
   if (checkoutTransport) {
     const remote = fs.mkdtempSync(path.join(os.tmpdir(), 'cuai-canonical-remote-'));
@@ -71,7 +72,7 @@ function fixture(t, { checkoutTransport = false } = {}) {
     const stored = publishAndRead(before, created);
     const storedValidation = run(process.execPath, [cli, STATE, before, stored]);
     assert.equal(storedValidation.status, 0, storedValidation.stderr);
-    assert.deepEqual(state(stored), exact); assert.equal(execFileSync('git', ['show', `${stored}:${STATE}`], { cwd: dir, encoding: 'utf8' }), p.candidateJson); assert.equal(blob(stored), blob('main'));
+    assert.deepEqual(state(stored), exact); assert.equal(readGitBlob(`${stored}:${STATE}`, { cwd: dir }).toString('utf8'), p.candidateJson); assert.equal(blob(stored), blob('main'));
     const chainResult = run(process.execPath, [path.join(root, 'scripts/validate-daily-cycle-chain.mjs')], { env: { ...process.env, GITHUB_EVENT_NAME: 'push', CUAI_PUSH_BEFORE: before } });
     assert.equal(chainResult.status, 0, chainResult.stderr);
     trace.events.push({ label, parent: before, commit: created, tree, stateBlob: blob(created), current: clone(next.current), fetchedStoredCommit: stored, storedValidation: storedValidation.stdout.trim(), mainPushChain: chainResult.stdout.trim() });
@@ -162,7 +163,7 @@ function fixture(t, { checkoutTransport = false } = {}) {
       },
       mcp__codex_apps__github_fetch_file: async args => {
         calls.push({ method: 'file', args }); if (options.denied) return { isError: true };
-        return response({ sha: blob(args.ref, args.path), encoding: 'utf-8', content: execFileSync('git', ['show', `${args.ref}:${args.path}`], { cwd: dir, encoding: 'utf8' }) });
+        return response({ sha: blob(args.ref, args.path), encoding: 'utf-8', content: readGitBlob(`${args.ref}:${args.path}`, { cwd: dir }).toString('utf8') });
       },
       mcp__codex_apps__github_fetch: async args => {
         calls.push({ method: 'fetch', args }); if (options.denied) return { isError: true };
