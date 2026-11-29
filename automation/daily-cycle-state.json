@@ -5,12 +5,16 @@
     "date": "2026-11-29",
     "status": "in-progress",
     "outcomeSlot": 2,
-    "fullArticleCount": 1,
+    "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html"
       }
     ],
     "evaluatedCandidateCount": 10,
@@ -401,7 +405,7 @@
       },
       {
         "slot": 2,
-        "status": "validated",
+        "status": "live-verified",
         "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
         "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
         "accountableOwner": "daily-publisher",
@@ -527,7 +531,9 @@
               "No viewport clipping, broken images, accessibility defects or browser errors in the affected routes; approved house components and the earlier Fed article remain intact."
             ]
           }
-        }
+        },
+        "productionCommit": "28a5ffef44b4062d8168a238f001146c93f501f8",
+        "verifiedAt": "2026-11-29T20:10:03.340Z"
       }
     ],
     "updatedAt": "2026-11-29T20:09:06.290Z",
