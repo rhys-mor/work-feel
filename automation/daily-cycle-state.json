@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-30",
     "status": "in-progress",
-    "outcomeSlot": 6,
+    "outcomeSlot": 7,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -29,7 +29,7 @@
         "url": "https://creditunionainews.com/news/dallas-fed-texas-factory-orders-commercial-renewals.html"
       }
     ],
-    "evaluatedCandidateCount": 28,
+    "evaluatedCandidateCount": 30,
     "beatsSearched": [
       "regulation-policy",
       "security-fraud",
@@ -43,7 +43,7 @@
     ],
     "discoveryCoverage": {
       "date": "2026-11-30",
-      "candidateCount": 28,
+      "candidateCount": 30,
       "beatsSearched": [
         "regulation-policy",
         "security-fraud",
@@ -288,6 +288,18 @@
           "eventKey": "bank-of-england-october-2026-mortgage-approvals-mix-20261130",
           "sourceUrl": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026",
           "sourcePublishedAt": "2026-11-30"
+        },
+        {
+          "candidateId": "isu-fcu-indiana-six-families-drp-awards",
+          "eventKey": "isu-fcu-six-households-awarded-fhlbi-disaster-relief-20261130",
+          "sourceUrl": "https://www.cuinsight.com/press-release/indiana-state-university-federal-credit-union-awards-20000-to-six-hoosier-families-through-disaster-relief-program/",
+          "sourcePublishedAt": "2026-11-30"
+        },
+        {
+          "candidateId": "mcul-navari-zealyst-leadership-partnership",
+          "eventKey": "mcul-navari-zealyst-publishes-leadership-partnership-scope-20261130",
+          "sourceUrl": "https://www.mcul.org/newsroom/zealyst-and-the-michigan-credit-union-league-and-navari-announce-partnership-to-elevate-credit-union-leadership",
+          "sourcePublishedAt": "2026-11-30"
         }
       ],
       "candidateTarget": 24,
@@ -338,6 +350,35 @@
           ],
           "ownerContinuation": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7289018079",
           "originalCoverageUnchanged": true
+        },
+        {
+          "policyCommit": "c1a0e83a4163dd24aa6bfb4db8413bc41ce24ef3",
+          "scoredAt": "2026-11-30T19:44:02.145Z",
+          "priorCount": 28,
+          "addedCount": 2,
+          "newCandidateIds": [
+            "isu-fcu-indiana-six-families-drp-awards",
+            "mcul-navari-zealyst-leadership-partnership"
+          ],
+          "reviewedNotAdmitted": [
+            {
+              "id": "truliant-donate-dollars",
+              "reason": "Repeated annual mechanism, beneficiaries and thresholds without a substantively changed operating result."
+            },
+            {
+              "id": "canada-q3-savings",
+              "reason": "National aggregate without sufficiently specific US CU operational significance."
+            },
+            {
+              "id": "basel-technical-amendments",
+              "reason": "Technical bank rules proposal, no immediate specific US CU impact established."
+            },
+            {
+              "id": "bank-sepah",
+              "reason": "Court outcome was unconfirmed at review; event also reserved for consideration by the separate Alert owner."
+            }
+          ],
+          "ownerHandoff": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7289099414"
         }
       ]
     },
@@ -580,6 +621,20 @@
         "candidateId": "boe-october-2026-mortgage-pipeline-split",
         "title": "UK Purchase Mortgage Approvals Rose as Remortgage Approvals Fell",
         "score": 63.7,
+        "disposition": "qualified",
+        "reasons": []
+      },
+      {
+        "candidateId": "isu-fcu-indiana-six-families-drp-awards",
+        "title": "ISU Federal Credit Union Awards $20,000 in Disaster Relief to Six Families",
+        "score": 67.3,
+        "disposition": "qualified",
+        "reasons": []
+      },
+      {
+        "candidateId": "mcul-navari-zealyst-leadership-partnership",
+        "title": "Michigan Credit Union League Announces Leadership Partnership With Zealyst",
+        "score": 73.2,
         "disposition": "qualified",
         "reasons": []
       }
@@ -1042,9 +1097,33 @@
             }
           ]
         }
+      },
+      {
+        "slot": 7,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Michigan Credit Union League Announces Leadership Partnership With Zealyst",
+        "url": "https://creditunionainews.com/news/michigan-credit-union-league-zealyst-leadership-program.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-11-30T20:10:07.395Z",
+        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "mcul-navari-zealyst-leadership-partnership",
+            "eventKey": "mcul-navari-zealyst-publishes-leadership-partnership-scope-20261130",
+            "sourceUrl": "https://www.mcul.org/newsroom/zealyst-and-the-michigan-credit-union-league-and-navari-announce-partnership-to-elevate-credit-union-leadership",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-30T19:50:07.395Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union HR, board and succession-planning leaders",
+            "sourceReview": "Michigan Credit Union League and Navari published Zealyst’s Nov. 30 announcement with October start, end through 2027, coaching and succession planning, executive search, leadership training and culture-development work. Schedules and participation terms were not detailed. No overlapping current CUAI coverage of this partnership."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-11-30T19:45:59.519Z"
+    "updatedAt": "2026-11-30T19:50:07.395Z"
   },
   "history": [
     {
