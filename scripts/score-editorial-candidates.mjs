@@ -46,7 +46,8 @@ const afternoon = mode ? cadence.inspectAfternoonSourceInventory(state?.current,
 const lockedInventory = state?.current?.date === today ? state.current.discoveryCoverage?.candidateInventory : null;
 if (lockedInventory && !afternoon) {
   const keys = rows=>rows.map(row=>JSON.stringify([cadence.candidateInventoryKey(row),row.sourceUrl,row.sourcePublishedAt])).sort();
-  if (JSON.stringify(keys(lockedInventory)) !== JSON.stringify(keys(discoveryCoverage.candidateInventory)))
+  if (JSON.stringify(keys(lockedInventory)) !== JSON.stringify(keys(discoveryCoverage.candidateInventory)) &&
+      !cadence.approvedInventoryAppend(today, lockedInventory, discoveryCoverage.candidateInventory, morning.candidateMaximum))
     throw Error('same-morning-candidate-inventory-must-be-reused');
 }
 const lookback = new Date(now.getTime() - rules.selection.lookbackDays * 86400000);
