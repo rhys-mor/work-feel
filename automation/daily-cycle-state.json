@@ -991,7 +991,7 @@
         "candidateTitle": "Georgia’s Own Reports 81 Merchant Signups for Its Goodbuy Marketplace",
         "url": "https://creditunionainews.com/news/georgias-own-goodbuy-merchant-enrollment.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T19:24:02.379Z",
+        "nextReviewAt": "2026-11-30T19:38:37.679Z",
         "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
         "evidence": {
           "articleSelection": {
@@ -1008,17 +1008,31 @@
           },
           "pending": {
             "prNumber": 469,
-            "head": "232392337529359da895ecd3331228d6c38ac0ee",
-            "run": 46493925475,
-            "job": 142113580980,
+            "head": "3b55f2398d23936f69d73f46b8cd1328629333e5",
+            "run": 46495935327,
+            "job": 142123075264,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-30T19:24:02.379Z"
-          }
+            "nextReviewAt": "2026-11-30T19:38:37.679Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 469,
+              "head": "232392337529359da895ecd3331228d6c38ac0ee",
+              "run": 46493925475,
+              "job": 142113580980,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-30T19:24:02.379Z",
+              "status": "superseded",
+              "observedAt": "2026-11-30T19:34:03.856Z",
+              "reason": "Actual generated Georgia asset and released image guidelines replace the provisional SVG article head. Prior head remains retained; no earlier validation evidence is reused."
+            }
+          ]
         }
       }
     ],
-    "updatedAt": "2026-11-30T19:19:28.242Z"
+    "updatedAt": "2026-11-30T19:34:03.856Z"
   },
   "history": [
     {
