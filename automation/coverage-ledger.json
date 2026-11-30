@@ -3,6 +3,40 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "peak-credit-union-southwest-heritage-bank-acquisition",
+      "title": "Peak Credit Union Agrees to Acquire Southwest Heritage Bank",
+      "url": "/news/peak-credit-union-southwest-heritage-bank-acquisition.html",
+      "publishedAt": "2026-11-30",
+      "publicationTimeBasis": "Original publication date at Eastern day precision; exact production verification is retained in canonical daily-cycle state.",
+      "section": "news",
+      "beat": "credit-union-industry",
+      "functions": [
+        "board-strategy",
+        "finance-treasury",
+        "operations"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union strategy, finance, business banking and integration leaders",
+      "maturity": "developing",
+      "promotionPriority": "High",
+      "socialDecision": "held-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/fdic-bank-credit-union-merger-rule.html",
+        "/news/ascend-lge-credit-union-merger-approvals-systems.html"
+      ],
+      "sourceTier": 1,
+      "score": 73.4,
+      "eventKey": "peak-cu-southwest-heritage-bank-acquisition-20261127",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-302951825.html",
+      "sourcePublishedAt": "2026-11-27T17:30:00-05:00",
+      "sourceLimit": "Issuer announcement establishes a signed agreement and stated intentions. Regulatory and shareholder approvals, closing, integration, product availability, eligibility and realized benefits remain outstanding."
+    },
+    {
       "id": "credit-union-essential-payments-shared-outage",
       "title": "Which Payments Must Work During a Shared Outage?",
       "url": "/insight-credit-union-essential-payments-shared-outage.html",
