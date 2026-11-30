@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-30",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 5,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -865,9 +865,33 @@
         },
         "productionCommit": "44dfe7337743e959998fb04ccdc94f6319d5895f",
         "verifiedAt": "2026-11-30T18:58:26.609Z"
+      },
+      {
+        "slot": 5,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Texas Factory Orders Flatten, Dallas Fed Survey Finds",
+        "url": "https://creditunionainews.com/news/dallas-fed-texas-factory-orders-commercial-renewals.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-11-30T19:09:09.467Z",
+        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "dallas-fed-texas-factory-orders-november",
+            "eventKey": "dallas-fed-texas-manufacturing-outlook-november-2026-20261130",
+            "sourceUrl": "https://www.dallasfed.org/research/surveys/tmos/2026/2611",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-30T18:59:09.467Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union commercial lending, portfolio review and underwriting leaders",
+            "sourceReview": "Dallas Fed November 30 Texas Manufacturing Outlook Survey table and methodology matched: 70 responses, new orders −1.0 versus 9.3, production 4.4 versus 15.8. Earlier Banking Conditions Survey includes banks and credit unions and is context only. Both source dates verified."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-11-30T18:57:11.946Z"
+    "updatedAt": "2026-11-30T18:59:09.467Z"
   },
   "history": [
     {
