@@ -1,16 +1,11 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { pathToFileURL } from 'node:url';
 import guards from '../lib/daily-cycle-guards.cjs';
 import gitBlob from '../lib/read-git-blob.cjs';
 const { readGitBlob } = gitBlob;
 
-const statePath = process.argv[2] || 'automation/daily-cycle-state.json';
-const requestedBaseRef = process.argv[3] || process.env.CUAI_BASE_REF || 'main';
-
-function fail(message) {
-  console.error(`daily-cycle preservation validation failed: ${message}`);
-  process.exit(1);
-}
+function fail(message) { throw new Error(message); }
 
 function decodeUtf8(label, bytes) {
   try {
@@ -28,35 +23,6 @@ function readJson(label, bytes) {
     fail(`${label} is not valid JSON (${error.message})`);
   }
 }
-
-const candidateRef = process.argv[4];
-if (candidateRef && !/^[a-f0-9]{40}$/.test(candidateRef)) fail('candidate ref must be an exact commit SHA');
-if (!candidateRef && !fs.existsSync(statePath)) {
-  fail(`candidate file is missing: ${statePath}`);
-}
-
-let candidateBytes;
-try { candidateBytes = candidateRef ? readGitBlob(`${candidateRef}:${statePath}`) : fs.readFileSync(statePath); }
-catch { fail('candidate state unavailable at exact revision'); }
-const candidate = readJson('candidate state', candidateBytes);
-
-let baseBytes;
-let baseRef = requestedBaseRef;
-try {
-  baseBytes = readGitBlob(`${baseRef}:${statePath}`);
-} catch {
-  if (requestedBaseRef !== 'main') {
-    fail(`could not read ${statePath} from base ref ${requestedBaseRef}`);
-  }
-  baseRef = 'HEAD^';
-  try {
-    baseBytes = readGitBlob(`${baseRef}:${statePath}`);
-  } catch {
-    fail(`could not read a base copy of ${statePath}; pass an explicit base ref`);
-  }
-}
-
-const base = readJson(`base state (${baseRef})`, baseBytes);
 
 // Exact already-accepted catch-up and ordinary-cycle transitions predate the
 // new outcome format. Each additional edge requires receipt-backed review.
@@ -89,24 +55,65 @@ const acceptedLegacyOutcomeTransitions = new Map([
   ['33a53184da1908e6edd393ec4180de250ff51cc5', '7893f89b4718863d2360821962ae1f484f704f24'],
   ['a8c9a78e617a80e994182cbcabe47689f7ac2ca5', '33a53184da1908e6edd393ec4180de250ff51cc5']
 ]);
-let acceptedLegacyOutcome = false;
-if (candidateRef && acceptedLegacyOutcomeTransitions.has(candidateRef)) {
-  const exactBase = execFileSync('git', ['rev-parse', `${baseRef}^{commit}`], { encoding: 'utf8' }).trim();
-  acceptedLegacyOutcome = exactBase === acceptedLegacyOutcomeTransitions.get(candidateRef);
+export function validateDailyCyclePreservation(statePath, requestedBaseRef, candidateRef, show = readGitBlob) {
+  if (candidateRef && !/^[a-f0-9]{40}$/.test(candidateRef)) fail('candidate ref must be an exact commit SHA');
+  if (!candidateRef && !fs.existsSync(statePath)) {
+    fail(`candidate file is missing: ${statePath}`);
+  }
+
+  let candidateBytes;
+  try { candidateBytes = candidateRef ? show(`${candidateRef}:${statePath}`) : fs.readFileSync(statePath); }
+  catch { fail('candidate state unavailable at exact revision'); }
+  const candidate = readJson('candidate state', candidateBytes);
+
+  let baseBytes;
+  let baseRef = requestedBaseRef;
+  try {
+    baseBytes = show(`${baseRef}:${statePath}`);
+  } catch {
+    if (requestedBaseRef !== 'main') {
+      fail(`could not read ${statePath} from base ref ${requestedBaseRef}`);
+    }
+    baseRef = 'HEAD^';
+    try {
+      baseBytes = show(`${baseRef}:${statePath}`);
+    } catch {
+      fail(`could not read a base copy of ${statePath}; pass an explicit base ref`);
+    }
+  }
+
+  const base = readJson(`base state (${baseRef})`, baseBytes);
+
+  let acceptedLegacyOutcome = false;
+  if (candidateRef && acceptedLegacyOutcomeTransitions.has(candidateRef)) {
+    const exactBase = execFileSync('git', ['rev-parse', `${baseRef}^{commit}`], { encoding: 'utf8' }).trim();
+    acceptedLegacyOutcome = exactBase === acceptedLegacyOutcomeTransitions.get(candidateRef);
+  }
+  try {
+    if (acceptedLegacyOutcome) {
+      guards.validateStateHistory(base, candidate);
+    } else {
+      const rules = readJson('publisher cadence rules', fs.readFileSync(new URL('../automation/publishing-rules.json', import.meta.url)));
+      // The checkout, CI history replay and connector planner enforce the same
+      // complete transition, including date-bound supplemental evidence.
+      guards.validateStatePreservation(base, candidate, rules);
+    }
+  }
+  catch (error) { fail(error.message); }
+
+  return (
+    `daily-cycle preservation validation passed: ${candidate.history.length} history entries; ` +
+    `all ${base.history.length} base history entries are unchanged from ${baseRef}`
+  );
 }
-try {
-  if (acceptedLegacyOutcome) {
-    guards.validateStateHistory(base, candidate);
-  } else {
-    const rules = readJson('publisher cadence rules', fs.readFileSync(new URL('../automation/publishing-rules.json', import.meta.url)));
-    // The checkout, CI history replay and connector planner enforce the same
-    // complete transition, including date-bound supplemental evidence.
-    guards.validateStatePreservation(base, candidate, rules);
+
+if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {
+  try {
+    console.log(validateDailyCyclePreservation(
+      process.argv[2] || 'automation/daily-cycle-state.json',
+      process.argv[3] || process.env.CUAI_BASE_REF || 'main', process.argv[4]));
+  } catch (error) {
+    console.error('daily-cycle preservation validation failed: '+error.message);
+    process.exitCode = 1;
   }
 }
-catch (error) { fail(error.message); }
-
-console.log(
-  `daily-cycle preservation validation passed: ${candidate.history.length} history entries; ` +
-  `all ${base.history.length} base history entries are unchanged from ${baseRef}`
-);
