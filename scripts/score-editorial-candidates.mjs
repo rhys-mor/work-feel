@@ -29,9 +29,11 @@ const easternDate = date => new Intl.DateTimeFormat('en-CA', { timeZone: 'Americ
 const today = easternDate(now);
 if (!process.argv[3]) throw Error('same-day discovery receipt required; a plan is not an executed scan');
 const discoveryReceipt = JSON.parse(fs.readFileSync(path.resolve(process.argv[3]), 'utf8'));
-const discoveryCoverage = discovery.validateDiscoveryReceipt(discoveryReceipt, registry, rules, today, candidates);
 const weekStart = cadence.articleWeekStart(today);
 const morning = cadence.morningArticleProfile(rules.standardCycle, today);
+const state = morning ? read('automation/daily-cycle-state.json') : null;
+const lockedInventory = state?.current?.date === today ? state.current.discoveryCoverage?.candidateInventory : null;
+const discoveryCoverage = discovery.validateDiscoveryReceipt(discoveryReceipt, registry, rules, today, candidates, lockedInventory);
 const weeklyMaximum = morning?.weeklyMaximum ?? rules.weeklyTargets.siteStoriesMax;
 const normalize = value => typeof value === 'string' ? value.trim().toLowerCase().replace(/[^a-z0-9]+/g,' ').trim() : '';
 const isPublicHttps = value => typeof value === 'string' && /^https:\/\/[^\s/@]+(?:\/[^\s]*)?$/.test(value);
@@ -39,11 +41,9 @@ const week = ledger.articles.filter(a => Number.isFinite(Date.parse(a.publishedA
 const alreadyPublishedToday = week.filter(a => easternDate(a.publishedAt) === today).length;
 const daysAgo = (date) => (now - new Date(date)) / 86400000;
 const recent = ledger.articles.filter((a) => daysAgo(a.publishedAt) <= rules.selection.lookbackDays);
-const state = morning ? read('automation/daily-cycle-state.json') : null;
 const mode = process.argv[4];
 if (mode !== undefined && mode !== '--nov23-afternoon-supplement') throw Error('unrecognized-scoring-mode');
 const afternoon = mode ? cadence.inspectAfternoonSourceInventory(state?.current, discoveryCoverage.candidateInventory, now.toISOString()) : null;
-const lockedInventory = state?.current?.date === today ? state.current.discoveryCoverage?.candidateInventory : null;
 if (lockedInventory && !afternoon) {
   const keys = rows=>rows.map(row=>JSON.stringify([cadence.candidateInventoryKey(row),row.sourceUrl,row.sourcePublishedAt])).sort();
   if (JSON.stringify(keys(lockedInventory)) !== JSON.stringify(keys(discoveryCoverage.candidateInventory)) &&

@@ -427,3 +427,25 @@ test('November 30 preserves morning evidence while selecting a new afternoon dev
   f.reject(duplicate, /candidate inventory/, 'cannot reformat the same development');
   f.accept(proposal, 'admit sourced afternoon article while preserving morning evidence');
 });
+
+test('November 30 refill crosses thirty cumulative leads without replacing prior evidence', t => {
+  const f = fixture(t, fresh('2026-11-30'));
+  f.accept(prepared(f.state, 1), 'first story and morning inventory');
+  f.accept(pending(f.state, 1), 'first story is still validating');
+  const proposal = prepared(f.state, 2);
+  const coverage = proposal.current.discoveryCoverage;
+  function append(count, snapshot) {
+    for (let i = 0; i < count; i++) {
+      const n = snapshot.candidateInventory.length + 1;
+      snapshot.candidateInventory.push({candidateId:'refill-'+n, eventKey:'development-'+n,
+        sourceUrl:'https://example.invalid/source/'+n, sourcePublishedAt:'2026-11-30T18:00:00Z'});
+    }
+    snapshot.candidateCount = snapshot.candidateInventory.length;
+  }
+  append(7, coverage);
+  proposal.current.regularPublicationSlots[1].evidence.articleSelection = coverage.candidateInventory.at(-1);
+  const tooMany = copy(proposal);
+  append(24, tooMany.current.discoveryCoverage);
+  f.reject(tooMany, /candidate inventory/, '31 new leads exceed the per-pass budget');
+  f.accept(proposal, 'admit lead 31 while first article is still pending');
+});

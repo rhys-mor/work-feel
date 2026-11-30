@@ -1,6 +1,6 @@
 # Publish CUAI Daily Article — Authoritative Cloud Task Policy
 
-For November 30, 2026 only, the Daily Publisher may append newly sourced developments to the current edition. Preserve every prior inventory row in its original order. Run the ordinary discovery and scorer on the combined inventory, preserve the morning receipt, and check the primary source and editorial ledger for each addition before selecting an article. Record the updated count and retain all per-story validation and public verification.
+For November 30, 2026 only, the Daily Publisher may append newly sourced developments to the current edition. Preserve every prior inventory row in its original order. Run the ordinary discovery and scorer on the combined inventory, preserve the morning receipt, and check the primary source and editorial ledger for each addition before selecting an article. If live and in-flight distinct developments together fall below ten, immediately run another primary-source pass while existing packages validate. Persist each admission or rejection. Limit each pass to 30 new candidates and preserve the cumulative inventory across passes. Record the updated count and retain all per-story validation and public verification.
 
 
 ## Friday, November 27, 2026 website edition recovery
@@ -185,7 +185,7 @@ async function loadPublisherWritePlanner(tools, sourceCommit) {
   const repository = 'thomaschurchadams-eng/work-feel';
   if (!/^[a-f0-9]{40}$/.test(sourceCommit)) throw Error('exact-source-commit-required');
   const pins = {
-    'lib/daily-cycle-guards.cjs': '65d7a775f287b043e18c3d747e7e5a3067cbcc6d',
+    'lib/daily-cycle-guards.cjs': 'e63ea921b7c59d4ca0ba6946e60479db5c06298f',
     'lib/publisher-write-plan.cjs': '0527302479006a765f0ca03a6b95cdef230fe71b'
   };
   const modules = {};
