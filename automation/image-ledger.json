@@ -3,6 +3,24 @@
   "description": "Append one record for every production hero image. Keep at least the most recent 50 records.",
   "images": [
     {
+      "id": "peak-credit-union-southwest-heritage-bank-acquisition",
+      "medium": "vector-editorial",
+      "subject": "bank-acquisition-review",
+      "composition": "two-institutions-and-review-gate",
+      "perspective": "flat-orthographic",
+      "palette": "petrol-mint-copper",
+      "lighting": "graphic-flat-light",
+      "texture": "geometric-vector",
+      "scene": "Two abstract financial institutions meet at a separate approval gate",
+      "selectionReason": "Distinguishes the signed agreement from the approvals and integration still ahead without depicting a real branch, logo or completed transaction.",
+      "articleUrl": "/news/peak-credit-union-southwest-heritage-bank-acquisition.html",
+      "imagePath": "/assets/peak-credit-union-southwest-heritage-bank-acquisition.svg",
+      "publishedAt": "2026-11-30",
+      "width": 1200,
+      "height": 630,
+      "rights": "Original CUAI vector; no third-party logo, actual branch, customer record or transaction data."
+    },
+    {
       "id": "credit-union-essential-payments-shared-outage",
       "medium": "vector-editorial",
       "subject": "shared-payment-dependency",
