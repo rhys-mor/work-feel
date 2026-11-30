@@ -388,3 +388,23 @@ test('a recorded morning event cannot be repeated across days or replaced during
  changed.regularPublicationSlots[0].evidence.articleSelection.eventKey='retitled';
  assert.throws(()=>g.validatePublisherCadence(first,changed,rules),/selection evidence changed/);
 });
+
+test('November 30 releases ready slot two while one waits and resumes one exactly once', t => {
+  const f = fixture(t, fresh('2026-11-30'));
+  f.accept(prepared(f.state, 1), 'save first story');
+  f.accept(pending(f.state, 1), 'hold first story for its own validation');
+  const held = f.state.current.regularPublicationSlots[0];
+  fill(f, 2);
+  assert.deepEqual(f.state.current.regularPublicationSlots[0], held);
+  assert.deepEqual(f.state.current.publications.map(item => item.url), [url(2)]);
+  for (let n = 3; n <= 10; n++) fill(f, n);
+  const resume = validated(f.state, 1);
+  resume.current.outcomeSlot = 1;
+  f.accept(resume, 'resume held story against its original evidence');
+  f.accept(completed(f.state, 1), 'release first story after independent validation');
+  const closed = f.state;
+  closed.current.status = 'completed';
+  f.accept(closed, 'close the edition when actual final story is slot one');
+  f.repeat();
+  assert.deepEqual(f.state.current.publications.map(item => item.url), [2,3,4,5,6,7,8,9,10,1].map(url));
+});
