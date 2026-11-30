@@ -5,7 +5,7 @@
     "date": "2026-11-30",
     "status": "in-progress",
     "outcomeSlot": 5,
-    "fullArticleCount": 4,
+    "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
       {
@@ -23,6 +23,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/upgrade-onecard-corecard-revolving-credit.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/dallas-fed-texas-factory-orders-commercial-renewals.html"
       }
     ],
     "evaluatedCandidateCount": 26,
@@ -868,7 +872,7 @@
       },
       {
         "slot": 5,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Texas Factory Orders Flatten, Dallas Fed Survey Finds",
         "url": "https://creditunionainews.com/news/dallas-fed-texas-factory-orders-commercial-renewals.html",
@@ -925,7 +929,9 @@
             "previewDeployment": "dpl_FKdKSUBV5aAVM283TtQEi4NQnD9T",
             "observations": "Independently inspected exact hosted article screenshots at 390/1440 px through the full article, related links and footer, and matching News and homepage lead cards at both widths. Headline and numbers read cleanly; no visible overlap, misframed artwork, misplaced source links or clipping. The summary and body describe a factory survey, not dollar changes in production or a credit-performance result."
           }
-        }
+        },
+        "productionCommit": "3dbbe08e62857a7549affbee81b3e150272b4463",
+        "verifiedAt": "2026-11-30T19:14:29.618Z"
       }
     ],
     "updatedAt": "2026-11-30T19:13:21.797Z"
