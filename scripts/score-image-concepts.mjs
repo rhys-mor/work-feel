@@ -34,5 +34,13 @@ function evaluate(c){
 }
 
 const ranked=concepts.map(evaluate).sort((a,b)=>b.score-a.score);
-process.stdout.write(JSON.stringify({selected:ranked.find((x)=>!x.rejected)||null,ranked},null,2)+'\n');
+const selected = ranked.find(concept => !concept.rejected) || null;
+const generationBrief = selected ? [
+  selected.description || selected.concept || selected.scene || selected.subject,
+  `Medium: ${selected.medium}. Subject: ${selected.subject}. Composition: ${selected.composition}.`,
+  `Perspective: ${selected.perspective}. Palette: ${selected.palette}. Lighting: ${selected.lighting}. Texture: ${selected.texture}.`,
+  'Modern editorial cover, one story-specific focal point, strong foreground contrast, clear at 240px and with mobile cropping.',
+  'Landscape 1200x630. No readable text, logos, watermarks or recognizable real people.'
+].join(' ') : null;
+process.stdout.write(JSON.stringify({selected,ranked,generationBrief}, null, 2)+'\n');
 if(!ranked.some((x)=>!x.rejected)) process.exitCode=2;

@@ -17,8 +17,8 @@ Create credible, executive-facing editorial imagery with enough visual range tha
 3. Generate three concepts with different mediums and subjects.
 4. Score all three using `scripts/score-image-concepts.mjs`.
 5. Reject concepts that repeat a recent medium, overused palette, boardroom scene, exact visual tuple, or prohibited cliché.
-6. Generate the highest-scoring valid concept.
-7. Inspect the result for quality and factual/editorial fit.
+6. Generate the highest-scoring valid concept using the selected generation brief. For News and Insights, choose one recognizable, story-specific focal point with strong contrast at card size. Use the image generator for photographic, tactile, collage, or dimensional concepts. Carry the actual rendered asset into the article package. If generation fails, record the missing asset for recovery and advance other ready stories.
+7. Inspect the result at article size and at a 240-pixel card crop. Check that the focal point remains legible and that the depiction supports the headline. Use the actual asset and descriptive alt text in the listing, article and social metadata.
 8. Save the image and append its dimensions to `automation/image-ledger.json` in the same production commit.
 
 ## Variation dimensions
