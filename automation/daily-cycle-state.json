@@ -2,44 +2,34 @@
   "version": 1,
   "timezone": "America/New_York",
   "current": {
-    "date": "2026-11-29",
-    "status": "completed-with-editorial-holds",
-    "outcomeSlot": 4,
-    "fullArticleCount": 3,
+    "date": "2026-11-30",
+    "status": "in-progress",
+    "outcomeSlot": 1,
+    "fullArticleCount": 0,
     "alertCount": 0,
-    "publications": [
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html"
-      }
-    ],
-    "evaluatedCandidateCount": 10,
+    "publications": [],
+    "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
+      "security-fraud",
       "credit-union-industry",
       "financial-reporting",
       "payments-core-fintech",
+      "ai-research-platforms",
       "regional-cu-primary",
       "workforce-household-data",
       "international-comparisons"
     ],
     "discoveryCoverage": {
-      "date": "2026-11-29",
-      "candidateCount": 10,
-      "candidateShortfallReason": "Ten distinct dated events screened after opening primary documents and widening; older releases, reposts or general-interest sightings did not supply additional credible distinct candidates.",
+      "date": "2026-11-30",
+      "candidateCount": 24,
       "beatsSearched": [
         "regulation-policy",
+        "security-fraud",
         "credit-union-industry",
         "financial-reporting",
         "payments-core-fintech",
+        "ai-research-platforms",
         "regional-cu-primary",
         "workforce-household-data",
         "international-comparisons"
@@ -48,631 +38,473 @@
         {
           "id": "regional-cu-leagues-regulators",
           "status": "searched",
-          "observedAt": "2026-11-29T10:04:46Z",
-          "queryOrRead": "Read NCUA and credit-union release indexes, issuer supplier renewal and acquisition originals.",
+          "queryOrRead": "Regional credit-union, league and regulator originals; widened to current CU corporate releases and NCUA material",
+          "observedAt": "2026-11-30T10:12:00Z",
           "sourceUrls": [
-            "https://ncua.gov/news/press-releases",
-            "https://www.cuinsight.com/press-releases/",
-            "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/",
-            "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/"
+            "https://www.prnewswire.com/news-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-302951825.html",
+            "https://ncua.gov/newsroom/press-release/2026/joint-statement-supervisory-policy-bank-secrecy-act-reporting-response-service-disruption",
+            "https://www.equipifi.com/press"
           ]
         },
         {
           "id": "function-problem",
           "status": "searched",
-          "observedAt": "2026-11-29T10:04:46Z",
-          "queryOrRead": "Looked for usable lending, servicing and card operations inputs; read Adobe actuals and vendor/regulator originals.",
+          "queryOrRead": "Payments, IT examination, fraud and resolution operating-problem search",
+          "observedAt": "2026-11-30T10:12:00Z",
           "sourceUrls": [
-            "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
-            "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
-            "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
-            "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
+            "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345180",
+            "https://ir.firstcitizens.com/news-and-events/newsroom/news-details/2026/First-Citizens-Bank-Enters-into-Whole-Bank-Purchase-of-United-Fidelity-Bank-fsb/default.aspx",
+            "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/keybank-offers-tips-to-help-consumers-spot-and-avoid-holiday-shoppin-1399007"
           ]
         },
         {
           "id": "independent-data-research",
           "status": "searched",
-          "observedAt": "2026-11-29T10:04:46Z",
-          "queryOrRead": "Read exact Friday H.8 release and its reporting-break notes; reviewed household spending evidence.",
+          "queryOrRead": "Current financial reporting, household/research and operating evidence search",
+          "observedAt": "2026-11-30T10:12:00Z",
           "sourceUrls": [
-            "https://www.federalreserve.gov/releases/H8/h8notes.htm",
-            "https://www.federalreserve.gov/releases/h8/current/default.htm",
-            "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0"
+            "https://www.central1.com/in_the_news/central-1-reports-third-quarter-2026-financial-results/",
+            "https://www.custrategicplanning.com/post/the-cdfi-briefing-2026",
+            "https://ncfacanada.org/ncfa-weekly-fintech-intelligence-nov-21-nov-27-2026/"
           ]
         },
         {
           "id": "international-comparisons",
           "status": "searched",
-          "observedAt": "2026-11-29T10:04:46Z",
-          "queryOrRead": "Read international finance and operating evidence from Statistics Canada, BIS and the Bank of England.",
+          "queryOrRead": "UK, euro-area, Canadian, Swiss and Asian payment/resilience originals",
+          "observedAt": "2026-11-30T10:12:00Z",
           "sourceUrls": [
-            "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
-            "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
-            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+            "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
+            "https://www.ecb.europa.eu/paym/target/html/index.en.html",
+            "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_2",
+            "https://www.central1.com/in_the_news/central-1-reports-third-quarter-2026-financial-results/"
           ]
         },
         {
           "id": "practical-synthesis",
           "status": "searched",
-          "observedAt": "2026-11-29T10:04:46Z",
-          "queryOrRead": "Cross-read the UK payment recovery work and its cloud exercise with existing NCUA third-party guidance.",
+          "queryOrRead": "Underserved question: which mandate, revocation and escalation controls make agent-initiated payments reviewable?",
+          "observedAt": "2026-11-30T10:12:00Z",
           "sourceUrls": [
-            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-            "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
-            "https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/evaluating-third-party-relationships"
+            "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+            "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
+            "https://gocardless.com/blog/gocardless-completes-fca-ai-live-testing"
           ]
         }
       ],
       "practicalSynthesis": {
-        "question": "What must a credit union and its vendors keep available when multiple payment functions lose a shared provider?",
-        "candidateId": "boe-payment-continuity-synthesis"
+        "question": "Which mandate, limit, revocation and escalation controls make agent-initiated payments reviewable for credit-union vendor owners?",
+        "candidateId": "operational-agentic-payment-controls"
       },
       "verifiedStructure": true,
       "completeCoverage": true,
       "accessBlocked": [],
       "candidateInventory": [
         {
-          "candidateId": "fed-h8-nonbank-consumer-loans",
-          "eventKey": "fed-h8-nov27-2026-consumer-loan-transfer",
-          "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
-          "sourcePublishedAt": "2026-11-27T16:15:00-05:00"
+          "candidateId": "peak-southwest-heritage-acquisition",
+          "eventKey": "peak-cu-southwest-heritage-bank-acquisition-20261127",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-302951825.html",
+          "sourcePublishedAt": "2026-11-27T17:30:00-05:00"
         },
         {
-          "candidateId": "boe-payment-continuity-synthesis",
-          "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
-          "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-          "sourcePublishedAt": "2026-11-26"
+          "candidateId": "central1-q3-results",
+          "eventKey": "central1-q3-2026-results-20261127",
+          "sourceUrl": "https://www.central1.com/in_the_news/central-1-reports-third-quarter-2026-financial-results/",
+          "sourcePublishedAt": "2026-11-27T12:00:00-05:00"
         },
         {
-          "candidateId": "adobe-black-friday-payments",
-          "eventKey": "adobe-black-friday-online-spending-2026",
-          "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
-          "sourcePublishedAt": "2026-11-28"
+          "candidateId": "truelayer-agentic-pay-by-bank",
+          "eventKey": "truelayer-papa-johns-agentic-pay-by-bank-pilot-20261127",
+          "sourceUrl": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+          "sourcePublishedAt": "2026-11-27T12:00:00Z"
         },
         {
-          "candidateId": "bis-open-finance-participation",
-          "eventKey": "bis-fsi-79-open-finance-2026-11-26",
-          "sourceUrl": "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
-          "sourcePublishedAt": "2026-11-26"
+          "candidateId": "fdic-it-exam-rfi",
+          "eventKey": "fdic-it-examination-rfi-20261127",
+          "sourceUrl": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345180",
+          "sourcePublishedAt": "2026-11-27T12:00:00-05:00"
         },
         {
-          "candidateId": "hrcu-synergent-renewal",
-          "eventKey": "holy-rosary-cu-synergent-renewal-nov2026",
-          "sourceUrl": "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/",
-          "sourcePublishedAt": "2026-11-24"
+          "candidateId": "fca-cyber-resilience-speech",
+          "eventKey": "fca-cyber-resilience-speech-20261127",
+          "sourceUrl": "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
+          "sourcePublishedAt": "2026-11-27T12:00:00Z"
         },
         {
-          "candidateId": "eltropy-cuanswers-cbx",
-          "eventKey": "eltropy-cuanswers-cbx-nov2026",
-          "sourceUrl": "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
-          "sourcePublishedAt": "2026-11-24"
+          "candidateId": "united-fidelity-resolution",
+          "eventKey": "united-fidelity-bank-resolution-first-citizens-20261127",
+          "sourceUrl": "https://ir.firstcitizens.com/news-and-events/newsroom/news-details/2026/First-Citizens-Bank-Enters-into-Whole-Bank-Purchase-of-United-Fidelity-Bank-fsb/default.aspx",
+          "sourcePublishedAt": "2026-11-27T12:00:00-05:00"
         },
         {
-          "candidateId": "family-savings-liberty",
-          "eventKey": "family-savings-liberty-bank-transaction-2026-11-24",
-          "sourceUrl": "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/",
-          "sourcePublishedAt": "2026-11-24"
+          "candidateId": "ecb-target-release",
+          "eventKey": "ecb-target-services-november-release-20261127",
+          "sourceUrl": "https://www.ecb.europa.eu/paym/target/html/index.en.html",
+          "sourcePublishedAt": "2026-11-27T18:50:00+01:00"
         },
         {
-          "candidateId": "fhfa-2027-cll",
-          "eventKey": "fhfa-2027-conforming-loan-limits-2026-11-24",
-          "sourceUrl": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
-          "sourcePublishedAt": "2026-11-24"
+          "candidateId": "ecb-governing-decisions",
+          "eventKey": "ecb-governing-council-other-decisions-20261127",
+          "sourceUrl": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+          "sourcePublishedAt": "2026-11-27T12:00:00+01:00"
         },
         {
-          "candidateId": "statcan-q3-bop",
-          "eventKey": "statcan-2026-q3-balance-of-payments",
-          "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
-          "sourcePublishedAt": "2026-11-27"
+          "candidateId": "boe-uk-gsii-list",
+          "eventKey": "boe-uk-gsii-list-20261127",
+          "sourceUrl": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis",
+          "sourcePublishedAt": "2026-11-27T12:00:00Z"
         },
         {
-          "candidateId": "hpml-threshold",
-          "eventKey": "fed-cfpb-occ-2027-hpml-appraisal-threshold",
-          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-          "sourcePublishedAt": "2026-11-25"
+          "candidateId": "blue-gold-agentic-payments-mou",
+          "eventKey": "blue-gold-current-technology-mou-20261127",
+          "sourceUrl": "https://rss.globenewswire.com/news-release/2026/11/27/3411218/0/en/blue-gold-and-current-technology-partner-to-bring-agentic-ai-payments-to-blue-gold-s-gold-powered-banking-app.html",
+          "sourcePublishedAt": "2026-11-27T09:00:00-05:00"
+        },
+        {
+          "candidateId": "keybank-holiday-scam-guidance",
+          "eventKey": "keybank-holiday-scam-guidance-20261127",
+          "sourceUrl": "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/keybank-offers-tips-to-help-consumers-spot-and-avoid-holiday-shoppin-1399007",
+          "sourcePublishedAt": "2026-11-27T12:00:00-05:00"
+        },
+        {
+          "candidateId": "paymove-blik-ai-shopping",
+          "eventKey": "paymove-blik-ai-shopping-assistants-20261126",
+          "sourceUrl": "https://ncfacanada.org/ncfa-weekly-fintech-intelligence-nov-21-nov-27-2026/",
+          "sourcePublishedAt": "2026-11-26T12:00:00Z"
+        },
+        {
+          "candidateId": "sweden-t2-migration",
+          "eventKey": "sweden-large-value-settlement-t2-20261125",
+          "sourceUrl": "https://ncfacanada.org/ncfa-weekly-fintech-intelligence-nov-21-nov-27-2026/",
+          "sourcePublishedAt": "2026-11-25T12:00:00Z"
+        },
+        {
+          "candidateId": "cashfree-agent-wallet",
+          "eventKey": "cashfree-agent-wallet-beta-20261124",
+          "sourceUrl": "https://ncfacanada.org/ncfa-weekly-fintech-intelligence-nov-21-nov-27-2026/",
+          "sourcePublishedAt": "2026-11-24T12:00:00Z"
+        },
+        {
+          "candidateId": "form3-stablecoin-coinbase",
+          "eventKey": "form3-coinbase-stablecoin-rail-20261124",
+          "sourceUrl": "https://ncfacanada.org/ncfa-weekly-fintech-intelligence-nov-21-nov-27-2026/",
+          "sourcePublishedAt": "2026-11-24T12:00:00Z"
+        },
+        {
+          "candidateId": "gocardless-fca-ai-testing",
+          "eventKey": "gocardless-fca-ai-live-testing-20261124",
+          "sourceUrl": "https://gocardless.com/blog/gocardless-completes-fca-ai-live-testing",
+          "sourcePublishedAt": "2026-11-24T12:00:00Z"
+        },
+        {
+          "candidateId": "snb-financial-ledger",
+          "eventKey": "snb-swiss-financial-ledger-exploration-20261124",
+          "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_2",
+          "sourcePublishedAt": "2026-11-24T12:00:00+01:00"
+        },
+        {
+          "candidateId": "bsa-service-disruption-relief",
+          "eventKey": "interagency-bsa-service-disruption-relief-20261124",
+          "sourceUrl": "https://ncua.gov/newsroom/press-release/2026/joint-statement-supervisory-policy-bank-secrecy-act-reporting-response-service-disruption",
+          "sourcePublishedAt": "2026-11-24T12:00:00-05:00"
+        },
+        {
+          "candidateId": "boe-insurance-exercise",
+          "eventKey": "boe-dygist-insurance-crisis-exercise-20261123",
+          "sourceUrl": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+          "sourcePublishedAt": "2026-11-23T12:00:00Z"
+        },
+        {
+          "candidateId": "cdfi-consumer-loan-reporting",
+          "eventKey": "cdfi-acr-tlr-consumer-loan-reporting-comments-20261123",
+          "sourceUrl": "https://www.custrategicplanning.com/post/the-cdfi-briefing-2026",
+          "sourcePublishedAt": "2026-11-23T12:00:00-05:00"
+        },
+        {
+          "candidateId": "paypal-agentic-terms",
+          "eventKey": "paypal-us-agentic-virtual-card-terms-20261123",
+          "sourceUrl": "https://www.paypal.com/us/legalhub/paypal/upcoming-policies-full?country.x=US&locale.x=en_US",
+          "sourcePublishedAt": "2026-11-23T12:00:00-05:00"
+        },
+        {
+          "candidateId": "straitsx-ocbc-pilot",
+          "eventKey": "straitsx-ocbc-b2b-stablecoin-bank-pilot-20261123",
+          "sourceUrl": "https://www.straitsx.com/blog-post/straitsx-and-ocbc-pilot-cross-border-stablecoin-payments-into-business-bank-accounts",
+          "sourcePublishedAt": "2026-11-23T12:00:00+08:00"
+        },
+        {
+          "candidateId": "rev-credit-union-bnpl",
+          "eventKey": "rev-credit-union-bnpl-launch-20261123",
+          "sourceUrl": "https://www.equipifi.com/press",
+          "sourcePublishedAt": "2026-11-23T12:00:00-05:00"
+        },
+        {
+          "candidateId": "operational-agentic-payment-controls",
+          "eventKey": "agentic-payment-mandate-controls-synthesis-20261130",
+          "sourceUrl": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+          "sourcePublishedAt": "2026-11-27T12:00:00Z"
         }
       ],
       "candidateTarget": 24,
+      "candidateShortfallReason": null,
       "releaseReady": false
     },
     "candidateEvaluations": [
       {
-        "candidateId": "fed-h8-nonbank-consumer-loans",
-        "title": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
-        "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
-        "sourcePublishedAt": "2026-11-27T16:15:00-05:00",
-        "score": 74.4,
-        "status": "selected",
+        "candidateId": "peak-southwest-heritage-acquisition",
+        "title": "Peak Credit Union agrees to acquire Southwest Heritage Bank",
+        "score": 73.4,
+        "disposition": "selected",
         "reasons": []
       },
       {
-        "candidateId": "bis-open-finance-participation",
-        "title": "BIS Study Offers Three Questions for Credit Unions Assessing Open Finance",
-        "sourceUrl": "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
-        "sourcePublishedAt": "2026-11-26",
-        "score": 73.3,
-        "status": "rejected",
-        "reasons": [
-          "durable-fallback-requires-evidence"
-        ]
-      },
-      {
-        "candidateId": "adobe-black-friday-payments",
-        "title": "Black Friday Online Spending Rose 11.1%, Adobe Says",
-        "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
-        "sourcePublishedAt": "2026-11-28",
-        "score": 71,
-        "status": "qualified-pending-editorial-review",
+        "candidateId": "central1-q3-results",
+        "title": "Central 1 reports lower third-quarter net income as credit provisions rise",
+        "score": 69.3,
+        "disposition": "qualified",
         "reasons": []
       },
       {
-        "candidateId": "boe-payment-continuity-synthesis",
-        "title": "What Credit Unions Can Learn From the UK’s Minimum-Payments Recovery Work",
-        "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-        "sourcePublishedAt": "2026-11-26",
-        "score": 70.1,
-        "status": "qualified-pending-editorial-review",
+        "candidateId": "truelayer-agentic-pay-by-bank",
+        "title": "TrueLayer and Papa Johns test bank-mandated agentic Pay by Bank",
+        "score": 68.7,
+        "disposition": "qualified",
         "reasons": []
       },
       {
-        "candidateId": "family-savings-liberty",
-        "title": "Family Savings Signs Agreement to Assume Liberty Bank Assets and Liabilities",
-        "sourceUrl": "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/",
-        "sourcePublishedAt": "2026-11-24",
-        "score": 68.9,
-        "status": "rejected",
+        "candidateId": "operational-agentic-payment-controls",
+        "title": "What credit unions can borrow from mandate-based agentic-payment pilots",
+        "score": 67.1,
+        "disposition": "rejected",
+        "reasons": [
+          "same-event-as-selected-news-candidate"
+        ]
+      },
+      {
+        "candidateId": "bsa-service-disruption-relief",
+        "title": "Agencies grant targeted BSA filing relief after service disruption",
+        "score": 66.7,
+        "disposition": "rejected",
         "reasons": [
           "invalid-or-stale-source-date"
         ]
       },
       {
-        "candidateId": "fhfa-2027-cll",
-        "title": "FHFA Raises 2027 Baseline Conforming Loan Limit",
-        "sourceUrl": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
-        "sourcePublishedAt": "2026-11-24",
-        "score": 68.3,
-        "status": "rejected",
+        "candidateId": "fca-cyber-resilience-speech",
+        "title": "FCA sets out a four-part cyber-resilience operating model",
+        "score": 65.6,
+        "disposition": "qualified",
+        "reasons": []
+      },
+      {
+        "candidateId": "fdic-it-exam-rfi",
+        "title": "FDIC seeks input on redesigning information-technology examinations",
+        "score": 65.1,
+        "disposition": "qualified",
+        "reasons": []
+      },
+      {
+        "candidateId": "united-fidelity-resolution",
+        "title": "First Citizens assumes deposits and assets of failed United Fidelity Bank",
+        "score": 64,
+        "disposition": "rejected",
+        "reasons": [
+          "insufficient-credit-union-specific-reader-value"
+        ]
+      },
+      {
+        "candidateId": "rev-credit-union-bnpl",
+        "title": "REV Federal Credit Union adds installment plans inside digital banking",
+        "score": 62.4,
+        "disposition": "rejected",
         "reasons": [
           "invalid-or-stale-source-date"
         ]
       },
       {
-        "candidateId": "hrcu-synergent-renewal",
-        "title": "Holy Rosary Credit Union Renews Hosted Symitar and Payments Services for Seven Years",
-        "sourceUrl": "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/",
-        "sourcePublishedAt": "2026-11-24",
-        "score": 67.8,
-        "status": "rejected",
+        "candidateId": "ecb-target-release",
+        "title": "Eurosystem completes November TIPS message-schema release",
+        "score": 61.8,
+        "disposition": "rejected",
         "reasons": [
-          "invalid-or-stale-source-date"
+          "score-below-minimum"
         ]
       },
       {
-        "candidateId": "eltropy-cuanswers-cbx",
-        "title": "Eltropy Extends Loan Texting to CU*Answers CBX and Opens Voice Beta",
-        "sourceUrl": "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
-        "sourcePublishedAt": "2026-11-24",
-        "score": 65.7,
-        "status": "rejected",
+        "candidateId": "ecb-governing-decisions",
+        "title": "ECB records settlement and collateral infrastructure decisions",
+        "score": 58.3,
+        "disposition": "rejected",
         "reasons": [
-          "invalid-or-stale-source-date"
+          "score-below-minimum"
         ]
       },
       {
-        "candidateId": "hpml-threshold",
-        "title": "Higher-Priced Mortgage Appraisal Exemption Rises to $35,500",
-        "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-        "sourcePublishedAt": "2026-11-25",
-        "score": 57.1,
-        "status": "rejected",
+        "candidateId": "gocardless-fca-ai-testing",
+        "title": "GoCardless reports results from FCA AI live testing",
+        "score": 58.2,
+        "disposition": "rejected",
+        "reasons": [
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "paypal-agentic-terms",
+        "title": "PayPal terms define agentic virtual-card exclusions and seller-protection limits",
+        "score": 57.5,
+        "disposition": "rejected",
+        "reasons": [
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "keybank-holiday-scam-guidance",
+        "title": "KeyBank publishes holiday shopping scam controls for consumers",
+        "score": 57.3,
+        "disposition": "rejected",
+        "reasons": [
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "paymove-blik-ai-shopping",
+        "title": "Paymove adds BLIK approval to AI shopping-assistant checkout",
+        "score": 57.3,
+        "disposition": "rejected",
         "reasons": [
           "invalid-or-stale-source-date",
-          "duplicate-or-near-duplicate",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "boe-insurance-exercise",
+        "title": "Bank of England reports lessons from real-time insurance crisis exercise",
+        "score": 55.6,
+        "disposition": "rejected",
+        "reasons": [
           "duplicate-or-near-duplicate",
           "score-below-minimum"
         ]
       },
       {
-        "candidateId": "statcan-q3-bop",
-        "title": "Statistics Canada Publishes Q3 Balance of Payments",
-        "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
-        "sourcePublishedAt": "2026-11-27",
-        "score": 46.1,
-        "status": "rejected",
+        "candidateId": "snb-financial-ledger",
+        "title": "Swiss National Bank begins shared-ledger settlement exploration",
+        "score": 54.7,
+        "disposition": "rejected",
+        "reasons": [
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "sweden-t2-migration",
+        "title": "Sweden signs multi-year migration of large-value settlement to T2",
+        "score": 53.8,
+        "disposition": "rejected",
+        "reasons": [
+          "invalid-or-stale-source-date",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "cdfi-consumer-loan-reporting",
+        "title": "CDFI comment letters split over aggregate and transaction-level loan reporting",
+        "score": 53.6,
+        "disposition": "rejected",
+        "reasons": [
+          "duplicate-or-near-duplicate",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "blue-gold-agentic-payments-mou",
+        "title": "Blue Gold and Current Technology sign non-binding agentic-payments MOU",
+        "score": 53.1,
+        "disposition": "rejected",
+        "reasons": [
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "cashfree-agent-wallet",
+        "title": "Cashfree tests prepaid agent wallet with user-set spending limits",
+        "score": 52.4,
+        "disposition": "rejected",
+        "reasons": [
+          "invalid-or-stale-source-date",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "form3-stablecoin-coinbase",
+        "title": "Form3 outlines Coinbase-linked stablecoin movement on its payment platform",
+        "score": 51.7,
+        "disposition": "rejected",
+        "reasons": [
+          "invalid-or-stale-source-date",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "straitsx-ocbc-pilot",
+        "title": "StraitsX and OCBC pilot stablecoin-to-bank transfers for businesses",
+        "score": 49.8,
+        "disposition": "rejected",
+        "reasons": [
+          "duplicate-or-near-duplicate",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "boe-uk-gsii-list",
+        "title": "Bank of England publishes 2026 list of UK-headquartered systemic insurers",
+        "score": 49.3,
+        "disposition": "rejected",
         "reasons": [
           "score-below-minimum"
         ]
       }
     ],
     "browserReadiness": {
-      "observedAt": "2026-11-29T10:03:16.703Z",
+      "observedAt": "2026-11-30T10:03:56.140Z",
       "status": "local-blocked-ci-fallback-available",
-      "revision": "2e3916ec46e80549b805349cacf9092b18f72685",
-      "reason": "Missing Chromium headless shell revision 1234; browser cache absent and unchanged."
+      "revision": "d21c99d07e6466dff416c584b499316e98d5b2c6",
+      "reason": "Playwright Chromium headless shell revision 1234 is absent; cache was absent and unchanged. Exact-head PR design-check artifact and actual visual review are required."
     },
-    "socialDecision": {
-      "status": "held-no-reservation",
-      "reason": "No eligible live article or fresh complete Buffer clearance; existing holds unchanged."
-    },
-    "regularPublicationSlots": [
-      {
-        "slot": 1,
-        "status": "live-verified",
-        "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",
-        "candidateTitle": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T10:57:55.631Z",
-        "nextAction": "Merge only #455 through the exact-head state-preserving review plan, then verify the real READY deployment and public article, artwork, News and homepage.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "fed-h8-nonbank-consumer-loans",
-            "eventKey": "fed-h8-nov27-2026-consumer-loan-transfer",
-            "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
-            "sourcePublishedAt": "2026-11-27T16:15:00-05:00"
-          },
-          "preparation": {
-            "preparedAt": "2026-11-29T10:07:21.534Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Treasury, ALCO, lending and credit risk leaders",
-            "sourceReview": "Federal Reserve’s November 27 H.8 release and reporting notes establish reductions of $1.8 billion in auto loans and $5.4 billion in other consumer loans tied to the transfer to nonbanks. Commercial-bank coverage only; no identified institutions, credit union results or demand/credit quality inference."
-          },
-          "pending": {
-            "prNumber": 455,
-            "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
-            "run": 46251109065,
-            "job": 141314432196,
-            "runAttempt": 2,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-29T10:57:55.631Z"
-          },
-          "validationHistory": [
-            {
-              "prNumber": 455,
-              "head": "fc60e2a73a8be7fbb1057f39e2376d5945c9cbf6",
-              "run": 46250836618,
-              "job": 141308476423,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-11-29T10:29:17.921Z",
-              "observedAt": "2026-11-29T10:29:18.397Z",
-              "status": "superseded",
-              "reason": "Removed duplicate briefing invitation; result cannot clear new head.",
-              "runConclusion": "success",
-              "jobConclusion": "success",
-              "terminalValidation": {
-                "head": "fc60e2a73a8be7fbb1057f39e2376d5945c9cbf6",
-                "run": 46250836618,
-                "job": 141308476423,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-11-29T10:29:18.397Z"
-              }
-            },
-            {
-              "prNumber": 455,
-              "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
-              "run": 46251109065,
-              "job": 141313741376,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-11-29T10:54:17.079Z",
-              "observedAt": "2026-11-29T10:31:57.337Z",
-              "status": "superseded",
-              "reason": "Attempt 1 read main before its replacement checkpoint was stored; fresh exact-main planner validated after verified readback.",
-              "terminalValidation": {
-                "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
-                "run": 46251109065,
-                "job": 141313741376,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-11-29T10:31:27.767Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
-            "run": 46251109065,
-            "job": 141314432196,
-            "runAttempt": 2,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-11-29T17:46:21.411Z"
-          },
-          "terminalAcceptance": {
-            "prNumber": 455,
-            "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
-            "run": 46251109065,
-            "job": 141314432196,
-            "runAttempt": 2,
-            "visualReviewedAt": "2026-11-29T17:47:25.799Z",
-            "artifactId": 15307243872,
-            "artifactSha256": "sha256:c71209d2ba8a53773fc568757bd8138e9b4ecd8cc22056050ccf3011955b5c19",
-            "artifactRevision": "f02cd3524530dcb9b3222416724e418abb2ca565",
-            "viewports": [
-              390,
-              1440
-            ],
-            "observations": [
-              "Inspected exact article PNGs at 390 and 1440 px across the complete page; readable headline, publication date, body and footer, asset rendered, one article CTA, no visible overflow or clipping.",
-              "Exact completion: 50 rendered checks, zero failures; home, News and article routes at both widths HTTP 200, no accessibility or browser errors, and no broken artwork."
-            ]
-          }
-        },
-        "productionCommit": "be464345228cbd3f9ffcbcd4025f01885b92fd46",
-        "verifiedAt": "2026-11-29T17:49:29.208Z"
-      },
-      {
-        "slot": 2,
-        "status": "live-verified",
-        "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
-        "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T19:54:59.140Z",
-        "nextAction": "Merge only exact approved head and verify matching live deployment.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "adobe-black-friday-payments",
-            "eventKey": "adobe-black-friday-online-spending-2026",
-            "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
-            "sourcePublishedAt": "2026-11-28"
-          },
-          "preparation": {
-            "preparedAt": "2026-11-29T18:13:22.007Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Card operations, payments and fraud leaders",
-            "sourceReview": "Adobe Analytics reported $13.1 billion in U.S. online Black Friday spending, up 11.1% year over year, and identified $15.1 billion for Cyber Monday as a forecast. Reuters corroborated the preliminary result and date of release. Retail spending value is neither card authorization volume nor credit union portfolio, fraud, or channel performance; the article gives issuer operations teams a distinct baseline and diagnostic ahead of Monday."
-          },
-          "pending": {
-            "prNumber": 456,
-            "head": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
-            "run": 46301971330,
-            "job": 141468691543,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-29T19:54:59.140Z"
-          },
-          "validationHistory": [
-            {
-              "prNumber": 456,
-              "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
-              "run": 46294250925,
-              "job": 141444504900,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-11-29T18:31:22.996Z",
-              "status": "superseded",
-              "observedAt": "2026-11-29T18:52:40.191Z",
-              "reason": "Approved exact-blob reader repair; old head failed before visual checks",
-              "terminalValidation": {
-                "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
-                "run": 46294250925,
-                "job": 141444504900,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-11-29T18:18:35.998Z"
-              }
-            },
-            {
-              "prNumber": 456,
-              "head": "d78c6640ab426d597c4581aee5db82beded4654f",
-              "run": 46297665786,
-              "job": 141455203754,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-11-29T19:07:40.191Z",
-              "status": "superseded",
-              "observedAt": "2026-11-29T18:55:33.023Z",
-              "reason": "Hosted checkout predated the replacement checkpoint; fresh main now passes exact-head admission.",
-              "terminalValidation": {
-                "head": "d78c6640ab426d597c4581aee5db82beded4654f",
-                "run": 46297665786,
-                "job": 141455203754,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-11-29T18:55:03.534Z"
-              }
-            },
-            {
-              "prNumber": 456,
-              "head": "d78c6640ab426d597c4581aee5db82beded4654f",
-              "run": 46297665786,
-              "job": 141456069503,
-              "runAttempt": 2,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-11-29T19:10:33.023Z",
-              "status": "superseded",
-              "observedAt": "2026-11-29T19:37:59.140Z",
-              "reason": "Replacement adds the two missing fixture dependency copies; prior run never rendered.",
-              "terminalValidation": {
-                "head": "d78c6640ab426d597c4581aee5db82beded4654f",
-                "run": 46297665786,
-                "job": 141456069503,
-                "runAttempt": 2,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-11-29T19:17:43.540Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
-            "run": 46301971330,
-            "job": 141468691543,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-11-29T20:08:10.393Z"
-          },
-          "terminalAcceptance": {
-            "prNumber": 456,
-            "head": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
-            "run": 46301971330,
-            "job": 141468691543,
-            "runAttempt": 1,
-            "visualReviewedAt": "2026-11-29T20:09:06.290Z",
-            "artifactId": 15326718483,
-            "artifactRevision": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
-            "artifactSha256": "sha256:d79e2333414a9c510db1807a227efae66cdfdfcfa425e348d039cc51834a5ddc",
-            "viewports": [
-              390,
-              1440
-            ],
-            "observations": [
-              "Inspected the exact verified archive at 390px and 1440px: article title, date, lede, original hero, body, related stories and publication cards on home and News are readable and unobstructed.",
-              "No viewport clipping, broken images, accessibility defects or browser errors in the affected routes; approved house components and the earlier Fed article remain intact."
-            ]
-          }
-        },
-        "productionCommit": "28a5ffef44b4062d8168a238f001146c93f501f8",
-        "verifiedAt": "2026-11-29T20:10:03.340Z"
-      },
-      {
-        "slot": 3,
-        "status": "live-verified",
-        "candidateTitle": "Which Payments Must Work During a Shared Outage?",
-        "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-29T20:29:19.551Z",
-        "nextAction": "Merge only exact approved head and verify matching live deployment.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "boe-payment-continuity-synthesis",
-            "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
-            "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-            "sourcePublishedAt": "2026-11-26"
-          },
-          "preparation": {
-            "preparedAt": "2026-11-29T20:10:44.854Z",
-            "classification": "Library",
-            "primaryFunctionalAudience": "Credit-union operations, business continuity, payments and third-party risk leaders",
-            "sourceReview": "The Bank of England November 26 report, October SIMEX26 briefing and active U.S. NCUA third-party guidance provide a distinct Library synthesis about verified member-payment outcomes under correlated provider failure. The UK exercise was simulated and the Bank’s work is not U.S. regulation."
-          },
-          "pending": {
-            "prNumber": 457,
-            "head": "d0b0ae5b936167a48e2217c55198acba1e515070",
-            "run": 46305154008,
-            "job": 141478691200,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-29T20:29:19.551Z"
-          },
-          "terminalValidation": {
-            "head": "d0b0ae5b936167a48e2217c55198acba1e515070",
-            "run": 46305154008,
-            "job": 141478691200,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-11-29T20:38:00.279Z"
-          },
-          "terminalAcceptance": {
-            "prNumber": 457,
-            "head": "d0b0ae5b936167a48e2217c55198acba1e515070",
-            "run": 46305154008,
-            "job": 141478691200,
-            "runAttempt": 1,
-            "visualReviewedAt": "2026-11-29T20:39:43.058Z",
-            "artifactId": 15328796121,
-            "artifactRevision": "d0b0ae5b936167a48e2217c55198acba1e515070",
-            "artifactSha256": "sha256:873c60836c86eec7e71f4e0493283c190c60e3fc0d760a72a02b08dd790961df",
-            "viewports": [
-              390,
-              1440
-            ],
-            "observations": [
-              "390 px article examined top through footer: headline and date fit; complete diagram, readable body sections and inline source links, separated single follow card and related items; no clipping or overlap.",
-              "1440 px article examined top through footer: intact navigation, date, hero, typography, links, follow card and related coverage. At both widths homepage and Insights show the new linked analysis card with correct artwork, title and section; no visual layout defect."
-            ]
-          }
-        },
-        "productionCommit": "14e0705760f7ba107781aacc1a04660c580b412f",
-        "verifiedAt": "2026-11-29T20:42:07.211Z"
-      },
-      {
-        "slot": 4,
-        "status": "editorial-hold",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "holdReason": "BIS open finance did not meet the evidence requirement for a durable fallback.",
-        "nextReviewAt": "2026-11-29T20:43:05.450Z",
-        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
-      },
-      {
-        "slot": 5,
-        "status": "editorial-hold",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "holdReason": "Family Savings/Liberty did not meet source-date freshness.",
-        "nextReviewAt": "2026-11-29T20:43:05.450Z",
-        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
-      },
-      {
-        "slot": 6,
-        "status": "editorial-hold",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "holdReason": "FHFA conforming loan limits did not meet source-date freshness.",
-        "nextReviewAt": "2026-11-29T20:43:05.450Z",
-        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
-      },
-      {
-        "slot": 7,
-        "status": "editorial-hold",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "holdReason": "HRCU/Synergent did not meet source-date freshness.",
-        "nextReviewAt": "2026-11-29T20:43:05.450Z",
-        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
-      },
-      {
-        "slot": 8,
-        "status": "editorial-hold",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "holdReason": "Eltropy/CU*Answers did not meet source-date freshness.",
-        "nextReviewAt": "2026-11-29T20:43:05.450Z",
-        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
-      },
-      {
-        "slot": 9,
-        "status": "editorial-hold",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "holdReason": "The appraisal-threshold item did not meet freshness and score gates and was a near duplicate.",
-        "nextReviewAt": "2026-11-29T20:43:05.450Z",
-        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
-      },
-      {
-        "slot": 10,
-        "status": "editorial-hold",
-        "accountableOwner": "daily-publisher",
-        "outcomeScope": "cycle",
-        "holdReason": "Statistics Canada Q3 balance of payments scored below the minimum.",
-        "nextReviewAt": "2026-11-29T20:43:05.450Z",
-        "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
-      }
-    ],
-    "updatedAt": "2026-11-29T20:43:05.450Z",
     "alertCycle": {
       "status": "not-run",
       "reason": "Separate CUAI Operating System ownership."
     },
-    "blockedReason": "The fixed pool of ten screened candidates yielded three qualified articles and no vetted backups. The remaining seven fail the existing source, freshness, distinctness or editorial score requirements. Same-edition admission cannot replace the locked pool."
+    "socialDecision": {
+      "status": "held-no-reservation",
+      "reason": "No live article from this cycle and no fresh complete provider inventory; retained provider holds unchanged."
+    },
+    "regularPublicationSlots": [
+      {
+        "slot": 1,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Peak Credit Union Agrees to Acquire Southwest Heritage Bank",
+        "url": "https://creditunionainews.com/news/peak-credit-union-southwest-heritage-bank-acquisition.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-11-30T10:12:18.320Z",
+        "nextAction": "Create one atomic exact-head News PR leaving canonical state unchanged; require hosted rendered artifact and actual visual review.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "peak-southwest-heritage-acquisition",
+            "eventKey": "peak-cu-southwest-heritage-bank-acquisition-20261127",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-302951825.html",
+            "sourcePublishedAt": "2026-11-27T17:30:00-05:00"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-30T10:12:18.320Z",
+            "classification": "High",
+            "primaryFunctionalAudience": "Credit-union strategy, finance, business banking and integration leaders",
+            "sourceReview": "Peak Credit Union and Southwest Heritage Bank announced a board-approved, all-cash asset-and-liability acquisition subject to regulatory and shareholder approvals, expected in the second half of 2027. No immediate account, branch or service changes were announced."
+          }
+        }
+      }
+    ],
+    "updatedAt": "2026-11-30T10:12:18.320Z"
   },
   "history": [
     {
@@ -20932,6 +20764,679 @@
         }
       ],
       "updatedAt": "2026-11-28T10:08:38.831Z"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "completed-with-editorial-holds",
+      "outcomeSlot": 4,
+      "fullArticleCount": 3,
+      "alertCount": 0,
+      "publications": [
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html"
+        }
+      ],
+      "evaluatedCandidateCount": 10,
+      "beatsSearched": [
+        "regulation-policy",
+        "credit-union-industry",
+        "financial-reporting",
+        "payments-core-fintech",
+        "regional-cu-primary",
+        "workforce-household-data",
+        "international-comparisons"
+      ],
+      "discoveryCoverage": {
+        "date": "2026-11-29",
+        "candidateCount": 10,
+        "candidateShortfallReason": "Ten distinct dated events screened after opening primary documents and widening; older releases, reposts or general-interest sightings did not supply additional credible distinct candidates.",
+        "beatsSearched": [
+          "regulation-policy",
+          "credit-union-industry",
+          "financial-reporting",
+          "payments-core-fintech",
+          "regional-cu-primary",
+          "workforce-household-data",
+          "international-comparisons"
+        ],
+        "directions": [
+          {
+            "id": "regional-cu-leagues-regulators",
+            "status": "searched",
+            "observedAt": "2026-11-29T10:04:46Z",
+            "queryOrRead": "Read NCUA and credit-union release indexes, issuer supplier renewal and acquisition originals.",
+            "sourceUrls": [
+              "https://ncua.gov/news/press-releases",
+              "https://www.cuinsight.com/press-releases/",
+              "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/",
+              "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/"
+            ]
+          },
+          {
+            "id": "function-problem",
+            "status": "searched",
+            "observedAt": "2026-11-29T10:04:46Z",
+            "queryOrRead": "Looked for usable lending, servicing and card operations inputs; read Adobe actuals and vendor/regulator originals.",
+            "sourceUrls": [
+              "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
+              "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
+              "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+              "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
+            ]
+          },
+          {
+            "id": "independent-data-research",
+            "status": "searched",
+            "observedAt": "2026-11-29T10:04:46Z",
+            "queryOrRead": "Read exact Friday H.8 release and its reporting-break notes; reviewed household spending evidence.",
+            "sourceUrls": [
+              "https://www.federalreserve.gov/releases/H8/h8notes.htm",
+              "https://www.federalreserve.gov/releases/h8/current/default.htm",
+              "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0"
+            ]
+          },
+          {
+            "id": "international-comparisons",
+            "status": "searched",
+            "observedAt": "2026-11-29T10:04:46Z",
+            "queryOrRead": "Read international finance and operating evidence from Statistics Canada, BIS and the Bank of England.",
+            "sourceUrls": [
+              "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+              "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
+              "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+            ]
+          },
+          {
+            "id": "practical-synthesis",
+            "status": "searched",
+            "observedAt": "2026-11-29T10:04:46Z",
+            "queryOrRead": "Cross-read the UK payment recovery work and its cloud exercise with existing NCUA third-party guidance.",
+            "sourceUrls": [
+              "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+              "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
+              "https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/evaluating-third-party-relationships"
+            ]
+          }
+        ],
+        "practicalSynthesis": {
+          "question": "What must a credit union and its vendors keep available when multiple payment functions lose a shared provider?",
+          "candidateId": "boe-payment-continuity-synthesis"
+        },
+        "verifiedStructure": true,
+        "completeCoverage": true,
+        "accessBlocked": [],
+        "candidateInventory": [
+          {
+            "candidateId": "fed-h8-nonbank-consumer-loans",
+            "eventKey": "fed-h8-nov27-2026-consumer-loan-transfer",
+            "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
+            "sourcePublishedAt": "2026-11-27T16:15:00-05:00"
+          },
+          {
+            "candidateId": "boe-payment-continuity-synthesis",
+            "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
+            "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "sourcePublishedAt": "2026-11-26"
+          },
+          {
+            "candidateId": "adobe-black-friday-payments",
+            "eventKey": "adobe-black-friday-online-spending-2026",
+            "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
+            "sourcePublishedAt": "2026-11-28"
+          },
+          {
+            "candidateId": "bis-open-finance-participation",
+            "eventKey": "bis-fsi-79-open-finance-2026-11-26",
+            "sourceUrl": "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
+            "sourcePublishedAt": "2026-11-26"
+          },
+          {
+            "candidateId": "hrcu-synergent-renewal",
+            "eventKey": "holy-rosary-cu-synergent-renewal-nov2026",
+            "sourceUrl": "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/",
+            "sourcePublishedAt": "2026-11-24"
+          },
+          {
+            "candidateId": "eltropy-cuanswers-cbx",
+            "eventKey": "eltropy-cuanswers-cbx-nov2026",
+            "sourceUrl": "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
+            "sourcePublishedAt": "2026-11-24"
+          },
+          {
+            "candidateId": "family-savings-liberty",
+            "eventKey": "family-savings-liberty-bank-transaction-2026-11-24",
+            "sourceUrl": "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/",
+            "sourcePublishedAt": "2026-11-24"
+          },
+          {
+            "candidateId": "fhfa-2027-cll",
+            "eventKey": "fhfa-2027-conforming-loan-limits-2026-11-24",
+            "sourceUrl": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+            "sourcePublishedAt": "2026-11-24"
+          },
+          {
+            "candidateId": "statcan-q3-bop",
+            "eventKey": "statcan-2026-q3-balance-of-payments",
+            "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+            "sourcePublishedAt": "2026-11-27"
+          },
+          {
+            "candidateId": "hpml-threshold",
+            "eventKey": "fed-cfpb-occ-2027-hpml-appraisal-threshold",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+            "sourcePublishedAt": "2026-11-25"
+          }
+        ],
+        "candidateTarget": 24,
+        "releaseReady": false
+      },
+      "candidateEvaluations": [
+        {
+          "candidateId": "fed-h8-nonbank-consumer-loans",
+          "title": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
+          "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
+          "sourcePublishedAt": "2026-11-27T16:15:00-05:00",
+          "score": 74.4,
+          "status": "selected",
+          "reasons": []
+        },
+        {
+          "candidateId": "bis-open-finance-participation",
+          "title": "BIS Study Offers Three Questions for Credit Unions Assessing Open Finance",
+          "sourceUrl": "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
+          "sourcePublishedAt": "2026-11-26",
+          "score": 73.3,
+          "status": "rejected",
+          "reasons": [
+            "durable-fallback-requires-evidence"
+          ]
+        },
+        {
+          "candidateId": "adobe-black-friday-payments",
+          "title": "Black Friday Online Spending Rose 11.1%, Adobe Says",
+          "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
+          "sourcePublishedAt": "2026-11-28",
+          "score": 71,
+          "status": "qualified-pending-editorial-review",
+          "reasons": []
+        },
+        {
+          "candidateId": "boe-payment-continuity-synthesis",
+          "title": "What Credit Unions Can Learn From the UK’s Minimum-Payments Recovery Work",
+          "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+          "sourcePublishedAt": "2026-11-26",
+          "score": 70.1,
+          "status": "qualified-pending-editorial-review",
+          "reasons": []
+        },
+        {
+          "candidateId": "family-savings-liberty",
+          "title": "Family Savings Signs Agreement to Assume Liberty Bank Assets and Liabilities",
+          "sourceUrl": "https://www.cuinsight.com/press-release/family-savings-credit-union-to-enter-into-transaction-with-liberty-bank/",
+          "sourcePublishedAt": "2026-11-24",
+          "score": 68.9,
+          "status": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date"
+          ]
+        },
+        {
+          "candidateId": "fhfa-2027-cll",
+          "title": "FHFA Raises 2027 Baseline Conforming Loan Limit",
+          "sourceUrl": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+          "sourcePublishedAt": "2026-11-24",
+          "score": 68.3,
+          "status": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date"
+          ]
+        },
+        {
+          "candidateId": "hrcu-synergent-renewal",
+          "title": "Holy Rosary Credit Union Renews Hosted Symitar and Payments Services for Seven Years",
+          "sourceUrl": "https://synergentcorp.com/company-news/hrcu-renews-core-processing-partnership-with-synergent/",
+          "sourcePublishedAt": "2026-11-24",
+          "score": 67.8,
+          "status": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date"
+          ]
+        },
+        {
+          "candidateId": "eltropy-cuanswers-cbx",
+          "title": "Eltropy Extends Loan Texting to CU*Answers CBX and Opens Voice Beta",
+          "sourceUrl": "https://eltropy.com/press/eltropy-expands-cuanswers-integration-helping-credit-unions-keep-members-informed-and-give-staff-time-back/",
+          "sourcePublishedAt": "2026-11-24",
+          "score": 65.7,
+          "status": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date"
+          ]
+        },
+        {
+          "candidateId": "hpml-threshold",
+          "title": "Higher-Priced Mortgage Appraisal Exemption Rises to $35,500",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+          "sourcePublishedAt": "2026-11-25",
+          "score": 57.1,
+          "status": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date",
+            "duplicate-or-near-duplicate",
+            "duplicate-or-near-duplicate",
+            "score-below-minimum"
+          ]
+        },
+        {
+          "candidateId": "statcan-q3-bop",
+          "title": "Statistics Canada Publishes Q3 Balance of Payments",
+          "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+          "sourcePublishedAt": "2026-11-27",
+          "score": 46.1,
+          "status": "rejected",
+          "reasons": [
+            "score-below-minimum"
+          ]
+        }
+      ],
+      "browserReadiness": {
+        "observedAt": "2026-11-29T10:03:16.703Z",
+        "status": "local-blocked-ci-fallback-available",
+        "revision": "2e3916ec46e80549b805349cacf9092b18f72685",
+        "reason": "Missing Chromium headless shell revision 1234; browser cache absent and unchanged."
+      },
+      "socialDecision": {
+        "status": "held-no-reservation",
+        "reason": "No eligible live article or fresh complete Buffer clearance; existing holds unchanged."
+      },
+      "regularPublicationSlots": [
+        {
+          "slot": 1,
+          "status": "live-verified",
+          "url": "https://creditunionainews.com/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",
+          "candidateTitle": "Fed Flags $7.2 Billion in Bank Consumer Loans Shifted to Nonbanks",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-11-29T10:57:55.631Z",
+          "nextAction": "Merge only #455 through the exact-head state-preserving review plan, then verify the real READY deployment and public article, artwork, News and homepage.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "fed-h8-nonbank-consumer-loans",
+              "eventKey": "fed-h8-nov27-2026-consumer-loan-transfer",
+              "sourceUrl": "https://www.federalreserve.gov/releases/H8/h8notes.htm",
+              "sourcePublishedAt": "2026-11-27T16:15:00-05:00"
+            },
+            "preparation": {
+              "preparedAt": "2026-11-29T10:07:21.534Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Treasury, ALCO, lending and credit risk leaders",
+              "sourceReview": "Federal Reserve’s November 27 H.8 release and reporting notes establish reductions of $1.8 billion in auto loans and $5.4 billion in other consumer loans tied to the transfer to nonbanks. Commercial-bank coverage only; no identified institutions, credit union results or demand/credit quality inference."
+            },
+            "pending": {
+              "prNumber": 455,
+              "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
+              "run": 46251109065,
+              "job": 141314432196,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-29T10:57:55.631Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 455,
+                "head": "fc60e2a73a8be7fbb1057f39e2376d5945c9cbf6",
+                "run": 46250836618,
+                "job": 141308476423,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-11-29T10:29:17.921Z",
+                "observedAt": "2026-11-29T10:29:18.397Z",
+                "status": "superseded",
+                "reason": "Removed duplicate briefing invitation; result cannot clear new head.",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "terminalValidation": {
+                  "head": "fc60e2a73a8be7fbb1057f39e2376d5945c9cbf6",
+                  "run": 46250836618,
+                  "job": 141308476423,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-11-29T10:29:18.397Z"
+                }
+              },
+              {
+                "prNumber": 455,
+                "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
+                "run": 46251109065,
+                "job": 141313741376,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-11-29T10:54:17.079Z",
+                "observedAt": "2026-11-29T10:31:57.337Z",
+                "status": "superseded",
+                "reason": "Attempt 1 read main before its replacement checkpoint was stored; fresh exact-main planner validated after verified readback.",
+                "terminalValidation": {
+                  "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
+                  "run": 46251109065,
+                  "job": 141313741376,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-11-29T10:31:27.767Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
+              "run": 46251109065,
+              "job": 141314432196,
+              "runAttempt": 2,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-11-29T17:46:21.411Z"
+            },
+            "terminalAcceptance": {
+              "prNumber": 455,
+              "head": "f02cd3524530dcb9b3222416724e418abb2ca565",
+              "run": 46251109065,
+              "job": 141314432196,
+              "runAttempt": 2,
+              "visualReviewedAt": "2026-11-29T17:47:25.799Z",
+              "artifactId": 15307243872,
+              "artifactSha256": "sha256:c71209d2ba8a53773fc568757bd8138e9b4ecd8cc22056050ccf3011955b5c19",
+              "artifactRevision": "f02cd3524530dcb9b3222416724e418abb2ca565",
+              "viewports": [
+                390,
+                1440
+              ],
+              "observations": [
+                "Inspected exact article PNGs at 390 and 1440 px across the complete page; readable headline, publication date, body and footer, asset rendered, one article CTA, no visible overflow or clipping.",
+                "Exact completion: 50 rendered checks, zero failures; home, News and article routes at both widths HTTP 200, no accessibility or browser errors, and no broken artwork."
+              ]
+            }
+          },
+          "productionCommit": "be464345228cbd3f9ffcbcd4025f01885b92fd46",
+          "verifiedAt": "2026-11-29T17:49:29.208Z"
+        },
+        {
+          "slot": 2,
+          "status": "live-verified",
+          "url": "https://creditunionainews.com/news/adobe-black-friday-online-spend-card-operations-2026.html",
+          "candidateTitle": "Black Friday Online Spending Rose 11.1%, Adobe Says",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-11-29T19:54:59.140Z",
+          "nextAction": "Merge only exact approved head and verify matching live deployment.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "adobe-black-friday-payments",
+              "eventKey": "adobe-black-friday-online-spending-2026",
+              "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0",
+              "sourcePublishedAt": "2026-11-28"
+            },
+            "preparation": {
+              "preparedAt": "2026-11-29T18:13:22.007Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Card operations, payments and fraud leaders",
+              "sourceReview": "Adobe Analytics reported $13.1 billion in U.S. online Black Friday spending, up 11.1% year over year, and identified $15.1 billion for Cyber Monday as a forecast. Reuters corroborated the preliminary result and date of release. Retail spending value is neither card authorization volume nor credit union portfolio, fraud, or channel performance; the article gives issuer operations teams a distinct baseline and diagnostic ahead of Monday."
+            },
+            "pending": {
+              "prNumber": 456,
+              "head": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
+              "run": 46301971330,
+              "job": 141468691543,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-29T19:54:59.140Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 456,
+                "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
+                "run": 46294250925,
+                "job": 141444504900,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-11-29T18:31:22.996Z",
+                "status": "superseded",
+                "observedAt": "2026-11-29T18:52:40.191Z",
+                "reason": "Approved exact-blob reader repair; old head failed before visual checks",
+                "terminalValidation": {
+                  "head": "4aee1d9ea467a86dd2e41d07edc72ad9eabd489f",
+                  "run": 46294250925,
+                  "job": 141444504900,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-11-29T18:18:35.998Z"
+                }
+              },
+              {
+                "prNumber": 456,
+                "head": "d78c6640ab426d597c4581aee5db82beded4654f",
+                "run": 46297665786,
+                "job": 141455203754,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-11-29T19:07:40.191Z",
+                "status": "superseded",
+                "observedAt": "2026-11-29T18:55:33.023Z",
+                "reason": "Hosted checkout predated the replacement checkpoint; fresh main now passes exact-head admission.",
+                "terminalValidation": {
+                  "head": "d78c6640ab426d597c4581aee5db82beded4654f",
+                  "run": 46297665786,
+                  "job": 141455203754,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-11-29T18:55:03.534Z"
+                }
+              },
+              {
+                "prNumber": 456,
+                "head": "d78c6640ab426d597c4581aee5db82beded4654f",
+                "run": 46297665786,
+                "job": 141456069503,
+                "runAttempt": 2,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-11-29T19:10:33.023Z",
+                "status": "superseded",
+                "observedAt": "2026-11-29T19:37:59.140Z",
+                "reason": "Replacement adds the two missing fixture dependency copies; prior run never rendered.",
+                "terminalValidation": {
+                  "head": "d78c6640ab426d597c4581aee5db82beded4654f",
+                  "run": 46297665786,
+                  "job": 141456069503,
+                  "runAttempt": 2,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-11-29T19:17:43.540Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
+              "run": 46301971330,
+              "job": 141468691543,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-11-29T20:08:10.393Z"
+            },
+            "terminalAcceptance": {
+              "prNumber": 456,
+              "head": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
+              "run": 46301971330,
+              "job": 141468691543,
+              "runAttempt": 1,
+              "visualReviewedAt": "2026-11-29T20:09:06.290Z",
+              "artifactId": 15326718483,
+              "artifactRevision": "56dffe9d77f1be80c50bf45dfc084a6de821e13b",
+              "artifactSha256": "sha256:d79e2333414a9c510db1807a227efae66cdfdfcfa425e348d039cc51834a5ddc",
+              "viewports": [
+                390,
+                1440
+              ],
+              "observations": [
+                "Inspected the exact verified archive at 390px and 1440px: article title, date, lede, original hero, body, related stories and publication cards on home and News are readable and unobstructed.",
+                "No viewport clipping, broken images, accessibility defects or browser errors in the affected routes; approved house components and the earlier Fed article remain intact."
+              ]
+            }
+          },
+          "productionCommit": "28a5ffef44b4062d8168a238f001146c93f501f8",
+          "verifiedAt": "2026-11-29T20:10:03.340Z"
+        },
+        {
+          "slot": 3,
+          "status": "live-verified",
+          "candidateTitle": "Which Payments Must Work During a Shared Outage?",
+          "url": "https://creditunionainews.com/insight-credit-union-essential-payments-shared-outage.html",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-11-29T20:29:19.551Z",
+          "nextAction": "Merge only exact approved head and verify matching live deployment.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "boe-payment-continuity-synthesis",
+              "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
+              "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+              "sourcePublishedAt": "2026-11-26"
+            },
+            "preparation": {
+              "preparedAt": "2026-11-29T20:10:44.854Z",
+              "classification": "Library",
+              "primaryFunctionalAudience": "Credit-union operations, business continuity, payments and third-party risk leaders",
+              "sourceReview": "The Bank of England November 26 report, October SIMEX26 briefing and active U.S. NCUA third-party guidance provide a distinct Library synthesis about verified member-payment outcomes under correlated provider failure. The UK exercise was simulated and the Bank’s work is not U.S. regulation."
+            },
+            "pending": {
+              "prNumber": 457,
+              "head": "d0b0ae5b936167a48e2217c55198acba1e515070",
+              "run": 46305154008,
+              "job": 141478691200,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-29T20:29:19.551Z"
+            },
+            "terminalValidation": {
+              "head": "d0b0ae5b936167a48e2217c55198acba1e515070",
+              "run": 46305154008,
+              "job": 141478691200,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-11-29T20:38:00.279Z"
+            },
+            "terminalAcceptance": {
+              "prNumber": 457,
+              "head": "d0b0ae5b936167a48e2217c55198acba1e515070",
+              "run": 46305154008,
+              "job": 141478691200,
+              "runAttempt": 1,
+              "visualReviewedAt": "2026-11-29T20:39:43.058Z",
+              "artifactId": 15328796121,
+              "artifactRevision": "d0b0ae5b936167a48e2217c55198acba1e515070",
+              "artifactSha256": "sha256:873c60836c86eec7e71f4e0493283c190c60e3fc0d760a72a02b08dd790961df",
+              "viewports": [
+                390,
+                1440
+              ],
+              "observations": [
+                "390 px article examined top through footer: headline and date fit; complete diagram, readable body sections and inline source links, separated single follow card and related items; no clipping or overlap.",
+                "1440 px article examined top through footer: intact navigation, date, hero, typography, links, follow card and related coverage. At both widths homepage and Insights show the new linked analysis card with correct artwork, title and section; no visual layout defect."
+              ]
+            }
+          },
+          "productionCommit": "14e0705760f7ba107781aacc1a04660c580b412f",
+          "verifiedAt": "2026-11-29T20:42:07.211Z"
+        },
+        {
+          "slot": 4,
+          "status": "editorial-hold",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "holdReason": "BIS open finance did not meet the evidence requirement for a durable fallback.",
+          "nextReviewAt": "2026-11-29T20:43:05.450Z",
+          "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+        },
+        {
+          "slot": 5,
+          "status": "editorial-hold",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "holdReason": "Family Savings/Liberty did not meet source-date freshness.",
+          "nextReviewAt": "2026-11-29T20:43:05.450Z",
+          "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+        },
+        {
+          "slot": 6,
+          "status": "editorial-hold",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "holdReason": "FHFA conforming loan limits did not meet source-date freshness.",
+          "nextReviewAt": "2026-11-29T20:43:05.450Z",
+          "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+        },
+        {
+          "slot": 7,
+          "status": "editorial-hold",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "holdReason": "HRCU/Synergent did not meet source-date freshness.",
+          "nextReviewAt": "2026-11-29T20:43:05.450Z",
+          "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+        },
+        {
+          "slot": 8,
+          "status": "editorial-hold",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "holdReason": "Eltropy/CU*Answers did not meet source-date freshness.",
+          "nextReviewAt": "2026-11-29T20:43:05.450Z",
+          "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+        },
+        {
+          "slot": 9,
+          "status": "editorial-hold",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "holdReason": "The appraisal-threshold item did not meet freshness and score gates and was a near duplicate.",
+          "nextReviewAt": "2026-11-29T20:43:05.450Z",
+          "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+        },
+        {
+          "slot": 10,
+          "status": "editorial-hold",
+          "accountableOwner": "daily-publisher",
+          "outcomeScope": "cycle",
+          "holdReason": "Statistics Canada Q3 balance of payments scored below the minimum.",
+          "nextReviewAt": "2026-11-29T20:43:05.450Z",
+          "nextAction": "Preserve the recorded hold; no qualified package remains in this edition."
+        }
+      ],
+      "updatedAt": "2026-11-29T20:43:05.450Z",
+      "alertCycle": {
+        "status": "not-run",
+        "reason": "Separate CUAI Operating System ownership."
+      },
+      "blockedReason": "The fixed pool of ten screened candidates yielded three qualified articles and no vetted backups. The remaining seven fail the existing source, freshness, distinctness or editorial score requirements. Same-edition admission cannot replace the locked pool."
     }
   ]
 }
