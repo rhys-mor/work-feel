@@ -868,13 +868,13 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Texas Factory Orders Flatten, Dallas Fed Survey Finds",
         "url": "https://creditunionainews.com/news/dallas-fed-texas-factory-orders-commercial-renewals.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T19:04:59.286Z",
-        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
+        "nextReviewAt": "2026-11-30T19:13:21.797Z",
+        "nextAction": "Recheck exact current main and merge only this accepted PR, then verify production and public routes.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dallas-fed-texas-factory-orders-november",
@@ -896,11 +896,39 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-11-30T19:04:59.286Z"
+          },
+          "terminalValidation": {
+            "head": "bd14f91e4d01f42b79e68eee1afad5f812ca1712",
+            "run": 46490436574,
+            "job": 142101265459,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-11-30T19:13:20.593Z"
+          },
+          "terminalAcceptance": {
+            "prNumber": 466,
+            "head": "bd14f91e4d01f42b79e68eee1afad5f812ca1712",
+            "run": 46490436574,
+            "job": 142101265459,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-11-30T19:13:21.797Z",
+            "artifactId": 15412208174,
+            "artifactRevision": "bd14f91e4d01f42b79e68eee1afad5f812ca1712",
+            "artifactSha256": "8d4cac27050a2405d665fd93eb96d1bc530b89abef254f9a43d7f8c206292cf0",
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "previewDeployment": "dpl_FKdKSUBV5aAVM283TtQEi4NQnD9T",
+            "observations": "Independently inspected exact hosted article screenshots at 390/1440 px through the full article, related links and footer, and matching News and homepage lead cards at both widths. Headline and numbers read cleanly; no visible overlap, misframed artwork, misplaced source links or clipping. The summary and body describe a factory survey, not dollar changes in production or a credit-performance result."
           }
         }
       }
     ],
-    "updatedAt": "2026-11-30T19:00:25.103Z"
+    "updatedAt": "2026-11-30T19:13:21.797Z"
   },
   "history": [
     {
