@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-30",
     "status": "in-progress",
-    "outcomeSlot": 5,
+    "outcomeSlot": 6,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -29,7 +29,7 @@
         "url": "https://creditunionainews.com/news/dallas-fed-texas-factory-orders-commercial-renewals.html"
       }
     ],
-    "evaluatedCandidateCount": 26,
+    "evaluatedCandidateCount": 28,
     "beatsSearched": [
       "regulation-policy",
       "security-fraud",
@@ -43,7 +43,7 @@
     ],
     "discoveryCoverage": {
       "date": "2026-11-30",
-      "candidateCount": 26,
+      "candidateCount": 28,
       "beatsSearched": [
         "regulation-policy",
         "security-fraud",
@@ -276,6 +276,18 @@
           "eventKey": "dallas-fed-texas-manufacturing-outlook-november-2026-20261130",
           "sourceUrl": "https://www.dallasfed.org/research/surveys/tmos/2026/2611",
           "sourcePublishedAt": "2026-11-30"
+        },
+        {
+          "candidateId": "georgias-own-goodbuy-november-merchant-count",
+          "eventKey": "georgias-own-goodbuy-first-disclosed-merchant-intake-count-20261130",
+          "sourceUrl": "https://www.einpresswire.com/article/959849005/georgia-s-own-credit-union-launches-goodbuy-marketplace-to-grow-small-business-relationships",
+          "sourcePublishedAt": "2026-11-30"
+        },
+        {
+          "candidateId": "boe-october-2026-mortgage-pipeline-split",
+          "eventKey": "bank-of-england-october-2026-mortgage-approvals-mix-20261130",
+          "sourceUrl": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026",
+          "sourcePublishedAt": "2026-11-30"
         }
       ],
       "candidateTarget": 24,
@@ -302,7 +314,32 @@
         ],
         "sourceTimeNote": "The Dallas Fed’s own report gives the November 30 date; release calendar times describe a distribution window, not a measured publication instant.",
         "recordedMorningEvaluationsUnchanged": true
-      }
+      },
+      "additionalIntakeReceipts": [
+        {
+          "policyCommit": "193bd6074d6a2d96815cc03c48c0731bc332d610",
+          "reviewSourceCommit": "ca44f61190a993f3e08a4e271231188cbc472d36",
+          "scoredAt": "2026-11-30T19:18:04.458Z",
+          "priorCount": 26,
+          "addedCount": 2,
+          "newCandidateIds": [
+            "georgias-own-goodbuy-november-merchant-count",
+            "boe-october-2026-mortgage-pipeline-split"
+          ],
+          "readSourceURLs": [
+            [
+              "https://www.einpresswire.com/article/959849005/georgia-s-own-credit-union-launches-goodbuy-marketplace-to-grow-small-business-relationships",
+              "https://cusupport.trygoodbuy.com/for-credit-union-small-businesses/4MtDnEHyahnLRCebtndZDz/how-do-i-track-or-report-redemptions/4YdKgqzSPQH9QYXvCTnMLU",
+              "https://www.citybiz.co/article/881824/goodbuy-named-2026-finovate-awards-finalist-for-best-marketing-customer-acquisition-solution/"
+            ],
+            [
+              "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026"
+            ]
+          ],
+          "ownerContinuation": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7289018079",
+          "originalCoverageUnchanged": true
+        }
+      ]
     },
     "candidateEvaluations": [
       {
@@ -529,6 +566,20 @@
         "candidateId": "dallas-fed-texas-factory-orders-november",
         "title": "Texas Factory Orders Flatten, Dallas Fed Survey Finds",
         "score": 66.5,
+        "disposition": "qualified",
+        "reasons": []
+      },
+      {
+        "candidateId": "georgias-own-goodbuy-november-merchant-count",
+        "title": "Georgia’s Own Reports 81 Merchant Signups for Its Goodbuy Marketplace",
+        "score": 74.5,
+        "disposition": "qualified",
+        "reasons": []
+      },
+      {
+        "candidateId": "boe-october-2026-mortgage-pipeline-split",
+        "title": "UK Purchase Mortgage Approvals Rose as Remortgage Approvals Fell",
+        "score": 63.7,
         "disposition": "qualified",
         "reasons": []
       }
@@ -932,9 +983,33 @@
         },
         "productionCommit": "3dbbe08e62857a7549affbee81b3e150272b4463",
         "verifiedAt": "2026-11-30T19:14:29.618Z"
+      },
+      {
+        "slot": 6,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Georgia’s Own Reports 81 Merchant Signups for Its Goodbuy Marketplace",
+        "url": "https://creditunionainews.com/news/georgias-own-goodbuy-merchant-enrollment.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-11-30T19:33:28.892Z",
+        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "georgias-own-goodbuy-november-merchant-count",
+            "eventKey": "georgias-own-goodbuy-first-disclosed-merchant-intake-count-20261130",
+            "sourceUrl": "https://www.einpresswire.com/article/959849005/georgia-s-own-credit-union-launches-goodbuy-marketplace-to-grow-small-business-relationships",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-30T19:18:28.892Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union small-business services, partnerships and growth leaders",
+            "sourceReview": "Read the indexed issuer-distributed Nov. 30 release and independently checked the product’s merchant redemption instructions and earlier coverage. Earlier partnership or service availability is not today’s event; the distinct newly reported evidence is the 81 signups over 10 weeks, 50 in the first month and five that did not already bank there. Preserve attribution and no causal conversion claim."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-11-30T19:13:21.797Z"
+    "updatedAt": "2026-11-30T19:18:28.892Z"
   },
   "history": [
     {
