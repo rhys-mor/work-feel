@@ -3,6 +3,40 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "central-1-q3-2026-payments-treasury",
+      "title": "Central 1’s Profit Fell as Payments Revenue Grew",
+      "url": "/news/central-1-q3-2026-payments-treasury.html",
+      "publishedAt": "2026-11-30",
+      "publicationTimeBasis": "Original publication date at Eastern day precision; exact production verification is retained in canonical daily-cycle state.",
+      "section": "news",
+      "beat": "financial-reporting",
+      "functions": [
+        "finance-treasury",
+        "payments-deposits",
+        "vendor-management"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union finance, treasury and payments leaders",
+      "maturity": "practical-now",
+      "promotionPriority": "Standard",
+      "socialDecision": "website-only-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/fed-survey-weekend-liquidity-staffing.html",
+        "/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html"
+      ],
+      "sourceTier": 1,
+      "score": 69.3,
+      "eventKey": "central1-q3-2026-results-20261127",
+      "sourceUrl": "https://www.central1.com/in_the_news/central-1-reports-third-quarter-2026-financial-results/",
+      "sourcePublishedAt": "2026-11-27T12:00:00-05:00",
+      "sourceLimit": "Issuer financial results; Canadian multi-institution financial services provider, not a peer composite or evidence of comparable U.S. fees."
+    },
+    {
       "id": "peak-credit-union-southwest-heritage-bank-acquisition",
       "title": "Peak Credit Union Agrees to Acquire Southwest Heritage Bank",
       "url": "/news/peak-credit-union-southwest-heritage-bank-acquisition.html",
