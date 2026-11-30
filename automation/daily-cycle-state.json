@@ -991,7 +991,7 @@
         "candidateTitle": "Georgia’s Own Reports 81 Merchant Signups for Its Goodbuy Marketplace",
         "url": "https://creditunionainews.com/news/georgias-own-goodbuy-merchant-enrollment.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T19:38:37.679Z",
+        "nextReviewAt": "2026-11-30T19:58:59.519Z",
         "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
         "evidence": {
           "articleSelection": {
@@ -1008,12 +1008,12 @@
           },
           "pending": {
             "prNumber": 469,
-            "head": "3b55f2398d23936f69d73f46b8cd1328629333e5",
-            "run": 46495935327,
-            "job": 142123075264,
+            "head": "18948c6619ea90762643a451369b0723d3913af9",
+            "run": 46497378855,
+            "job": 142130749750,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-30T19:38:37.679Z"
+            "nextReviewAt": "2026-11-30T19:58:59.519Z"
           },
           "validationHistory": [
             {
@@ -1027,12 +1027,24 @@
               "status": "superseded",
               "observedAt": "2026-11-30T19:34:03.856Z",
               "reason": "Actual generated Georgia asset and released image guidelines replace the provisional SVG article head. Prior head remains retained; no earlier validation evidence is reused."
+            },
+            {
+              "prNumber": 469,
+              "head": "3b55f2398d23936f69d73f46b8cd1328629333e5",
+              "run": 46495935327,
+              "job": 142123075264,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-30T19:38:37.679Z",
+              "status": "superseded",
+              "observedAt": "2026-11-30T19:45:59.519Z",
+              "reason": "Refreshed the identical Georgia article and generated JPEG after the approved refill policy changed main. Prior runs remain retained rather than reused."
             }
           ]
         }
       }
     ],
-    "updatedAt": "2026-11-30T19:34:03.856Z"
+    "updatedAt": "2026-11-30T19:45:59.519Z"
   },
   "history": [
     {
