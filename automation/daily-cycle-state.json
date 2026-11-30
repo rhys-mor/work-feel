@@ -481,13 +481,13 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Peak Credit Union Agrees to Acquire Southwest Heritage Bank",
         "url": "https://creditunionainews.com/news/peak-credit-union-southwest-heritage-bank-acquisition.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T10:49:33Z",
-        "nextAction": "Retain the exact PR, candidate and checkpoint under daily-publisher ownership; repair or re-verify the hosted regression timeout before any replacement checkpoint or release.",
+        "nextReviewAt": "2026-11-30T17:45:23.571Z",
+        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
         "evidence": {
           "articleSelection": {
             "candidateId": "peak-southwest-heritage-acquisition",
@@ -503,33 +503,46 @@
           },
           "pending": {
             "prNumber": 458,
-            "head": "bb8dcec5941e944597803481b11886e7cd88e259",
-            "run": 46398900238,
-            "job": 141779924880,
+            "head": "359ba944e1f101b32344a394f5f0411fda1b0909",
+            "run": 46474053706,
+            "job": 142043323281,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-11-30T10:35:00Z"
+            "nextReviewAt": "2026-11-30T17:45:23.571Z"
           },
-          "terminalValidation": {
-            "head": "bb8dcec5941e944597803481b11886e7cd88e259",
-            "run": 46398900238,
-            "job": 141779924880,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "cancelled",
-            "jobConclusion": "cancelled",
-            "observedAt": "2026-11-30T10:49:33Z"
-          }
-        },
-        "blocker": {
-          "stage": "hosted-validation",
-          "observedAt": "2026-11-30T10:49:33Z",
-          "reason": "Exact-head hosted design job hit the workflow's 30-minute timeout while npm test was still running; GitHub reported context canceled, rendered checks were skipped, and the 1,042-byte artifact contains no accepted screenshots.",
-          "nextAction": "Retain the exact PR, candidate and checkpoint under daily-publisher ownership; repair or re-verify the hosted regression timeout before any replacement checkpoint or release."
+          "validationHistory": [
+            {
+              "prNumber": 458,
+              "head": "bb8dcec5941e944597803481b11886e7cd88e259",
+              "run": 46398900238,
+              "job": 141779924880,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-11-30T10:35:00Z",
+              "status": "superseded",
+              "observedAt": "2026-11-30T17:30:23.571Z",
+              "terminalValidation": {
+                "head": "bb8dcec5941e944597803481b11886e7cd88e259",
+                "run": 46398900238,
+                "job": 141779924880,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "cancelled",
+                "jobConclusion": "cancelled",
+                "observedAt": "2026-11-30T10:49:33Z"
+              },
+              "priorBlocker": {
+                "stage": "hosted-validation",
+                "observedAt": "2026-11-30T10:49:33Z",
+                "reason": "Exact-head hosted design job hit the workflow's 30-minute timeout while npm test was still running; GitHub reported context canceled, rendered checks were skipped, and the 1,042-byte artifact contains no accepted screenshots.",
+                "nextAction": "Retain the exact PR, candidate and checkpoint under daily-publisher ownership; repair or re-verify the hosted regression timeout before any replacement checkpoint or release."
+              }
+            }
+          ]
         }
       }
     ],
-    "updatedAt": "2026-11-30T10:49:33Z"
+    "updatedAt": "2026-11-30T17:30:23.571Z"
   },
   "history": [
     {
