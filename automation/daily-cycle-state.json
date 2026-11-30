@@ -772,13 +772,13 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Upgrade Picks CoreCard to Process Its OneCard Credit Program",
         "url": "https://creditunionainews.com/news/upgrade-onecard-corecard-revolving-credit.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T18:47:00.036Z",
-        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
+        "nextReviewAt": "2026-11-30T18:57:11.946Z",
+        "nextAction": "Recheck exact current main and merge only this accepted PR, then verify production and public routes.",
         "evidence": {
           "articleSelection": {
             "candidateId": "euronet-upgrade-onecard-corecard",
@@ -829,11 +829,39 @@
                 "nextAction": "Use the already verified two-heading normalization on the same PR; preserve the failed exact receipt and wait for fresh same-article CI and visual review."
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "fbeeaa1bf78bd17aec8f452e9a98657d29eda792",
+            "run": 46487185988,
+            "job": 142089786920,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-11-30T18:57:11.058Z"
+          },
+          "terminalAcceptance": {
+            "prNumber": 465,
+            "head": "fbeeaa1bf78bd17aec8f452e9a98657d29eda792",
+            "run": 46487185988,
+            "job": 142089786920,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-11-30T18:57:11.946Z",
+            "artifactId": 15411027673,
+            "artifactRevision": "fbeeaa1bf78bd17aec8f452e9a98657d29eda792",
+            "artifactSha256": "15ed47a83975f7d316043f8a607b5d8f9f524080855061171118e7fb70dd9cf7",
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "previewDeployment": "dpl_FgefmaGWcPA46mPLi6rFVEqnuyRU",
+            "observations": "Independently inspected the exact 390/1440 px hosted article through footer, related coverage, and homepage and News lead cards at both widths. The two corrected section headings follow the site hierarchy; no clipping, overlap, broken artwork or visibly displaced links. The article and both lead cards distinguish the newly announced processor selection from the earlier rollout; the original graphic is consistent and framed at both widths."
+          }
         }
       }
     ],
-    "updatedAt": "2026-11-30T18:42:25.897Z"
+    "updatedAt": "2026-11-30T18:57:11.946Z"
   },
   "history": [
     {
