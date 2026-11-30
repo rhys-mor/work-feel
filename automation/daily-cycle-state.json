@@ -5,9 +5,14 @@
     "date": "2026-11-30",
     "status": "in-progress",
     "outcomeSlot": 1,
-    "fullArticleCount": 0,
+    "fullArticleCount": 1,
     "alertCount": 0,
-    "publications": [],
+    "publications": [
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/peak-credit-union-southwest-heritage-bank-acquisition.html"
+      }
+    ],
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -481,7 +486,7 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Peak Credit Union Agrees to Acquire Southwest Heritage Bank",
         "url": "https://creditunionainews.com/news/peak-credit-union-southwest-heritage-bank-acquisition.html",
@@ -579,7 +584,9 @@
             "previewDeployment": "dpl_FF54PS2dqfvyjYZBx9peoqBPQJpy",
             "observations": "Inspected complete rendered Peak article at 390 and 1440 pixels, plus actual home and News top cards at both widths. Date, headline, inline source, artwork, body and related coverage legible; no clipping, horizontal overflow, broken imagery or accessibility/console findings. Existing CTA and navigation intact."
           }
-        }
+        },
+        "productionCommit": "1d02f44a815ca41d14eabb09479369e72a24f284",
+        "verifiedAt": "2026-11-30T17:59:22.084Z"
       }
     ],
     "updatedAt": "2026-11-30T17:58:09.462Z"
