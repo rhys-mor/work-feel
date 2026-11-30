@@ -3,6 +3,39 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "dallas-fed-texas-factory-orders-commercial-renewals",
+      "title": "Texas Factory Orders Flatten, Dallas Fed Survey Finds",
+      "url": "/news/dallas-fed-texas-factory-orders-commercial-renewals.html",
+      "publishedAt": "2026-11-30",
+      "publicationTimeBasis": "Original publication date at Eastern day precision; exact production verification is retained in canonical daily-cycle state.",
+      "section": "news",
+      "beat": "financial-reporting",
+      "functions": [
+        "lending-collections",
+        "risk-compliance"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union commercial lending, portfolio review and underwriting leaders",
+      "maturity": "practical-now",
+      "promotionPriority": "Standard",
+      "socialDecision": "website-only-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/kansas-city-fed-services-growth-expectations.html",
+        "/news/peak-credit-union-southwest-heritage-bank-acquisition.html"
+      ],
+      "sourceTier": 1,
+      "score": 66.5,
+      "eventKey": "dallas-fed-texas-manufacturing-outlook-november-2026-20261130",
+      "sourceUrl": "https://www.dallasfed.org/research/surveys/tmos/2026/2611",
+      "sourcePublishedAt": "2026-11-30",
+      "sourceLimit": "A voluntary regional manufacturer diffusion survey, not measured statewide output growth, delinquencies, or a loan-performance forecast. The earlier Dallas Fed banking survey used a different population and period."
+    },
+    {
       "id": "upgrade-onecard-corecard-revolving-credit",
       "title": "Upgrade Picks CoreCard to Process Its OneCard Credit Program",
       "url": "/news/upgrade-onecard-corecard-revolving-credit.html",
