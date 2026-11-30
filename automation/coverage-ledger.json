@@ -3,6 +3,40 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "upgrade-onecard-corecard-revolving-credit",
+      "title": "Upgrade Picks CoreCard to Process Its OneCard Credit Program",
+      "url": "/news/upgrade-onecard-corecard-revolving-credit.html",
+      "publishedAt": "2026-11-30",
+      "publicationTimeBasis": "Original publication date at Eastern day precision; exact production verification is retained in canonical daily-cycle state.",
+      "section": "news",
+      "beat": "payments-core-fintech",
+      "functions": [
+        "payments-deposits",
+        "lending-collections",
+        "vendor-management"
+      ],
+      "technologies": [
+        "core-api-cloud"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union card program, servicing and issuer-processor leaders",
+      "maturity": "practical-now",
+      "promotionPriority": "Standard",
+      "socialDecision": "website-only-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/american-heritage-debit-purchase-installments.html",
+        "/news/adobe-black-friday-online-spend-card-operations-2026.html"
+      ],
+      "sourceTier": 1,
+      "score": 70.8,
+      "eventKey": "euronet-upgrade-onecard-corecard-processing-selection-20261130",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2026/11/30/3411963/23467/en/euronet-and-upgrade-partner-to-launch-revolving-credit-programs.html",
+      "sourcePublishedAt": "2026-11-30T09:00:00-05:00",
+      "sourceLimit": "The providers announced the processing agreement; the release does not establish completion of a conversion, financial terms or an adoption or performance result."
+    },
+    {
       "id": "fdic-it-examination-rfi-credit-unions",
       "title": "FDIC Asks How IT Exams Should Change",
       "url": "/news/fdic-it-examination-rfi-credit-unions.html",

@@ -3,6 +3,24 @@
   "description": "Append one record for every production hero image. Keep at least the most recent 50 records.",
   "images": [
     {
+      "id": "upgrade-onecard-corecard-revolving-credit",
+      "medium": "vector-editorial",
+      "subject": "card repayment choices",
+      "composition": "single card with three branching paths",
+      "perspective": "flat-orthographic",
+      "palette": "midnight-indigo-sand-ochre",
+      "lighting": "graphic-flat-light",
+      "texture": "geometric-vector",
+      "scene": "Editorial illustration of one card beside three colored repayment paths, not a product interface or a card issued by Upgrade.",
+      "selectionReason": "An original visual distinguishes the operating measures without depicting actual financial data or an issuer interface.",
+      "articleUrl": "/news/upgrade-onecard-corecard-revolving-credit.html",
+      "imagePath": "/assets/upgrade-onecard-corecard-revolving-credit.svg",
+      "publishedAt": "2026-11-30",
+      "width": 1200,
+      "height": 630,
+      "rights": "Original CUAI vector; no third-party marks, actual institution interface or customer data."
+    },
+    {
       "id": "fdic-it-examination-rfi-credit-unions",
       "medium": "vector-editorial",
       "subject": "technology-examination-evidence",
