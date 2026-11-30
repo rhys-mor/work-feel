@@ -481,13 +481,13 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Peak Credit Union Agrees to Acquire Southwest Heritage Bank",
         "url": "https://creditunionainews.com/news/peak-credit-union-southwest-heritage-bank-acquisition.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T10:12:18.320Z",
-        "nextAction": "Create one atomic exact-head News PR leaving canonical state unchanged; require hosted rendered artifact and actual visual review.",
+        "nextReviewAt": "2026-11-30T10:35:00Z",
+        "nextAction": "Await exact hosted design-check completion, artifact identity and actual mobile/desktop visual review.",
         "evidence": {
           "articleSelection": {
             "candidateId": "peak-southwest-heritage-acquisition",
@@ -500,11 +500,20 @@
             "classification": "High",
             "primaryFunctionalAudience": "Credit-union strategy, finance, business banking and integration leaders",
             "sourceReview": "Peak Credit Union and Southwest Heritage Bank announced a board-approved, all-cash asset-and-liability acquisition subject to regulatory and shareholder approvals, expected in the second half of 2027. No immediate account, branch or service changes were announced."
+          },
+          "pending": {
+            "prNumber": 458,
+            "head": "bb8dcec5941e944597803481b11886e7cd88e259",
+            "run": 46398900238,
+            "job": 141779924880,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-30T10:35:00Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-30T10:12:18.320Z"
+    "updatedAt": "2026-11-30T10:20:12Z"
   },
   "history": [
     {
