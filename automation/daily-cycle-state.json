@@ -590,13 +590,13 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Central 1’s Profit Fell as Payments Revenue Grew",
         "url": "https://creditunionainews.com/news/central-1-q3-2026-payments-treasury.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T18:16:59.149Z",
-        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
+        "nextReviewAt": "2026-11-30T18:12:39.756Z",
+        "nextAction": "Recheck exact current main and merge only this accepted PR, then verify production and public routes.",
         "evidence": {
           "articleSelection": {
             "candidateId": "central1-q3-results",
@@ -618,11 +618,39 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-11-30T18:16:59.149Z"
+          },
+          "terminalValidation": {
+            "head": "b32998d68c532eee3539d392985eb9f54fcc85b3",
+            "run": 46479624660,
+            "job": 142063085454,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-11-30T18:12:37.552Z"
+          },
+          "terminalAcceptance": {
+            "prNumber": 461,
+            "head": "b32998d68c532eee3539d392985eb9f54fcc85b3",
+            "run": 46479624660,
+            "job": 142063085454,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-11-30T18:12:39.756Z",
+            "artifactId": 15409020118,
+            "artifactRevision": "b32998d68c532eee3539d392985eb9f54fcc85b3",
+            "artifactSha256": "14ffc96ab5ce48beda61906d655e5eb4dc87cdc760a1b2fa41684fdc6e31fa9e",
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "previewDeployment": "dpl_FTCAhyUm6uoDDb5PUYdAgNzSk3SX",
+            "observations": "Inspected complete Central 1 data brief on exact 390px and 1440px artifact plus homepage and News placements. The four-row CAD comparison table remains legible at phone width, with labels and columns intact and no overflow. Artwork, source links, publication date, related coverage and preserved Peak placement visually accepted; zero accessibility findings or browser errors."
           }
         }
       }
     ],
-    "updatedAt": "2026-11-30T18:00:59.149Z"
+    "updatedAt": "2026-11-30T18:12:39.756Z"
   },
   "history": [
     {
