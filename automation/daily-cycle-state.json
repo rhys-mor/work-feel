@@ -868,13 +868,13 @@
       },
       {
         "slot": 5,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Texas Factory Orders Flatten, Dallas Fed Survey Finds",
         "url": "https://creditunionainews.com/news/dallas-fed-texas-factory-orders-commercial-renewals.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T19:09:09.467Z",
-        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "nextReviewAt": "2026-11-30T19:04:59.286Z",
+        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dallas-fed-texas-factory-orders-november",
@@ -887,11 +887,20 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union commercial lending, portfolio review and underwriting leaders",
             "sourceReview": "Dallas Fed November 30 Texas Manufacturing Outlook Survey table and methodology matched: 70 responses, new orders −1.0 versus 9.3, production 4.4 versus 15.8. Earlier Banking Conditions Survey includes banks and credit unions and is context only. Both source dates verified."
+          },
+          "pending": {
+            "prNumber": 466,
+            "head": "bd14f91e4d01f42b79e68eee1afad5f812ca1712",
+            "run": 46490436574,
+            "job": 142101265459,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-30T19:04:59.286Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-30T18:59:09.467Z"
+    "updatedAt": "2026-11-30T19:00:25.103Z"
   },
   "history": [
     {
