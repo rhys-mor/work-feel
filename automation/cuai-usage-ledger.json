@@ -6709,6 +6709,36 @@
       "operationalLearning": "Track verified release evidence by exact head, run, job and attempt; retain earlier failures and use the same owner until public readback.",
       "summary": "Closed the same Nov. 29 edition at three live articles. Two recovered slots passed exact hosted regressions, rendered and visual checks, and matching READY production readbacks. Ten unique candidates were screened, three qualified and no vetted backups remained. All 96 histories and the frozen inventory were preserved. No Alert or LinkedIn action.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-publisher-2026-11-30-slot1-hosted-timeout",
+      "timestamp": "2026-11-30T10:52:54.487Z",
+      "actor": "daily-publisher",
+      "runType": "scheduled",
+      "trigger": "November 30 ordinary website edition.",
+      "status": "blocked",
+      "incidentKey": "cuai-publishing:daily-cycle:2026-11-30",
+      "workUnits": {
+        "candidateEvaluations": 24,
+        "editoriallyQualified": 5,
+        "vettedBackups": 0,
+        "articlePackagesPrepared": 1,
+        "articlePullRequestsOpened": 1,
+        "publishedArticles": 0,
+        "canonicalStateWrites": 3,
+        "deploymentsChecked": 1,
+        "socialSchedulingAttempts": 0,
+        "alertsPublished": 0,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "CUAI public production",
+        "public editorial sources"
+      ],
+      "operationalLearning": "The exact-head article run passed history validation, dependency installation and an actual Chromium launch, but the full source regression step exceeded the workflow's configured 30-minute job timeout. GitHub canceled the job before rendered checks, so no artifact or visual evidence could clear release.",
+      "summary": "Screened a complete 24-candidate pool across all five discovery directions and nine beats; five distinct candidates passed editorial review and no vetted backups remained. The first Peak Credit Union package is preserved on draft PR #458 at bb8dcec5941e944597803481b11886e7cd88e259. Run 46398900238 / job 141779924880 / attempt 1 was canceled at the 30-minute timeout during npm test; rendering was skipped and the 1,042-byte artifact 15369948203 is not acceptance evidence. Canonical main 76c3710bd95226ef244ce1bb5cad3281ec643014 records the matching technical failure with all 97 histories preserved. Natural operations run 46403967070 succeeded with zero actions, reconciliations, retries or errors. No article, Alert or LinkedIn action was released.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
