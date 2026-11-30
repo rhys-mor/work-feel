@@ -408,3 +408,22 @@ test('November 30 releases ready slot two while one waits and resumes one exactl
   f.repeat();
   assert.deepEqual(f.state.current.publications.map(item => item.url), [2,3,4,5,6,7,8,9,10,1].map(url));
 });
+
+test('November 30 preserves morning evidence while selecting a new afternoon development', t => {
+  const f = fixture(t, fresh('2026-11-30'));
+  fill(f, 1);
+  const proposal = prepared(f.state, 2);
+  const coverage = proposal.current.discoveryCoverage;
+  const row = {candidateId:'afternoon-source', eventKey:'independent-development',
+    sourceUrl:'https://example.invalid/fresh-release', sourcePublishedAt:'2026-11-30T18:00:00Z'};
+  coverage.candidateInventory.push(row);
+  coverage.candidateCount++;
+  proposal.current.regularPublicationSlots[1].evidence.articleSelection = row;
+  const rewrite = copy(proposal);
+  rewrite.current.discoveryCoverage.candidateInventory[0].sourceUrl = row.sourceUrl;
+  f.reject(rewrite, /candidate inventory/, 'cannot rewrite the original discovery');
+  const duplicate = copy(proposal);
+  duplicate.current.discoveryCoverage.candidateInventory.at(-1).eventKey = coverage.candidateInventory[0].eventKey;
+  f.reject(duplicate, /candidate inventory/, 'cannot reformat the same development');
+  f.accept(proposal, 'admit sourced afternoon article while preserving morning evidence');
+});

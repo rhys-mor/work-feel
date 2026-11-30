@@ -1,5 +1,8 @@
 # Publish CUAI Daily Article — Authoritative Cloud Task Policy
 
+For November 30, 2026 only, the Daily Publisher may append newly sourced developments to the current edition. Preserve every prior inventory row in its original order. Run the ordinary discovery and scorer on the combined inventory, preserve the morning receipt, and check the primary source and editorial ledger for each addition before selecting an article. Record the updated count and retain all per-story validation and public verification.
+
+
 ## Friday, November 27, 2026 website edition recovery
 
 Tom approved the checkout repair and immediate resumption of Friday’s existing edition. For this on-demand November 27 continuation, the existing daily publisher owns incident `cuai-publishing:daily-cycle:2026-11-27` ([morning receipt](https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7215647910)). Start by running the checkout startup below in this worker, reading current main and reconciling Friday’s state, open PRs and public articles. Reuse Friday’s source inventory from the morning publisher wherever available. Where evidence is missing, retrieve and requalify it at the actual observation time. The reported ten selections and four backups alone do not establish any story’s eligibility. Continue the website edition up to ten distinct verified Friday articles through the normal editorial, artwork, history, exact-head and public URL checks. Save recoverable work and record the observed outcome on the existing incident. This continuation is website-only: omit all article, catch-up, media and house social distribution steps, leave reservations and queues untouched, and issue no Alert. The ordinary schedule and subsequent editions retain their existing policy.
@@ -182,7 +185,7 @@ async function loadPublisherWritePlanner(tools, sourceCommit) {
   const repository = 'thomaschurchadams-eng/work-feel';
   if (!/^[a-f0-9]{40}$/.test(sourceCommit)) throw Error('exact-source-commit-required');
   const pins = {
-    'lib/daily-cycle-guards.cjs': '5f434f0ad0ed7ffbd5650905ec9f8752bd19410a',
+    'lib/daily-cycle-guards.cjs': '65d7a775f287b043e18c3d747e7e5a3067cbcc6d',
     'lib/publisher-write-plan.cjs': '0527302479006a765f0ca03a6b95cdef230fe71b'
   };
   const modules = {};
