@@ -3,6 +3,40 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "fdic-it-examination-rfi-credit-unions",
+      "title": "FDIC Asks How IT Exams Should Change",
+      "url": "/news/fdic-it-examination-rfi-credit-unions.html",
+      "publishedAt": "2026-11-30",
+      "publicationTimeBasis": "Original publication date at Eastern day precision; exact production verification is retained in canonical daily-cycle state.",
+      "section": "news",
+      "beat": "regulation-policy",
+      "functions": [
+        "it-data-cybersecurity",
+        "risk-compliance",
+        "vendor-management"
+      ],
+      "technologies": [
+        "privacy-security"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union CIOs, information security and examination readiness leaders",
+      "maturity": "practical-now",
+      "promotionPriority": "Standard",
+      "socialDecision": "website-only-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/fdic-bank-credit-union-merger-rule.html",
+        "/insight-credit-union-essential-payments-shared-outage.html"
+      ],
+      "sourceTier": 1,
+      "score": 65.1,
+      "eventKey": "fdic-it-examination-rfi-20261127",
+      "sourceUrl": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345180",
+      "sourcePublishedAt": "2026-11-27T12:00:00-05:00",
+      "sourceLimit": "FDIC request for information for supervised financial institutions; not a final program change or a new NCUA requirement."
+    },
+    {
       "id": "central-1-q3-2026-payments-treasury",
       "title": "Central 1’s Profit Fell as Payments Revenue Grew",
       "url": "/news/central-1-q3-2026-payments-treasury.html",
