@@ -5,7 +5,7 @@
     "date": "2026-11-30",
     "status": "in-progress",
     "outcomeSlot": 7,
-    "fullArticleCount": 5,
+    "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
       {
@@ -27,6 +27,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/dallas-fed-texas-factory-orders-commercial-renewals.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/georgias-own-goodbuy-merchant-enrollment.html"
       }
     ],
     "evaluatedCandidateCount": 30,
@@ -1041,7 +1045,7 @@
       },
       {
         "slot": 6,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Georgia’s Own Reports 81 Merchant Signups for Its Goodbuy Marketplace",
         "url": "https://creditunionainews.com/news/georgias-own-goodbuy-merchant-enrollment.html",
@@ -1126,7 +1130,9 @@
             "previewDeployment": "dpl_FcvMannyyStjdVrMx2LpQfGnYWQU",
             "observations": "Inspected all exact hosted article sections at 390 and 1440 pixels plus the matching homepage and News lead cards at both widths. The generated shopping bag remains a clear focal point and the crop preserves it. Text, dates, attribution, related links and navigation are readable without overlap. Copy distinguishes reported merchant signups from marketplace launch, spending or account growth."
           }
-        }
+        },
+        "productionCommit": "c0dd9310d999bd16d4f5edbd8ffe22fb148f3de0",
+        "verifiedAt": "2026-11-30T20:00:07.311Z"
       },
       {
         "slot": 7,
