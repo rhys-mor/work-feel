@@ -657,13 +657,13 @@
       },
       {
         "slot": 3,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FDIC Asks How IT Exams Should Change",
         "url": "https://creditunionainews.com/news/fdic-it-examination-rfi-credit-unions.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T18:32:46.563Z",
-        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "nextReviewAt": "2026-11-30T18:31:40.548Z",
+        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fdic-it-exam-rfi",
@@ -676,11 +676,20 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union CIOs, information security and examination readiness leaders",
             "sourceReview": "The FDIC’s Nov. 27 financial institution letter was sent 3:10 p.m. Eastern and identifies an RFI for FDIC-supervised institutions; its separate 3:08 p.m. release lists risk focus, emerging technology risk management and experimentation and a 45-day window after Federal Register publication. The article makes no assertion about a particular U.S. credit union requirement."
+          },
+          "pending": {
+            "prNumber": 462,
+            "head": "d2f218744ff0ed2243745cf1755300869e51462b",
+            "run": 46482303158,
+            "job": 142072583618,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-30T18:31:40.548Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-30T18:14:41.957Z"
+    "updatedAt": "2026-11-30T18:15:40.548Z"
   },
   "history": [
     {
