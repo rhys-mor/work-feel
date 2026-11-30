@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-30",
     "status": "in-progress",
-    "outcomeSlot": 1,
+    "outcomeSlot": 2,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -587,9 +587,33 @@
         },
         "productionCommit": "1d02f44a815ca41d14eabb09479369e72a24f284",
         "verifiedAt": "2026-11-30T17:59:22.084Z"
+      },
+      {
+        "slot": 2,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Central 1’s Profit Fell as Payments Revenue Grew",
+        "url": "https://creditunionainews.com/news/central-1-q3-2026-payments-treasury.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-11-30T18:18:10.784Z",
+        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "central1-q3-results",
+            "eventKey": "central1-q3-2026-results-20261127",
+            "sourceUrl": "https://www.central1.com/in_the_news/central-1-reports-third-quarter-2026-financial-results/",
+            "sourcePublishedAt": "2026-11-27T12:00:00-05:00"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-30T18:00:05.807Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union finance, treasury and payments leaders",
+            "sourceReview": "Central 1’s original Nov. 27 Canadian results and same-issuer 3:06 p.m. ET release report C$11m quarterly net income, 8.3% payments non-interest income growth, and a C$1m segment loss. Do not equate revenue growth with profit or imply U.S. CU applicability as regulation."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-11-30T17:58:09.462Z"
+    "updatedAt": "2026-11-30T18:00:05.807Z"
   },
   "history": [
     {
