@@ -986,13 +986,13 @@
       },
       {
         "slot": 6,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Georgia’s Own Reports 81 Merchant Signups for Its Goodbuy Marketplace",
         "url": "https://creditunionainews.com/news/georgias-own-goodbuy-merchant-enrollment.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T19:33:28.892Z",
-        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "nextReviewAt": "2026-11-30T19:24:02.379Z",
+        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
         "evidence": {
           "articleSelection": {
             "candidateId": "georgias-own-goodbuy-november-merchant-count",
@@ -1005,11 +1005,20 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union small-business services, partnerships and growth leaders",
             "sourceReview": "Read the indexed issuer-distributed Nov. 30 release and independently checked the product’s merchant redemption instructions and earlier coverage. Earlier partnership or service availability is not today’s event; the distinct newly reported evidence is the 81 signups over 10 weeks, 50 in the first month and five that did not already bank there. Preserve attribution and no causal conversion claim."
+          },
+          "pending": {
+            "prNumber": 469,
+            "head": "232392337529359da895ecd3331228d6c38ac0ee",
+            "run": 46493925475,
+            "job": 142113580980,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-30T19:24:02.379Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-30T19:18:28.892Z"
+    "updatedAt": "2026-11-30T19:19:28.242Z"
   },
   "history": [
     {

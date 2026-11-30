@@ -4,21 +4,33 @@
   "images": [
     {
       "id": "georgias-own-goodbuy-merchant-enrollment",
-      "medium": "vector-editorial",
-      "subject": "neighborhood merchant participation",
-      "composition": "streetfront row and checklist",
-      "perspective": "flat-orthographic",
-      "palette": "deep teal-sand-slate-rust",
-      "lighting": "graphic-flat-light",
-      "texture": "geometric-vector",
-      "scene": "Original illustration of three neighborhood storefronts next to a sign-up tally; it does not show the real merchants or a measured conversion rate.",
-      "selectionReason": "An original visual distinguishes the operating measures without depicting actual financial data or an issuer interface.",
+      "medium": "cinematic-conceptual",
+      "subject": "physical-metaphor",
+      "composition": "foreground-background-tension",
+      "perspective": "eye-level",
+      "palette": "amber-charcoal",
+      "lighting": "cinematic-side-light",
+      "texture": "clean-photographic",
+      "scene": "An orange shopping bag frames an illustrated Georgia main street against a teal shop counter.",
+      "selectionReason": "The single orange bag is clearly recognizable even in a small crop, and the imagined shops fit the merchant-signup story without depicting real businesses.",
       "articleUrl": "/news/georgias-own-goodbuy-merchant-enrollment.html",
-      "imagePath": "/assets/georgias-own-goodbuy-merchant-enrollment.svg",
+      "imagePath": "/assets/georgias-own-local-merchant-marketplace.jpg",
       "publishedAt": "2026-11-30",
       "width": 1200,
       "height": 630,
-      "rights": "Original CUAI vector; no third-party marks, actual institution interface or customer data."
+      "rights": "Original generated editorial artwork supplied by the existing CUAI recovery, no source logo, account holder or actual business pictured.",
+      "generationEvidence": {
+        "kind": "supplied-generated-article-art",
+        "sourceCommit": "421eb71c75dc36a3b27c8955a978cd928a5e5c39",
+        "blob": "bb9e033cb12df24c8ad0db89219ba8ca2ec28ae0",
+        "sourceSha256": "66fa90dcf3a868a590a79a52ed7db69eb4c8b22a1348734d871be6edcaaa4435",
+        "dimensions": [
+          1200,
+          630
+        ],
+        "conceptScore": 97.3,
+        "conceptReviewCommit": "949918636b1e4b5b7a7b164746bec1e42b208e68"
+      }
     },
     {
       "id": "dallas-fed-texas-factory-orders-commercial-renewals",
