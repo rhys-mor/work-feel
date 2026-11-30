@@ -3,6 +3,40 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "georgias-own-goodbuy-merchant-enrollment",
+      "title": "Georgia’s Own Reports 81 Merchant Signups for Its Goodbuy Marketplace",
+      "url": "/news/georgias-own-goodbuy-merchant-enrollment.html",
+      "publishedAt": "2026-11-30",
+      "publicationTimeBasis": "Original publication date at Eastern day precision; exact production verification is retained in canonical daily-cycle state.",
+      "section": "news",
+      "beat": "credit-union-industry",
+      "functions": [
+        "marketing-growth",
+        "member-service",
+        "vendor-management"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union small-business services, partnerships and growth leaders",
+      "maturity": "practical-now",
+      "promotionPriority": "Standard",
+      "socialDecision": "website-only-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/cornerstone-small-business-workflow-primary-account.html",
+        "/news/dallas-fed-texas-factory-orders-commercial-renewals.html"
+      ],
+      "sourceTier": 1,
+      "score": 74.5,
+      "eventKey": "georgias-own-goodbuy-first-disclosed-merchant-intake-count-20261130",
+      "sourceUrl": "https://www.einpresswire.com/article/959849005/georgia-s-own-credit-union-launches-goodbuy-marketplace-to-grow-small-business-relationships",
+      "sourcePublishedAt": "2026-11-30",
+      "sourceLimit": "Announcement-reported signup counts only, not an independently audited conversion rate, deposit gain or new lending result."
+    },
+    {
       "id": "dallas-fed-texas-factory-orders-commercial-renewals",
       "title": "Texas Factory Orders Flatten, Dallas Fed Survey Finds",
       "url": "/news/dallas-fed-texas-factory-orders-commercial-renewals.html",

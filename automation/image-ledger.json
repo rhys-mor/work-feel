@@ -3,6 +3,24 @@
   "description": "Append one record for every production hero image. Keep at least the most recent 50 records.",
   "images": [
     {
+      "id": "georgias-own-goodbuy-merchant-enrollment",
+      "medium": "vector-editorial",
+      "subject": "neighborhood merchant participation",
+      "composition": "streetfront row and checklist",
+      "perspective": "flat-orthographic",
+      "palette": "deep teal-sand-slate-rust",
+      "lighting": "graphic-flat-light",
+      "texture": "geometric-vector",
+      "scene": "Original illustration of three neighborhood storefronts next to a sign-up tally; it does not show the real merchants or a measured conversion rate.",
+      "selectionReason": "An original visual distinguishes the operating measures without depicting actual financial data or an issuer interface.",
+      "articleUrl": "/news/georgias-own-goodbuy-merchant-enrollment.html",
+      "imagePath": "/assets/georgias-own-goodbuy-merchant-enrollment.svg",
+      "publishedAt": "2026-11-30",
+      "width": 1200,
+      "height": 630,
+      "rights": "Original CUAI vector; no third-party marks, actual institution interface or customer data."
+    },
+    {
       "id": "dallas-fed-texas-factory-orders-commercial-renewals",
       "medium": "vector-editorial",
       "subject": "commercial order book",
