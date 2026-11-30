@@ -1136,13 +1136,13 @@
       },
       {
         "slot": 7,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Michigan Credit Union League Announces Leadership Partnership With Zealyst",
         "url": "https://creditunionainews.com/news/michigan-credit-union-league-zealyst-leadership-program.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T20:10:07.395Z",
-        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "nextReviewAt": "2026-11-30T20:15:38.877Z",
+        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
         "evidence": {
           "articleSelection": {
             "candidateId": "mcul-navari-zealyst-leadership-partnership",
@@ -1155,11 +1155,20 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union HR, board and succession-planning leaders",
             "sourceReview": "Michigan Credit Union League and Navari published Zealyst’s Nov. 30 announcement with October start, end through 2027, coaching and succession planning, executive search, leadership training and culture-development work. Schedules and participation terms were not detailed. No overlapping current CUAI coverage of this partnership."
+          },
+          "pending": {
+            "prNumber": 471,
+            "head": "5295fa0840d110bc993b2d79af6ce761497f7d36",
+            "run": 46501550972,
+            "job": 142140594396,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-30T20:15:38.877Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-30T19:58:45.344Z"
+    "updatedAt": "2026-11-30T20:01:28.877Z"
   },
   "history": [
     {
