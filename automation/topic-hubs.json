@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-02T07:45:00-05:00",
+  "updatedAt": "2026-11-30T19:20:27Z",
   "baseUrl": "https://creditunionainews.com",
   "minimumArticles": 4,
   "hubs": [
@@ -12,6 +12,11 @@
       "function": "lending-collections",
       "technology": "decisioning-underwriting",
       "articles": [
+        {
+          "path": "news/textract-insights-page-grounded-document-fields.html",
+          "title": "Textract Adds Page Evidence to AI Document Fields",
+          "summary": "AWS adds explicit and inferred document fields with source-page grounding. Credit unions still need to test exceptions before using loan-file output."
+        },
         {
           "path": "news/credit-union-colorado-ai-auto-loan-pricing.html",
           "title": "Credit Union of Colorado Moves Auto Pricing Beyond Rate Tiers",
@@ -73,6 +78,11 @@
       "technology": "fraud-identity",
       "articles": [
         {
+          "path": "news/microsoft-security-agent-availability-controls.html",
+          "title": "Microsoft Separates Available Security Agents From Preview Controls",
+          "summary": "Microsoft mixes available security features, previews and January plans. Credit-union teams need feature-level scope, not one launch label."
+        },
+        {
           "path": "insight-credit-union-ai-card-dispute-evidence-clock.html",
           "title": "A Provisional-Credit Clock for AI-Assisted Card Disputes",
           "summary": "Keep notice receipt, investigation evidence, provisional credit, member notices and human review on one Regulation E clock."
@@ -133,6 +143,11 @@
       "technology": "agents-automation",
       "articles": [
         {
+          "path": "news/vantage-west-ai-navigator-business-member-research.html",
+          "title": "Vantage West Uses AI Navigator to Prepare for Business Member Conversations",
+          "summary": "The Arizona credit union says it deployed AI Navigator for business research and call preparation. The announcement supplies no measured lending results."
+        },
+        {
           "path": "insight-credit-union-ai-card-dispute-evidence-clock.html",
           "title": "A Provisional-Credit Clock for AI-Assisted Card Disputes",
           "summary": "Keep notice receipt, investigation evidence, provisional credit, member notices and human review on one Regulation E clock."
@@ -187,6 +202,11 @@
       "function": "risk-compliance",
       "technology": "governance-risk",
       "articles": [
+        {
+          "path": "news/fdic-it-examination-rfi-credit-unions.html",
+          "title": "FDIC Asks How IT Exams Should Change",
+          "summary": "The FDIC seeks input on technology exams for the banks it supervises. Credit unions can compare the questions with their own technology risk evidence."
+        },
         {
           "path": "insight-credit-union-ai-card-dispute-evidence-clock.html",
           "title": "A Provisional-Credit Clock for AI-Assisted Card Disputes",
@@ -253,6 +273,11 @@
       "technology": "personalization-service",
       "articles": [
         {
+          "path": "news/vantage-west-ai-navigator-business-member-research.html",
+          "title": "Vantage West Uses AI Navigator to Prepare for Business Member Conversations",
+          "summary": "The Arizona credit union says it deployed AI Navigator for business research and call preparation. The announcement supplies no measured lending results."
+        },
+        {
           "path": "insight-credit-union-ai-card-dispute-evidence-clock.html",
           "title": "A Provisional-Credit Clock for AI-Assisted Card Disputes",
           "summary": "Keep notice receipt, investigation evidence, provisional credit, member notices and human review on one Regulation E clock."
@@ -303,6 +328,11 @@
       "technology": "agents-automation",
       "articles": [
         {
+          "path": "news/fed-barr-ai-agent-deposit-outflow-risk.html",
+          "title": "Fed’s Barr Warns AI Agents Could Speed Deposit Outflows",
+          "summary": "Federal Reserve Governor Michael Barr raised the possibility of faster deposit outflows as agents move money. Credit unions can test their response time."
+        },
+        {
           "path": "news/dark-matter-agentic-ai-mortgage-platform.html",
           "title": "Dark Matter Buys Agentic AI Platform for Mortgage Workflows",
           "summary": "Dark Matter is adding production mortgage AI agents with lender-set authority, human oversight and audit trails."
@@ -343,6 +373,11 @@
       "technology": "fraud-identity",
       "articles": [
         {
+          "path": "news/microsoft-security-agent-availability-controls.html",
+          "title": "Microsoft Separates Available Security Agents From Preview Controls",
+          "summary": "Microsoft mixes available security features, previews and January plans. Credit-union teams need feature-level scope, not one launch label."
+        },
+        {
           "path": "news/fincen-ncua-digital-credentials-credit-union-cip.html",
           "title": "FinCEN and NCUA Clarify Digital ID Use for Credit-Union CIP",
           "summary": "What government-issued digital credentials require in credit-union onboarding."
@@ -377,6 +412,11 @@
       "function": "board-strategy",
       "technology": "generative-ai",
       "articles": [
+        {
+          "path": "news/openai-astra-sol-token-price-review-cost.html",
+          "title": "OpenAI Cuts Astra Token Prices; Credit Unions Still Need to Price Review Time",
+          "summary": "GPT-6.2 Astra has lower standard API rates. A cheaper token is only part of the cost of producing a financial document someone can accept."
+        },
         {
           "path": "news/chatgpt-5-2-credit-union-uses.html",
           "title": "ChatGPT 5.2: Credit-Union Uses",
@@ -413,6 +453,11 @@
       "technology": "governance-risk",
       "articles": [
         {
+          "path": "news/ecb-ai-shared-supplier-concentration.html",
+          "title": "ECB Maps AI Supplier Concentration Beyond the Model Contract",
+          "summary": "The November ECB review examines shared AI infrastructure. Different vendor names do not necessarily mean independent failure paths."
+        },
+        {
           "path": "news/microsoft-optimind-ai-governance-credit-unions.html",
           "title": "Microsoft Optimind and AI Governance",
           "summary": "What new governance tooling may mean for institutions."
@@ -448,6 +493,11 @@
       "technology": "personalization-service",
       "articles": [
         {
+          "path": "news/vantage-west-ai-navigator-business-member-research.html",
+          "title": "Vantage West Uses AI Navigator to Prepare for Business Member Conversations",
+          "summary": "The Arizona credit union says it deployed AI Navigator for business research and call preparation. The announcement supplies no measured lending results."
+        },
+        {
           "path": "news/ai-personalization-digital-banking.html",
           "title": "AI Personalization in Digital Banking",
           "summary": "Technology choices and member-trust considerations."
@@ -477,6 +527,11 @@
       "function": "cross-functional",
       "technology": "cross-technology",
       "articles": [
+        {
+          "path": "news/upgrade-onecard-corecard-revolving-credit.html",
+          "title": "Upgrade Picks CoreCard to Process Its OneCard Credit Program",
+          "summary": "Euronet’s CoreCard will process Upgrade’s OneCard program. Card issuers evaluating similar products need to test how each payment choice affects the account."
+        },
         {
           "path": "insight-credit-union-ai-card-dispute-evidence-clock.html",
           "title": "A Provisional-Credit Clock for AI-Assisted Card Disputes",
@@ -523,6 +578,11 @@
       "technology": "cross-technology",
       "articles": [
         {
+          "path": "news/5point-mahalo-digital-self-service-selection.html",
+          "title": "5Point Selects Digital Self-Service; Launch and Service Results Remain Unreported",
+          "summary": "Mahalo says 5Point chose its digital banking platform. Planned member controls are specific; a live rollout and measured service gains are not established."
+        },
+        {
           "path": "news/commonwealth-personalized-offers-business-deposits.html",
           "title": "Commonwealth Extends Personalized Offers Into Business Deposits",
           "summary": "A cross-channel personalized-offer program connects cumulative loan results to a new business-deposit rollout."
@@ -557,6 +617,11 @@
       "function": "cross-functional",
       "technology": "cross-technology",
       "articles": [
+        {
+          "path": "news/upgrade-onecard-corecard-revolving-credit.html",
+          "title": "Upgrade Picks CoreCard to Process Its OneCard Credit Program",
+          "summary": "Euronet’s CoreCard will process Upgrade’s OneCard program. Card issuers evaluating similar products need to test how each payment choice affects the account."
+        },
         {
           "path": "news/dark-matter-agentic-ai-mortgage-platform.html",
           "title": "Dark Matter Buys Agentic AI Platform for Mortgage Workflows",
