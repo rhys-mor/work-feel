@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-30",
     "status": "in-progress",
-    "outcomeSlot": 3,
+    "outcomeSlot": 4,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -21,7 +21,7 @@
         "url": "https://creditunionainews.com/news/fdic-it-examination-rfi-credit-unions.html"
       }
     ],
-    "evaluatedCandidateCount": 24,
+    "evaluatedCandidateCount": 26,
     "beatsSearched": [
       "regulation-policy",
       "security-fraud",
@@ -35,7 +35,7 @@
     ],
     "discoveryCoverage": {
       "date": "2026-11-30",
-      "candidateCount": 24,
+      "candidateCount": 26,
       "beatsSearched": [
         "regulation-policy",
         "security-fraud",
@@ -256,11 +256,45 @@
           "eventKey": "agentic-payment-mandate-controls-synthesis-20261130",
           "sourceUrl": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
           "sourcePublishedAt": "2026-11-27T12:00:00Z"
+        },
+        {
+          "candidateId": "euronet-upgrade-onecard-corecard",
+          "eventKey": "euronet-upgrade-onecard-corecard-processing-selection-20261130",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/11/30/3411963/23467/en/euronet-and-upgrade-partner-to-launch-revolving-credit-programs.html",
+          "sourcePublishedAt": "2026-11-30T09:00:00-05:00"
+        },
+        {
+          "candidateId": "dallas-fed-texas-factory-orders-november",
+          "eventKey": "dallas-fed-texas-manufacturing-outlook-november-2026-20261130",
+          "sourceUrl": "https://www.dallasfed.org/research/surveys/tmos/2026/2611",
+          "sourcePublishedAt": "2026-11-30"
         }
       ],
       "candidateTarget": 24,
       "candidateShortfallReason": null,
-      "releaseReady": false
+      "releaseReady": false,
+      "sameEditionAdditions": {
+        "policyCommit": "193bd6074d6a2d96815cc03c48c0731bc332d610",
+        "scoredAt": "2026-11-30T18:36:55.182Z",
+        "retainedMorningCount": 24,
+        "addedCount": 2,
+        "newCandidateIds": [
+          "euronet-upgrade-onecard-corecard",
+          "dallas-fed-texas-factory-orders-november"
+        ],
+        "observedSources": [
+          [
+            "https://www.globenewswire.com/news-release/2026/11/30/3411963/23467/en/euronet-and-upgrade-partner-to-launch-revolving-credit-programs.html",
+            "https://www.upgrade.com/help/credit-cards/onecard/"
+          ],
+          [
+            "https://www.dallasfed.org/research/surveys/tmos/2026/2611",
+            "https://www.dallasfed.org/research/surveys/bcs/2026/bcs2607"
+          ]
+        ],
+        "sourceTimeNote": "The Dallas Fed’s own report gives the November 30 date; release calendar times describe a distribution window, not a measured publication instant.",
+        "recordedMorningEvaluationsUnchanged": true
+      }
     },
     "candidateEvaluations": [
       {
@@ -475,6 +509,20 @@
         "reasons": [
           "score-below-minimum"
         ]
+      },
+      {
+        "candidateId": "euronet-upgrade-onecard-corecard",
+        "title": "Upgrade Picks CoreCard to Process Its OneCard Credit Program",
+        "score": 70.8,
+        "disposition": "qualified",
+        "reasons": []
+      },
+      {
+        "candidateId": "dallas-fed-texas-factory-orders-november",
+        "title": "Texas Factory Orders Flatten, Dallas Fed Survey Finds",
+        "score": 66.5,
+        "disposition": "qualified",
+        "reasons": []
       }
     ],
     "browserReadiness": {
@@ -721,9 +769,33 @@
         },
         "productionCommit": "15d26f96717e2b712db8a2367986d844fef50376",
         "verifiedAt": "2026-11-30T18:30:22.736Z"
+      },
+      {
+        "slot": 4,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Upgrade Picks CoreCard to Process Its OneCard Credit Program",
+        "url": "https://creditunionainews.com/news/upgrade-onecard-corecard-revolving-credit.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-11-30T18:41:30.606Z",
+        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "euronet-upgrade-onecard-corecard",
+            "eventKey": "euronet-upgrade-onecard-corecard-processing-selection-20261130",
+            "sourceUrl": "https://www.globenewswire.com/news-release/2026/11/30/3411963/23467/en/euronet-and-upgrade-partner-to-launch-revolving-credit-programs.html",
+            "sourcePublishedAt": "2026-11-30T09:00:00-05:00"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-30T18:37:30.606Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union card program, servicing and issuer-processor leaders",
+            "sourceReview": "Read Euronet’s original 9 a.m. Eastern Nov. 30 announcement and Upgrade’s official OneCard help pages. Distinguishes CoreCard selection from the Q3 program rollout and this revolving-credit processing choice from CUAI’s earlier debit-to-installment coverage."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-11-30T18:29:17.060Z"
+    "updatedAt": "2026-11-30T18:37:30.606Z"
   },
   "history": [
     {
