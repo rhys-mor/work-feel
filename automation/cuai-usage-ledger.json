@@ -6739,6 +6739,56 @@
       "operationalLearning": "The exact-head article run passed history validation, dependency installation and an actual Chromium launch, but the full source regression step exceeded the workflow's configured 30-minute job timeout. GitHub canceled the job before rendered checks, so no artifact or visual evidence could clear release.",
       "summary": "Screened a complete 24-candidate pool across all five discovery directions and nine beats; five distinct candidates passed editorial review and no vetted backups remained. The first Peak Credit Union package is preserved on draft PR #458 at bb8dcec5941e944597803481b11886e7cd88e259. Run 46398900238 / job 141779924880 / attempt 1 was canceled at the 30-minute timeout during npm test; rendering was skipped and the 1,042-byte artifact 15369948203 is not acceptance evidence. Canonical main 76c3710bd95226ef244ce1bb5cad3281ec643014 records the matching technical failure with all 97 histories preserved. Natural operations run 46403967070 succeeded with zero actions, reconciliations, retries or errors. No article, Alert or LinkedIn action was released.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261130-history-validator-timeout-recovered",
+      "timestamp": "2026-11-30T13:49:40.516Z",
+      "actor": "reliability-watch",
+      "runType": "recovery",
+      "trigger": "Reliability Watch reconciled the November 30 slot-one exact-head timeout and the recurring full-history validation bottleneck that prevented rendered acceptance.",
+      "status": "degraded",
+      "incidentKey": "cuai-publishing:daily-cycle:2026-11-30",
+      "workUnits": {
+        "publisherTaskOutcomesReconciled": 1,
+        "failedExactHeadRunsReviewed": 1,
+        "failedArtifactsReviewed": 1,
+        "recoveryPullRequestsOpened": 1,
+        "recoveryPullRequestsMerged": 1,
+        "exactHostedRecoveryRunsObserved": 1,
+        "exactHostedRenderedChecksObserved": 50,
+        "recoveryArtifactsVerified": 1,
+        "productionDeploymentsVerified": 1,
+        "publicRoutesVerified": 2,
+        "runtimeErrorWindowsChecked": 1,
+        "verifiedOperationsRunsObserved": 1,
+        "verifiedOperationsActionsObserved": 0,
+        "publicationHistoryEntriesPreserved": 97,
+        "socialQueueItemsReviewed": 58,
+        "queuedSocialItemsObserved": 0,
+        "duplicateSocialReservationsObserved": 0,
+        "articleCyclesStarted": 0,
+        "publisherRetriesAttempted": 0,
+        "providerWrites": 0,
+        "socialQueueWrites": 0,
+        "ledgerEntriesAppended": 1,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News production",
+        "ChatGPT task outcome"
+      ],
+      "operationalLearning": {
+        "issue": "The November 30 publisher preserved the qualified Peak Credit Union package on draft PR #458, but its exact-head job was canceled at the 30-minute limit during the full source regression step. Rendered checks never started, so the article could not be released and later slots could not overtake it.",
+        "rootCause": "This was a code-path capacity failure, not a transient provider or connector outage. The full-history chain validator launched a new Node process for every edge and repeatedly reread adjacent immutable state blobs; the 97-entry history graph exhausted the hosted job budget.",
+        "correction": "PR #459 now runs the unchanged preservation validator in-process and caches only the three most recent immutable exact-revision state reads. It retains the accepted baseline, every edge, push boundary, legacy exception, state guard and size-aware Git blob reader. Reliability Watch did not rerun the article cycle, change PR #458, reserve or send social content, publish an Alert, retry a provider or alter a schedule, model, credential or permission.",
+        "test": "PR #459 head 59a96216c1cedf59f3a50d25ba97d1ca0048c2bf passed exact hosted run 46429092365 / design job 141883720621, including the formerly timed-out regression stage and 50 rendered checks with zero failures. Artifact 15384103499 is bound to that head and its downloaded SHA-256 matches 0b86f73e68b4873d051b9229b1479ac9e0aa94e6c140e56824c47c24a1449d82. Merge 711189f9bccbb200cda1a2912b2638714a2219ed is current main; Production dpl_Dd4NBwWGLp6U8k5Bhf7Httz4LqBM is READY on the same commit; the homepage and News index return HTTP 200; and the inspected 30-minute production window has no warning, error or fatal logs. Natural verified-operations run 46431690806 succeeded; artifact 15385193156 has SHA-256 a39b8d94b56530d640954605f5fc4c285bede177dfb8568f2f096076acbbc5af, and run.json records verified authentication, exact production identity, zero actions, reconciliations, source retries, errors or drift.",
+        "actualResult": "The recurring validator timeout is recovered and released, with production and post-merge operations healthy. The November 30 article remains correctly blocked before publication because its canceled exact-head evidence cannot be reused; PR #458 is still draft and unmerged, and no article, Alert or LinkedIn action was taken.",
+        "nextTrigger": "The existing daily publisher may resume only after rereading current main and policy, reconciling PR #458 against the released validator, and running a fresh exact-head article validation under the original incident key. Do not reuse the canceled run, bypass gates, start a duplicate cycle, activate PR #260 or let Reliability Watch release the article."
+      },
+      "summary": "Recovered the recurring full-history validation timeout with a narrowly scoped, exact-head-tested validator optimization and verified the release end to end. The infrastructure blocker is closed, but the November 30 Peak article remains publisher-owned and blocked pending fresh exact-head acceptance; no publication, social, Alert or provider action occurred.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
