@@ -772,13 +772,13 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Upgrade Picks CoreCard to Process Its OneCard Credit Program",
         "url": "https://creditunionainews.com/news/upgrade-onecard-corecard-revolving-credit.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T18:44:14.913Z",
-        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
+        "nextReviewAt": "2026-11-30T18:41:38.387Z",
+        "nextAction": "Use the already verified two-heading normalization on the same PR; preserve the failed exact receipt and wait for fresh same-article CI and visual review.",
         "evidence": {
           "articleSelection": {
             "candidateId": "euronet-upgrade-onecard-corecard",
@@ -800,11 +800,26 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-11-30T18:44:14.913Z"
+          },
+          "terminalValidation": {
+            "head": "f2e5e1bc575ded4c7bff2613788d58df08a9a9fd",
+            "run": 46486704775,
+            "job": 142088092255,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-11-30T18:41:14.007Z"
           }
+        },
+        "blocker": {
+          "reason": "The exact hosted shell check found two article-level section headings missing the canonical class. Rendering was skipped; the failed artifact is not release evidence.",
+          "operation": "npm run check:design (sync-site-design.mjs --check)",
+          "nextAction": "Use the already verified two-heading normalization on the same PR; preserve the failed exact receipt and wait for fresh same-article CI and visual review."
         }
       }
     ],
-    "updatedAt": "2026-11-30T18:39:40.946Z"
+    "updatedAt": "2026-11-30T18:41:38.387Z"
   },
   "history": [
     {
