@@ -657,13 +657,13 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FDIC Asks How IT Exams Should Change",
         "url": "https://creditunionainews.com/news/fdic-it-examination-rfi-credit-unions.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T18:31:40.548Z",
-        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
+        "nextReviewAt": "2026-11-30T18:29:17.060Z",
+        "nextAction": "Recheck exact current main and merge only this accepted PR, then verify production and public routes.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fdic-it-exam-rfi",
@@ -685,11 +685,39 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-11-30T18:31:40.548Z"
+          },
+          "terminalValidation": {
+            "head": "d2f218744ff0ed2243745cf1755300869e51462b",
+            "run": 46482303158,
+            "job": 142072583618,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-11-30T18:29:16.128Z"
+          },
+          "terminalAcceptance": {
+            "prNumber": 462,
+            "head": "d2f218744ff0ed2243745cf1755300869e51462b",
+            "run": 46482303158,
+            "job": 142072583618,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-11-30T18:29:17.060Z",
+            "artifactId": 15407987676,
+            "artifactRevision": "d2f218744ff0ed2243745cf1755300869e51462b",
+            "artifactSha256": "a88b03ae1dc72ebec09bfe255d7dc42130dcd873a3e82989de546cc2ec696776",
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "previewDeployment": "dpl_BxKnmxMq91jFqhj7w3pchmj8EwT8",
+            "observations": "Independently inspected exact hosted article screenshots at 390 and 1440 px through the full article and footer, plus homepage and News lead cards at both widths. Headline, dateline, explanatory scope, body links, related coverage and navigation are legible with intended responsive wrapping; artwork is cleanly framed and matches the lead cards; no overlap or visible layout defect. The copy and cards distinguish FDIC consultation from a new credit-union requirement."
           }
         }
       }
     ],
-    "updatedAt": "2026-11-30T18:15:40.548Z"
+    "updatedAt": "2026-11-30T18:29:17.060Z"
   },
   "history": [
     {
