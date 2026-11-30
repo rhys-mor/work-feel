@@ -5,7 +5,7 @@
     "date": "2026-11-30",
     "status": "in-progress",
     "outcomeSlot": 3,
-    "fullArticleCount": 2,
+    "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
       {
@@ -15,6 +15,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/central-1-q3-2026-payments-treasury.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/fdic-it-examination-rfi-credit-unions.html"
       }
     ],
     "evaluatedCandidateCount": 24,
@@ -657,7 +661,7 @@
       },
       {
         "slot": 3,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FDIC Asks How IT Exams Should Change",
         "url": "https://creditunionainews.com/news/fdic-it-examination-rfi-credit-unions.html",
@@ -714,7 +718,9 @@
             "previewDeployment": "dpl_BxKnmxMq91jFqhj7w3pchmj8EwT8",
             "observations": "Independently inspected exact hosted article screenshots at 390 and 1440 px through the full article and footer, plus homepage and News lead cards at both widths. Headline, dateline, explanatory scope, body links, related coverage and navigation are legible with intended responsive wrapping; artwork is cleanly framed and matches the lead cards; no overlap or visible layout defect. The copy and cards distinguish FDIC consultation from a new credit-union requirement."
           }
-        }
+        },
+        "productionCommit": "15d26f96717e2b712db8a2367986d844fef50376",
+        "verifiedAt": "2026-11-30T18:30:22.736Z"
       }
     ],
     "updatedAt": "2026-11-30T18:29:17.060Z"
