@@ -481,13 +481,13 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Peak Credit Union Agrees to Acquire Southwest Heritage Bank",
         "url": "https://creditunionainews.com/news/peak-credit-union-southwest-heritage-bank-acquisition.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T17:57:14.366Z",
-        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
+        "nextReviewAt": "2026-11-30T17:58:09.462Z",
+        "nextAction": "Recheck exact current main and merge only this accepted PR, then verify production and public routes.",
         "evidence": {
           "articleSelection": {
             "candidateId": "peak-southwest-heritage-acquisition",
@@ -550,11 +550,39 @@
               "observedAt": "2026-11-30T17:41:14.366Z",
               "reason": "Article-specific meta description exceeded 160 characters; the corrected head passed news-package, SEO and analytics checks."
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "59d20bcc605f7c4421a74ef893687baa0628ed5e",
+            "run": 46474740804,
+            "job": 142050371584,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-11-30T17:58:08.057Z"
+          },
+          "terminalAcceptance": {
+            "prNumber": 458,
+            "head": "59d20bcc605f7c4421a74ef893687baa0628ed5e",
+            "run": 46474740804,
+            "job": 142050371584,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-11-30T17:58:09.462Z",
+            "artifactId": 15404994847,
+            "artifactRevision": "59d20bcc605f7c4421a74ef893687baa0628ed5e",
+            "artifactSha256": "5d3b5b492d36a3b553f0e0b858488226dd9fa0afc06a695f181f09fa01c3c675",
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "previewDeployment": "dpl_FF54PS2dqfvyjYZBx9peoqBPQJpy",
+            "observations": "Inspected complete rendered Peak article at 390 and 1440 pixels, plus actual home and News top cards at both widths. Date, headline, inline source, artwork, body and related coverage legible; no clipping, horizontal overflow, broken imagery or accessibility/console findings. Existing CTA and navigation intact."
+          }
         }
       }
     ],
-    "updatedAt": "2026-11-30T17:41:14.366Z"
+    "updatedAt": "2026-11-30T17:58:09.462Z"
   },
   "history": [
     {
