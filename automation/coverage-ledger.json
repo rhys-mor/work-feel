@@ -3,6 +3,39 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "michigan-credit-union-league-zealyst-leadership-program",
+      "title": "Michigan Credit Union League Announces Leadership Partnership With Zealyst",
+      "url": "/news/michigan-credit-union-league-zealyst-leadership-program.html",
+      "publishedAt": "2026-11-30",
+      "publicationTimeBasis": "Original publication date at Eastern day precision; exact production verification is retained in canonical daily-cycle state.",
+      "section": "news",
+      "beat": "regional-cu-primary",
+      "functions": [
+        "hr-training",
+        "board-strategy"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union HR, board and succession-planning leaders",
+      "maturity": "practical-now",
+      "promotionPriority": "Standard",
+      "socialDecision": "website-only-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/cues-credit-union-ceo-succession-survey.html",
+        "/insight-credit-union-ai-branch-demand-staffing-controls.html"
+      ],
+      "sourceTier": 1,
+      "score": 73.2,
+      "eventKey": "mcul-navari-zealyst-publishes-leadership-partnership-scope-20261130",
+      "sourceUrl": "https://www.mcul.org/newsroom/zealyst-and-the-michigan-credit-union-league-and-navari-announce-partnership-to-elevate-credit-union-leadership",
+      "sourcePublishedAt": "2026-11-30",
+      "sourceLimit": "Reported scope and term of the partnership only. No guarantee of individual availability, national eligibility, specific courses, prices or outcomes."
+    },
+    {
       "id": "georgias-own-goodbuy-merchant-enrollment",
       "title": "Georgia’s Own Reports 81 Merchant Signups for Its Goodbuy Marketplace",
       "url": "/news/georgias-own-goodbuy-merchant-enrollment.html",
