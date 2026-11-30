@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-30",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 8,
     "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
@@ -1166,9 +1166,33 @@
             "nextReviewAt": "2026-11-30T20:15:38.877Z"
           }
         }
+      },
+      {
+        "slot": 8,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "ISU Federal Credit Union Awards $20,000 in Disaster Relief to Six Families",
+        "url": "https://creditunionainews.com/news/isu-federal-credit-union-six-indiana-disaster-grants.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-11-30T20:27:26.558Z",
+        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "isu-fcu-indiana-six-families-drp-awards",
+            "eventKey": "isu-fcu-six-households-awarded-fhlbi-disaster-relief-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/indiana-state-university-federal-credit-union-awards-20000-to-six-hoosier-families-through-disaster-relief-program/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          "preparation": {
+            "preparedAt": "2026-11-30T20:02:26.558Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union member service, community development and disaster assistance leads",
+            "sourceReview": "The credit union’s Nov. 30 issued release reports $20,000 awarded across six households and names the FHLBank Indianapolis Disaster Relief Program. Independently checked the original August program announcement and status; no claim that all six received equal amounts or an application window remains open."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-11-30T20:01:28.877Z"
+    "updatedAt": "2026-11-30T20:02:26.558Z"
   },
   "history": [
     {
