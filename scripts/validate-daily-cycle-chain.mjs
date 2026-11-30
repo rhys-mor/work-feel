@@ -47,4 +47,3 @@ for (const revision of changes) { check(previous, revision); previous = revision
 check(previous, head);
 if (eventName === 'push') check(before, head);
 console.log(`daily-cycle chain passed: ${changes.length} state transitions since reviewed baseline; event=${eventName}`);
-
