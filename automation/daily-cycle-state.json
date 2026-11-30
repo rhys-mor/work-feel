@@ -1041,13 +1041,13 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Georgia’s Own Reports 81 Merchant Signups for Its Goodbuy Marketplace",
         "url": "https://creditunionainews.com/news/georgias-own-goodbuy-merchant-enrollment.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T19:58:59.519Z",
-        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
+        "nextReviewAt": "2026-11-30T19:58:45.344Z",
+        "nextAction": "Recheck exact current main and merge only this accepted PR, then verify production and public routes.",
         "evidence": {
           "articleSelection": {
             "candidateId": "georgias-own-goodbuy-november-merchant-count",
@@ -1095,7 +1095,37 @@
               "observedAt": "2026-11-30T19:45:59.519Z",
               "reason": "Refreshed the identical Georgia article and generated JPEG after the approved refill policy changed main. Prior runs remain retained rather than reused."
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "18948c6619ea90762643a451369b0723d3913af9",
+            "run": 46497378855,
+            "job": 142130749750,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-11-30T19:58:43.733Z"
+          },
+          "terminalAcceptance": {
+            "prNumber": 469,
+            "head": "18948c6619ea90762643a451369b0723d3913af9",
+            "run": 46497378855,
+            "job": 142130749750,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-30T19:58:59.519Z",
+            "visualReviewedAt": "2026-11-30T19:58:45.344Z",
+            "artifactId": 15418206068,
+            "artifactRevision": "18948c6619ea90762643a451369b0723d3913af9",
+            "artifactSha256": "bd7c3736d0765a6ee2f971a2f0a6ecbf44768abc9b9f2a2a04d1a5ecec5cdecf",
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "previewDeployment": "dpl_FcvMannyyStjdVrMx2LpQfGnYWQU",
+            "observations": "Inspected all exact hosted article sections at 390 and 1440 pixels plus the matching homepage and News lead cards at both widths. The generated shopping bag remains a clear focal point and the crop preserves it. Text, dates, attribution, related links and navigation are readable without overlap. Copy distinguishes reported merchant signups from marketplace launch, spending or account growth."
+          }
         }
       },
       {
@@ -1123,7 +1153,7 @@
         }
       }
     ],
-    "updatedAt": "2026-11-30T19:50:07.395Z"
+    "updatedAt": "2026-11-30T19:58:45.344Z"
   },
   "history": [
     {
