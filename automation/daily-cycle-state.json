@@ -590,13 +590,13 @@
       },
       {
         "slot": 2,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Central 1’s Profit Fell as Payments Revenue Grew",
         "url": "https://creditunionainews.com/news/central-1-q3-2026-payments-treasury.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-11-30T18:18:10.784Z",
-        "nextAction": "Create exactly one article package without changing canonical state and run exact hosted validation.",
+        "nextReviewAt": "2026-11-30T18:16:59.149Z",
+        "nextAction": "Await exact article CI, artifact integrity and desktop/mobile visual acceptance.",
         "evidence": {
           "articleSelection": {
             "candidateId": "central1-q3-results",
@@ -609,11 +609,20 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union finance, treasury and payments leaders",
             "sourceReview": "Central 1’s original Nov. 27 Canadian results and same-issuer 3:06 p.m. ET release report C$11m quarterly net income, 8.3% payments non-interest income growth, and a C$1m segment loss. Do not equate revenue growth with profit or imply U.S. CU applicability as regulation."
+          },
+          "pending": {
+            "prNumber": 461,
+            "head": "b32998d68c532eee3539d392985eb9f54fcc85b3",
+            "run": 46479624660,
+            "job": 142063085454,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-11-30T18:16:59.149Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-11-30T18:00:05.807Z"
+    "updatedAt": "2026-11-30T18:00:59.149Z"
   },
   "history": [
     {
