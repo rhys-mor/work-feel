@@ -6789,6 +6789,52 @@
       },
       "summary": "Recovered the recurring full-history validation timeout with a narrowly scoped, exact-head-tested validator optimization and verified the release end to end. The infrastructure blocker is closed, but the November 30 Peak article remains publisher-owned and blocked pending fresh exact-head acceptance; no publication, social, Alert or provider action occurred.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261130-publisher-artifact-transfer-denied",
+      "timestamp": "2026-11-30T21:50:43.464Z",
+      "actor": "reliability-watch",
+      "runType": "recovery",
+      "trigger": "Reliability Watch found the November 30 same-edition publisher blocked after six verified releases because its original execution environment became unavailable while slot 7 retained a passed exact-head checkpoint.",
+      "status": "blocked",
+      "incidentKey": "cuai-publishing:daily-cycle:2026-11-30",
+      "workUnits": {
+        "publisherTaskOutcomesReconciled": 2,
+        "publisherSchedulerRecoveryAttempts": 1,
+        "publisherSchedulerRecoveryCompletionsObserved": 1,
+        "savedPublisherCheckpointsReviewed": 1,
+        "exactStateTransitionsObserved": 353,
+        "artifactTransferAttempts": 1,
+        "artifactTransferAcknowledgments": 0,
+        "productionDeploymentsVerified": 1,
+        "liveArticleRoutesVerified": 6,
+        "unpublishedCheckpointRoutesVerified": 2,
+        "runtimeErrorWindowsChecked": 2,
+        "socialQueueItemsReviewed": 58,
+        "queuedSocialItemsObserved": 0,
+        "duplicateSocialReservationsObserved": 0,
+        "publicationWrites": 0,
+        "providerWrites": 0,
+        "socialQueueWrites": 0,
+        "ledgerEntriesAppended": 1,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News production",
+        "ChatGPT task outcome"
+      ],
+      "operationalLearning": {
+        "issue": "The owner-authorized November 30 recovery released six verified News articles, then the original publisher lost its usable checkout. Michigan PR #471 retained a passed exact-head run and review artifact, but remained draft and unpublished; Indiana remained prepared.",
+        "rootCause": "The bounded same-owner scheduler restart restored task execution and fresh-main review, but the platform safety layer denied transfer of artifact 15419788541 before any bytes were written. This is an access/safety denial at the visual-acceptance stage, not a source, validation, deployment, social-provider or production outage.",
+        "recoveryAttempt": "Reliability Watch invoked the existing Daily Publisher once under the original incident key, with the saved schedule unchanged. The publisher revalidated PR #471 across 353 state transitions, attempted the exact artifact transfer once, received zero acknowledgments, and stopped without bypassing the denial, merging, starting another candidate or touching canonical state, social or provider systems.",
+        "validation": "Production deployment dpl_3zAPKy52Ws44K6dgPDQrVnRZyv6C is READY on exact main 59149700ea30d81d63f56b6afea5077311aa4bd7. Six released November 30 article URLs return HTTP 200 with matching titles; Michigan and Indiana correctly return 404. Vercel reported no runtime errors in the inspected two-hour window and no warning, error or fatal logs in the latest 30 minutes. The social queue remains 58 records: 57 sent, one planned, zero queued, and no duplicate IDs.",
+        "actualResult": "The original validator timeout and Peak handoff are recovered, but the November 30 edition remains degraded at six of ten because exact screenshot evidence cannot be transferred for required visual review. No ambiguous or external write occurred in the failed artifact action.",
+        "nextTrigger": "Do not retry or bypass the unchanged safety denial. Resume only when the existing publisher can access the exact unmodified artifact through an authorized route, then visually accept PR #471 and continue the same edition from its saved checkpoint. Preserve the original incident key, one-writer rule, current schedule, all editorial and production gates, and all social holds."
+      },
+      "summary": "Recovered the missed owner handoff far enough to re-run the existing Daily Publisher and verify its exact checkpoint, but the platform safety layer denied the required artifact transfer before any bytes were written. Six November 30 articles remain live and healthy; slot 7 and later work remain blocked, with no state, social, provider or production write from the failed action.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
